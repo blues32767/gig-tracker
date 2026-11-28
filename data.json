@@ -210,6 +210,14 @@
       "eventCount": 9
     },
     {
+      "id": "band_l0o0l9",
+      "name": "...",
+      "short": "...",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 9
+    },
+    {
       "id": "band_6gp8um_61",
       "name": "團名",
       "short": "團名",
@@ -303,14 +311,6 @@
       "short": "蕭秉治",
       "color": "#fb5607",
       "category": "個人",
-      "eventCount": 8
-    },
-    {
-      "id": "band_l0o0l9",
-      "name": "...",
-      "short": "...",
-      "color": "#ffd166",
-      "category": "樂團",
       "eventCount": 8
     },
     {
@@ -27270,6 +27270,16 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、粗大Band、欣菲、忻恩CN等。"
     },
     {
+      "id": "upcoming-row-842",
+      "date": "20261205",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "台北 JINS GO",
+      "location": "台北市西門捷運廣場(捷運西門站6號出口)",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%A5%BF%E9%96%80%E6%8D%B7%E9%81%8B%E5%BB%A3%E5%A0%B4(%E6%8D%B7%E9%81%8B%E8%A5%BF%E9%96%80%E7%AB%996%E8%99%9F%E5%87%BA%E5%8F%A3)",
+      "note": "［免費］\n特別嘉賓包含宇宙啦啦隊、公館青少年。現場設有行動服務車提供免費眼鏡清潔、調整及眼部SPA按摩。\nJINS GO 行動服務車活動,包含藝人演出、抽免費墨鏡、免費眼鏡清潔調整及眼部SPA按摩。"
+    },
+    {
       "id": "upcoming-row-85",
       "date": "20261206",
       "band": "AmazingShow",
@@ -34185,6 +34195,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "edc71a7b-2998-48bc-9b4a-ad42e0f9e8c2",
-  "updatedAt": "2026-11-28T16:01:59.653Z"
+  "revision": "70d5a94c-646d-4fd2-a2ba-f6b862d3572b",
+  "updatedAt": "2026-11-28T22:08:17.060Z"
 }
