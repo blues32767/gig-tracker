@@ -2634,6 +2634,14 @@
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_246",
+      "name": "大腸哥",
+      "short": "大腸哥",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "djmattdjsmas",
       "name": "DJ MATT & DJ SMASH",
       "short": "DJ MATT & DJ SMASH",
@@ -8314,14 +8322,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_drsiw0_246",
-      "name": "大腸哥",
-      "short": "大腸哥",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
       "id": "woodo",
       "name": "WOODO",
       "short": "WOODO",
@@ -9062,6 +9062,38 @@
       "name": "莊馨蒂",
       "short": "莊馨",
       "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "trapped",
+      "name": "Trapped",
+      "short": "Tr",
+      "color": "#3a86ff",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "djhawaii",
+      "name": "DJ Hawaii",
+      "short": "DJ",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "maximumgrey",
+      "name": "臨界點 Maximum Grey",
+      "short": "臨界",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "streakingbea",
+      "name": "裸奔野獸 Streaking Beast",
+      "short": "裸奔",
+      "color": "#ef476f",
       "category": "個人",
       "eventCount": 1
     },
@@ -28763,7 +28795,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-223",
@@ -28773,7 +28805,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-224",
@@ -28783,7 +28815,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-225",
@@ -28793,7 +28825,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-226",
@@ -28803,7 +28835,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-227",
@@ -28813,7 +28845,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-228",
@@ -28823,7 +28855,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-229",
@@ -28833,7 +28865,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-230",
@@ -28843,7 +28875,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-231",
@@ -28853,7 +28885,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-232",
@@ -28863,7 +28895,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-233",
@@ -28873,7 +28905,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-234",
@@ -28883,7 +28915,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-235",
@@ -28893,7 +28925,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-236",
@@ -28903,7 +28935,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-237",
@@ -28913,7 +28945,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-238",
@@ -28923,7 +28955,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-239",
@@ -28933,7 +28965,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-240",
@@ -28943,7 +28975,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-241",
@@ -28953,7 +28985,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-242",
@@ -28963,7 +28995,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-243",
@@ -28973,7 +29005,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-244",
@@ -28983,7 +29015,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-245",
@@ -28993,7 +29025,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-246",
@@ -29003,7 +29035,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-247",
@@ -29013,7 +29045,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-248",
@@ -29023,7 +29055,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-249",
@@ -29163,7 +29195,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-263",
@@ -29173,7 +29205,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-264",
@@ -29183,7 +29215,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-265",
@@ -29193,7 +29225,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-266",
@@ -29203,7 +29235,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-267",
@@ -29213,7 +29245,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-268",
@@ -29223,7 +29255,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-269",
@@ -29233,7 +29265,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-270",
@@ -29243,7 +29275,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-271",
@@ -29253,7 +29285,7 @@
       "name": "臺中 龐克折返跑",
       "location": "臺中市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
-      "note": "［免費］\n本祭演出時間尚未公布|*已己巳己-いこみき- [JP]、LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、DEAD CHANT [KR]、LABRET [JP]、Greasy Alley 油漬艾莉、SHANK [JP]、轟牙、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、BILLFOLD [ID]、首振りDolls [JP]、Mighty Rise、COPES [JP]、乙水 YEE WATER、JOHNNY PANDORA [JP]、蘿拉 LOLLA、FALSE APART [PH]、HUT BOY [TH]、普通隊長、The Salitus、鯊魚娃娃機、UN AVEC DEUX、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、蝸牛蓋瑞、Fatuous Rump、WOLFGRIEF [CZ]、伯爵先生、街鼠、Youth404、混亂之島 未訂(演出日期未定,暫列活動首日)"
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-281",
@@ -29654,6 +29686,56 @@
       "location": "台北林森公園(台北市中山區林森北路 & 南京東路交叉口)",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E6%9E%97%E6%A3%AE%E5%85%AC%E5%9C%92(%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%80%E6%9E%97%E6%A3%AE%E5%8C%97%E8%B7%AF%20%26%20%E5%8D%97%E4%BA%AC%E6%9D%B1%E8%B7%AF%E4%BA%A4%E5%8F%89%E5%8F%A3)",
       "note": "［售票］\n本祭演出時間尚未公布|*Yuragi [JP]、Hello Nico、持修 Chih Siou、海豚刑警 Iruka Porisu、DJ MATT、DJ SMASH、SUSPENDED 4TH [JP]、拍謝少年 Sorry Youth、陳珊妮 Sandee Chan、盧廣仲 Crowd Lu、DJ SMASH、DJ MATT、溫蒂漫步 Wendy Wander、傻子與白痴 Fool and Idiot、硝子羊 Verrisca、ALI [JP]、傷心欲絕 Wayne's So Sad、XIEXIE [JP] 未訂(演出日期未定,暫列活動首日)\n資訊來源:https://www.threads.com/share/FufhzFKwA/\n✴ 條通祭 2026 Tiaotong Festival ✴\n↪ 條音派對 Tiaotong Music Party\n日  期 ⌇ 2026.12.12 - 13\n地  點 ⌇ 林森公園(台北市中山區林森北路 & 南京東路交叉口)\n盧廣仲|陸續公布中...\n來源：https://www.threads.com/share/FufhzFKwA/"
+    },
+    {
+      "id": "upcoming-row-877",
+      "date": "20261212",
+      "band": "band_drsiw0_246",
+      "time": "未公布",
+      "name": "臺中 龐克折返跑",
+      "location": "臺中市",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
+      "id": "upcoming-row-878",
+      "date": "20261212",
+      "band": "trapped",
+      "time": "未公布",
+      "name": "臺中 龐克折返跑",
+      "location": "臺中市",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
+      "id": "upcoming-row-879",
+      "date": "20261212",
+      "band": "djhawaii",
+      "time": "未公布",
+      "name": "臺中 龐克折返跑",
+      "location": "臺中市",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
+      "id": "upcoming-row-880",
+      "date": "20261212",
+      "band": "maximumgrey",
+      "time": "未公布",
+      "name": "臺中 龐克折返跑",
+      "location": "臺中市",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
+      "id": "upcoming-row-881",
+      "date": "20261212",
+      "band": "streakingbea",
+      "time": "未公布",
+      "name": "臺中 龐克折返跑",
+      "location": "臺中市",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E5%B8%82",
+      "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
       "id": "upcoming-row-92",
@@ -34591,6 +34673,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "f10c6968-0068-44a7-aa6e-3dfad5375fa9",
-  "updatedAt": "2026-11-29T13:03:02.855Z"
+  "revision": "d15519fe-1327-4a9d-b7b1-68f7a0286d7b",
+  "updatedAt": "2026-11-29T13:09:17.682Z"
 }
