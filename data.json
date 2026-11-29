@@ -98,19 +98,19 @@
       "eventCount": 13
     },
     {
-      "id": "band_drsiw0_27",
-      "name": "玖壹壹",
-      "short": "玖壹壹",
-      "color": "#118ab2",
-      "category": "團體",
-      "eventCount": 12
-    },
-    {
       "id": "band_l0o0l9",
       "name": "...",
       "short": "...",
       "color": "#ffd166",
       "category": "樂團",
+      "eventCount": 13
+    },
+    {
+      "id": "band_drsiw0_27",
+      "name": "玖壹壹",
+      "short": "玖壹壹",
+      "color": "#118ab2",
+      "category": "團體",
       "eventCount": 12
     },
     {
@@ -33694,6 +33694,16 @@
       "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
+      "id": "upcoming-row-883",
+      "date": "20261231",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
+      "location": "雲林縣斗六膨鼠森林公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -34749,6 +34759,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "87aaf5f7-f8e4-4cfb-9cfd-d27508fc602a",
-  "updatedAt": "2026-11-29T22:00:57.993Z"
+  "revision": "c54ae161-74ff-4c59-9351-bd16ca7e0b61",
+  "updatedAt": "2026-11-29T22:07:37.023Z"
 }
