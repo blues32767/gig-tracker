@@ -15,7 +15,7 @@
       "short": "公館青少年",
       "color": "#2a9d8f",
       "category": "樂團",
-      "eventCount": 34
+      "eventCount": 35
     },
     {
       "id": "papunband",
@@ -90,19 +90,19 @@
       "eventCount": 14
     },
     {
-      "id": "band_drsiw0_27",
-      "name": "玖壹壹",
-      "short": "玖壹壹",
-      "color": "#118ab2",
-      "category": "團體",
-      "eventCount": 12
-    },
-    {
       "id": "trash",
       "name": "TRASH",
       "short": "TRASH",
       "color": "#06d6a0",
       "category": "樂團",
+      "eventCount": 13
+    },
+    {
+      "id": "band_drsiw0_27",
+      "name": "玖壹壹",
+      "short": "玖壹壹",
+      "color": "#118ab2",
+      "category": "團體",
       "eventCount": 12
     },
     {
@@ -514,6 +514,14 @@
       "eventCount": 6
     },
     {
+      "id": "band_6gp8um_52",
+      "name": "郁欣",
+      "short": "郁欣",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
       "id": "band_drsiw0_153",
       "name": "彭佳慧",
       "short": "彭佳慧",
@@ -762,14 +770,6 @@
       "eventCount": 5
     },
     {
-      "id": "band_6gp8um_52",
-      "name": "郁欣",
-      "short": "郁欣",
-      "color": "#ff006e",
-      "category": "個人",
-      "eventCount": 5
-    },
-    {
       "id": "band_drsiw0_152",
       "name": "曾沛慈",
       "short": "曾沛慈",
@@ -879,6 +879,14 @@
       "short": "宋德鶴",
       "color": "#118ab2",
       "category": "樂團",
+      "eventCount": 4
+    },
+    {
+      "id": "band_6gp8um_27",
+      "name": "潤少",
+      "short": "潤少",
+      "color": "#118ab2",
+      "category": "個人",
       "eventCount": 4
     },
     {
@@ -1231,14 +1239,6 @@
       "short": "BELISH",
       "color": "#fb5607",
       "category": "樂團",
-      "eventCount": 3
-    },
-    {
-      "id": "band_6gp8um_27",
-      "name": "潤少",
-      "short": "潤少",
-      "color": "#118ab2",
-      "category": "個人",
       "eventCount": 3
     },
     {
@@ -2359,6 +2359,14 @@
       "short": "DJ YU",
       "color": "#00b4d8",
       "category": "樂團",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_173",
+      "name": "徐晧程",
+      "short": "徐晧程",
+      "color": "#ef476f",
+      "category": "個人",
       "eventCount": 2
     },
     {
@@ -5690,14 +5698,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_drsiw0_173",
-      "name": "徐晧程",
-      "short": "徐晧程",
-      "color": "#ef476f",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
       "id": "band_drsiw0_175",
       "name": "葛仲珊",
       "short": "葛仲珊",
@@ -9022,6 +9022,14 @@
       "name": "簡葳 Coco",
       "short": "簡葳",
       "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_269",
+      "name": "馬念先",
+      "short": "馬念",
+      "color": "#06d6a0",
       "category": "個人",
       "eventCount": 1
     },
@@ -30436,6 +30444,66 @@
       "note": "［免費］\n活動於12/17 18:30在正科大人文廣場舉辦,卡司包含王艷薇、洪佩瑜、香蕉哥哥、正修熱舞社。VIP區需發票兌換或會員資格,一般區免費開放校外人士自由入場。"
     },
     {
+      "id": "upcoming-row-854",
+      "date": "20261217",
+      "band": "band_6gp8um_52",
+      "time": "未公布",
+      "name": "台中 東海大學聖誕演唱會",
+      "location": "東海大學中正紀念堂",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
+      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+    },
+    {
+      "id": "upcoming-row-855",
+      "date": "20261217",
+      "band": "gongguan",
+      "time": "未公布",
+      "name": "台中 東海大學聖誕演唱會",
+      "location": "東海大學中正紀念堂",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
+      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+    },
+    {
+      "id": "upcoming-row-856",
+      "date": "20261217",
+      "band": "trash",
+      "time": "未公布",
+      "name": "台中 東海大學聖誕演唱會",
+      "location": "東海大學中正紀念堂",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
+      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+    },
+    {
+      "id": "upcoming-row-857",
+      "date": "20261217",
+      "band": "band_6gp8um_27",
+      "time": "未公布",
+      "name": "台中 東海大學聖誕演唱會",
+      "location": "東海大學中正紀念堂",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
+      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+    },
+    {
+      "id": "upcoming-row-858",
+      "date": "20261217",
+      "band": "band_drsiw0_173",
+      "time": "未公布",
+      "name": "台中 東海大學聖誕演唱會",
+      "location": "東海大學中正紀念堂",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
+      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+    },
+    {
+      "id": "upcoming-row-859",
+      "date": "20261217",
+      "band": "band_drsiw0_269",
+      "time": "未公布",
+      "name": "台中 東海大學聖誕演唱會",
+      "location": "東海大學中正紀念堂",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
+      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+    },
+    {
       "id": "upcoming-row-286",
       "date": "20261218",
       "band": "mango",
@@ -34321,6 +34389,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "fd91fc68-4904-4f96-9694-12f51957c52a",
-  "updatedAt": "2026-11-29T10:05:18.050Z"
+  "revision": "3ad369ab-3a4c-499a-987b-75bbbbb849a9",
+  "updatedAt": "2026-11-29T12:52:25.717Z"
 }
