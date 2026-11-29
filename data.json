@@ -106,6 +106,14 @@
       "eventCount": 12
     },
     {
+      "id": "band_l0o0l9",
+      "name": "...",
+      "short": "...",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 12
+    },
+    {
       "id": "icyball",
       "name": "冰球樂團",
       "short": "冰球樂團",
@@ -119,14 +127,6 @@
       "short": "婁峻碩",
       "color": "#3a86ff",
       "category": "個人",
-      "eventCount": 11
-    },
-    {
-      "id": "band_l0o0l9",
-      "name": "...",
-      "short": "...",
-      "color": "#ffd166",
-      "category": "樂團",
       "eventCount": 11
     },
     {
@@ -33521,7 +33521,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-856",
@@ -33531,7 +33531,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-857",
@@ -33541,7 +33541,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-858",
@@ -33551,7 +33551,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-859",
@@ -33561,7 +33561,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-860",
@@ -33571,7 +33571,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-861",
@@ -33581,7 +33581,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-862",
@@ -33591,7 +33591,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-863",
@@ -33601,7 +33601,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-864",
@@ -33611,7 +33611,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-865",
@@ -33621,7 +33621,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-866",
@@ -33631,7 +33631,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-867",
@@ -33641,7 +33641,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-868",
@@ -33651,7 +33651,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-869",
@@ -33661,7 +33661,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-870",
@@ -33671,7 +33671,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-871",
@@ -33681,7 +33681,17 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
+    },
+    {
+      "id": "upcoming-row-882",
+      "date": "20261231",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy、林可綸等。"
     },
     {
       "id": "upcoming-row-447",
@@ -34739,6 +34749,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "2c2f134b-1750-43eb-a1f5-1b504851b874",
-  "updatedAt": "2026-11-29T19:16:41.564Z"
+  "revision": "87aaf5f7-f8e4-4cfb-9cfd-d27508fc602a",
+  "updatedAt": "2026-11-29T22:00:57.993Z"
 }
