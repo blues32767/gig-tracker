@@ -63,7 +63,7 @@
       "short": "鼓鼓 呂思緯",
       "color": "#2ec4b6",
       "category": "個人",
-      "eventCount": 15
+      "eventCount": 16
     },
     {
       "id": "pizzali",
@@ -762,6 +762,14 @@
       "eventCount": 5
     },
     {
+      "id": "band_6gp8um_52",
+      "name": "郁欣",
+      "short": "郁欣",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 5
+    },
+    {
       "id": "band_drsiw0_152",
       "name": "曾沛慈",
       "short": "曾沛慈",
@@ -975,14 +983,6 @@
       "short": "HUR+",
       "color": "#ffd166",
       "category": "團體",
-      "eventCount": 4
-    },
-    {
-      "id": "band_6gp8um_52",
-      "name": "郁欣",
-      "short": "郁欣",
-      "color": "#ff006e",
-      "category": "個人",
       "eventCount": 4
     },
     {
@@ -27336,6 +27336,26 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
+      "id": "upcoming-row-850",
+      "date": "20261205",
+      "band": "band_nmq1yt",
+      "time": "未公布",
+      "name": "新北 幸輔不打烊樂園",
+      "location": "輔仁大學",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8",
+      "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、粗大Band、欣菲、忻恩CN等。"
+    },
+    {
+      "id": "upcoming-row-851",
+      "date": "20261205",
+      "band": "band_6gp8um_52",
+      "time": "未公布",
+      "name": "新北 幸輔不打烊樂園",
+      "location": "輔仁大學",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8",
+      "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、粗大Band、欣菲、忻恩CN等。"
+    },
+    {
       "id": "upcoming-row-85",
       "date": "20261206",
       "band": "AmazingShow",
@@ -34281,6 +34301,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "75f63591-4674-43a1-bfad-4e6b6349824f",
-  "updatedAt": "2026-11-29T03:57:52.003Z"
+  "revision": "9e17d2e4-98dc-48cc-aab2-2989b7610ab7",
+  "updatedAt": "2026-11-29T06:52:50.644Z"
 }
