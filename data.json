@@ -122,6 +122,14 @@
       "eventCount": 11
     },
     {
+      "id": "band_l0o0l9",
+      "name": "...",
+      "short": "...",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 11
+    },
+    {
       "id": "WhoCares",
       "name": "胡凱兒",
       "short": "胡凱兒",
@@ -175,14 +183,6 @@
       "short": "曾愷妤",
       "color": "#00b4d8",
       "category": "個人",
-      "eventCount": 10
-    },
-    {
-      "id": "band_l0o0l9",
-      "name": "...",
-      "short": "...",
-      "color": "#ffd166",
-      "category": "樂團",
       "eventCount": 10
     },
     {
@@ -30565,7 +30565,7 @@
       "name": "台中 東海大學聖誕演唱會",
       "location": "東海大學中正紀念堂",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
-      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+      "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
       "id": "upcoming-row-855",
@@ -30575,7 +30575,7 @@
       "name": "台中 東海大學聖誕演唱會",
       "location": "東海大學中正紀念堂",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
-      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+      "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
       "id": "upcoming-row-856",
@@ -30585,7 +30585,7 @@
       "name": "台中 東海大學聖誕演唱會",
       "location": "東海大學中正紀念堂",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
-      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+      "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
       "id": "upcoming-row-857",
@@ -30595,7 +30595,7 @@
       "name": "台中 東海大學聖誕演唱會",
       "location": "東海大學中正紀念堂",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
-      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+      "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
       "id": "upcoming-row-858",
@@ -30605,7 +30605,7 @@
       "name": "台中 東海大學聖誕演唱會",
       "location": "東海大學中正紀念堂",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
-      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+      "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
       "id": "upcoming-row-859",
@@ -30615,7 +30615,17 @@
       "name": "台中 東海大學聖誕演唱會",
       "location": "東海大學中正紀念堂",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
-      "note": "［售票］\n卡司包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先。"
+      "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
+    },
+    {
+      "id": "upcoming-row-882",
+      "date": "20261217",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "台中 東海大學聖誕演唱會",
+      "location": "東海大學中正紀念堂",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82",
+      "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
       "id": "upcoming-row-286",
@@ -34673,6 +34683,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "d15519fe-1327-4a9d-b7b1-68f7a0286d7b",
-  "updatedAt": "2026-11-29T13:09:17.682Z"
+  "revision": "cfbb690d-dec5-43b9-bb04-48957d7f5275",
+  "updatedAt": "2026-11-29T15:56:05.458Z"
 }
