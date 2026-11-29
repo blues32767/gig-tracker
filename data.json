@@ -27695,7 +27695,7 @@
       "name": "新北市 CR校園新聲造星計畫 臺藝大賽區",
       "location": "國立台灣藝術大學",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E5%8F%B0%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8",
-      "note": "［免費］\nCR校園新聲造星計畫臺藝大賽區,可校外參加。"
+      "note": "［免費］\nCR校園新聲造星計畫臺藝大賽區,可校外人士參加。"
     },
     {
       "id": "upcoming-row-879",
@@ -27705,7 +27705,7 @@
       "name": "新北市 CR校園新聲造星計畫 臺藝大賽區",
       "location": "國立台灣藝術大學",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E5%8F%B0%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8",
-      "note": "［免費］\nCR校園新聲造星計畫臺藝大賽區,可校外參加。"
+      "note": "［免費］\nCR校園新聲造星計畫臺藝大賽區,可校外人士參加。"
     },
     {
       "id": "upcoming-row-103",
@@ -34703,6 +34703,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "bcbd2304-357a-4dcb-b4fd-2f24a42cd8b3",
-  "updatedAt": "2026-11-29T16:00:51.780Z"
+  "revision": "23493f4c-fcb1-4bf9-8d4d-966351d99e96",
+  "updatedAt": "2026-11-29T18:58:27.536Z"
 }
