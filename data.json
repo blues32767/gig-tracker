@@ -71,7 +71,7 @@
       "short": "PIZZALI",
       "color": "#06d6a0",
       "category": "個人",
-      "eventCount": 15
+      "eventCount": 16
     },
     {
       "id": "band_drsiw0_25",
@@ -186,6 +186,14 @@
       "eventCount": 10
     },
     {
+      "id": "band_6gp8um_61",
+      "name": "團名",
+      "short": "團名",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 10
+    },
+    {
       "id": "captainlu",
       "name": "盧廣仲",
       "short": "盧廣仲",
@@ -202,6 +210,14 @@
       "eventCount": 9
     },
     {
+      "id": "fenix",
+      "name": "FEniX",
+      "short": "FEniX",
+      "color": "#8338ec",
+      "category": "團體",
+      "eventCount": 9
+    },
+    {
       "id": "ozone",
       "name": "Ozone",
       "short": "Ozone",
@@ -215,14 +231,6 @@
       "short": "魏嘉瑩",
       "color": "#118ab2",
       "category": "個人",
-      "eventCount": 9
-    },
-    {
-      "id": "band_6gp8um_61",
-      "name": "團名",
-      "short": "團名",
-      "color": "#118ab2",
-      "category": "樂團",
       "eventCount": 9
     },
     {
@@ -246,14 +254,6 @@
       "name": "U:NUS",
       "short": "U:NUS",
       "color": "#2ec4b6",
-      "category": "團體",
-      "eventCount": 8
-    },
-    {
-      "id": "fenix",
-      "name": "FEniX",
-      "short": "FEniX",
-      "color": "#8338ec",
       "category": "團體",
       "eventCount": 8
     },
@@ -466,6 +466,14 @@
       "eventCount": 6
     },
     {
+      "id": "band_drsiw0_21",
+      "name": "林可綸",
+      "short": "林可綸",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
       "id": "band_drsiw0_50",
       "name": "黃宇寒",
       "short": "黃宇寒",
@@ -487,6 +495,14 @@
       "short": "薄暮",
       "color": "#06d6a0",
       "category": "樂團",
+      "eventCount": 6
+    },
+    {
+      "id": "band_drsiw0_73",
+      "name": "高爾宣",
+      "short": "高爾宣",
+      "color": "#ef476f",
+      "category": "個人",
       "eventCount": 6
     },
     {
@@ -538,6 +554,14 @@
       "eventCount": 6
     },
     {
+      "id": "juiceboy",
+      "name": "Juice Boy",
+      "short": "Juice Boy",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 5
+    },
+    {
       "id": "ffo",
       "name": "F.F.O",
       "short": "F.F.O",
@@ -559,14 +583,6 @@
       "short": "慶記",
       "color": "#ffd166",
       "category": "團體",
-      "eventCount": 5
-    },
-    {
-      "id": "band_drsiw0_21",
-      "name": "林可綸",
-      "short": "林可綸",
-      "color": "#118ab2",
-      "category": "個人",
       "eventCount": 5
     },
     {
@@ -698,14 +714,6 @@
       "eventCount": 5
     },
     {
-      "id": "band_drsiw0_73",
-      "name": "高爾宣",
-      "short": "高爾宣",
-      "color": "#ef476f",
-      "category": "個人",
-      "eventCount": 5
-    },
-    {
       "id": "band_drsiw0_77",
       "name": "宇宙人",
       "short": "宇宙人",
@@ -778,12 +786,12 @@
       "eventCount": 5
     },
     {
-      "id": "juiceboy",
-      "name": "Juice Boy",
-      "short": "Juice Boy",
-      "color": "#2ec4b6",
+      "id": "band_drsiw0_160",
+      "name": "閻奕格",
+      "short": "閻奕格",
+      "color": "#118ab2",
       "category": "個人",
-      "eventCount": 4
+      "eventCount": 5
     },
     {
       "id": "band_drsiw0_14",
@@ -814,6 +822,14 @@
       "name": "韋禮安",
       "short": "韋禮安",
       "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
+      "id": "band_drsiw0_34",
+      "name": "羅文裕",
+      "short": "羅文裕",
+      "color": "#118ab2",
       "category": "個人",
       "eventCount": 4
     },
@@ -994,14 +1010,6 @@
       "eventCount": 4
     },
     {
-      "id": "band_drsiw0_160",
-      "name": "閻奕格",
-      "short": "閻奕格",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 4
-    },
-    {
       "id": "band_qqiyec_25",
       "name": "多情牛奶糖",
       "short": "多情牛奶糖",
@@ -1074,14 +1082,6 @@
       "eventCount": 3
     },
     {
-      "id": "band_drsiw0_34",
-      "name": "羅文裕",
-      "short": "羅文裕",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
       "id": "band_drsiw0_45",
       "name": "梁文音",
       "short": "梁文音",
@@ -1119,6 +1119,14 @@
       "short": "帕崎拉",
       "color": "#00b4d8",
       "category": "樂團",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_48",
+      "name": "李聖傑",
+      "short": "李聖傑",
+      "color": "#2ec4b6",
+      "category": "個人",
       "eventCount": 3
     },
     {
@@ -1722,14 +1730,6 @@
       "eventCount": 2
     },
     {
-      "id": "band_drsiw0_48",
-      "name": "李聖傑",
-      "short": "李聖傑",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "band_6u8lrj_11",
       "name": "潮州土狗",
       "short": "潮州",
@@ -1846,6 +1846,14 @@
       "name": "賴銘偉",
       "short": "賴銘偉",
       "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_92",
+      "name": "曹雅雯",
+      "short": "曹雅雯",
+      "color": "#00b4d8",
       "category": "個人",
       "eventCount": 2
     },
@@ -2242,11 +2250,27 @@
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_156",
+      "name": "林亭翰",
+      "short": "林亭翰",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "sam3pay",
       "name": "SAM3PAY",
       "short": "SAM3PAY",
       "color": "#ff006e",
       "category": "樂團",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_157",
+      "name": "戴曉君",
+      "short": "戴曉君",
+      "color": "#fb5607",
+      "category": "個人",
       "eventCount": 2
     },
     {
@@ -2566,6 +2590,14 @@
       "name": "蔡健雅",
       "short": "蔡健雅",
       "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_6u8lrj_79",
+      "name": "黃祝賢儒",
+      "short": "黃祝賢儒",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 2
     },
@@ -3615,14 +3647,6 @@
       "short": "MAMAMOO+",
       "color": "#00b4d8",
       "category": "團體",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_92",
-      "name": "曹雅雯",
-      "short": "曹雅雯",
-      "color": "#00b4d8",
-      "category": "個人",
       "eventCount": 1
     },
     {
@@ -5250,14 +5274,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_drsiw0_156",
-      "name": "林亭翰",
-      "short": "林亭翰",
-      "color": "#ffd166",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
       "id": "arieltsai",
       "name": "Ariel Tsai 蔡佩軒",
       "short": "Ariel Tsai 蔡佩軒",
@@ -5270,14 +5286,6 @@
       "name": "YOYO 哥哥姐姐",
       "short": "YOYO 哥哥姐姐",
       "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_157",
-      "name": "戴曉君",
-      "short": "戴曉君",
-      "color": "#fb5607",
       "category": "個人",
       "eventCount": 1
     },
@@ -8026,14 +8034,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_6u8lrj_79",
-      "name": "黃祝賢儒",
-      "short": "黃祝賢儒",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
       "id": "jmjeremy",
       "name": "J.MJeremy傑洛米",
       "short": "J.MJeremy傑洛米",
@@ -9030,6 +9030,38 @@
       "name": "馬念先",
       "short": "馬念",
       "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_270",
+      "name": "吳思賢",
+      "short": "吳思",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_271",
+      "name": "洪暐哲",
+      "short": "洪暐",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_272",
+      "name": "舞炯恩",
+      "short": "舞炯",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_273",
+      "name": "莊馨蒂",
+      "short": "莊馨",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 1
     },
@@ -33334,6 +33366,176 @@
       "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
     },
     {
+      "id": "upcoming-row-860",
+      "date": "20261231",
+      "band": "band_drsiw0_48",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-861",
+      "date": "20261231",
+      "band": "band_drsiw0_73",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-862",
+      "date": "20261231",
+      "band": "band_drsiw0_92",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-863",
+      "date": "20261231",
+      "band": "fenix",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-864",
+      "date": "20261231",
+      "band": "band_drsiw0_34",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-865",
+      "date": "20261231",
+      "band": "band_drsiw0_270",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-866",
+      "date": "20261231",
+      "band": "band_drsiw0_160",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-867",
+      "date": "20261231",
+      "band": "pizzali",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-868",
+      "date": "20261231",
+      "band": "band_6u8lrj_79",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-869",
+      "date": "20261231",
+      "band": "band_drsiw0_21",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-870",
+      "date": "20261231",
+      "band": "band_drsiw0_271",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-871",
+      "date": "20261231",
+      "band": "juiceboy",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-872",
+      "date": "20261231",
+      "band": "band_drsiw0_157",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-873",
+      "date": "20261231",
+      "band": "band_drsiw0_156",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-874",
+      "date": "20261231",
+      "band": "band_drsiw0_272",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-875",
+      "date": "20261231",
+      "band": "band_drsiw0_273",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
+      "id": "upcoming-row-876",
+      "date": "20261231",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n卡司包含李聖傑、高爾宣、曹雅雯、FEniX、PIZZALI、Juice boy等。"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -34389,6 +34591,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "1ddc85f0-1bac-4cfc-9f75-51be80c49de4",
-  "updatedAt": "2026-11-29T12:56:01.982Z"
+  "revision": "08af9c07-bb09-4125-b6c1-53c88cd877c1",
+  "updatedAt": "2026-11-29T13:01:05.649Z"
 }
