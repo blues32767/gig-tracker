@@ -98,18 +98,18 @@
       "eventCount": 14
     },
     {
-      "id": "trash",
-      "name": "TRASH",
-      "short": "TRASH",
-      "color": "#06d6a0",
-      "category": "樂團",
-      "eventCount": 13
-    },
-    {
       "id": "band_6gp8um_61",
       "name": "團名",
       "short": "團名",
       "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 14
+    },
+    {
+      "id": "trash",
+      "name": "TRASH",
+      "short": "TRASH",
+      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 13
     },
@@ -32378,6 +32378,16 @@
       "note": "［免費］\n包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O等演出。\n包含開館儀式、街頭藝人、小客人闖/玩客市集及聚星唱客演出。"
     },
     {
+      "id": "upcoming-row-992",
+      "date": "20261219",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
       "id": "upcoming-row-357",
       "date": "20261220",
       "band": "AmazingShow",
@@ -36183,6 +36193,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "114c5497-5b83-4984-990d-dc7b89d802e6",
-  "updatedAt": "2026-11-30T21:56:19.377Z"
+  "revision": "7ee71130-d493-439f-8d96-47e93657b45b",
+  "updatedAt": "2026-11-30T21:59:10.011Z"
 }
