@@ -58,18 +58,18 @@
       "eventCount": 18
     },
     {
-      "id": "band_nmq1yt",
-      "name": "鼓鼓 呂思緯",
-      "short": "鼓鼓 呂思緯",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 16
-    },
-    {
       "id": "pizzali",
       "name": "PIZZALI",
       "short": "PIZZALI",
       "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 17
+    },
+    {
+      "id": "band_nmq1yt",
+      "name": "鼓鼓 呂思緯",
+      "short": "鼓鼓 呂思緯",
+      "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 16
     },
@@ -162,6 +162,14 @@
       "eventCount": 10
     },
     {
+      "id": "fenix",
+      "name": "FEniX",
+      "short": "FEniX",
+      "color": "#8338ec",
+      "category": "團體",
+      "eventCount": 10
+    },
+    {
       "id": "band",
       "name": "粗大Band",
       "short": "粗大Band",
@@ -207,14 +215,6 @@
       "short": "溫蒂漫步",
       "color": "#06d6a0",
       "category": "樂團",
-      "eventCount": 9
-    },
-    {
-      "id": "fenix",
-      "name": "FEniX",
-      "short": "FEniX",
-      "color": "#8338ec",
-      "category": "團體",
       "eventCount": 9
     },
     {
@@ -362,6 +362,14 @@
       "eventCount": 7
     },
     {
+      "id": "band_drsiw0_21",
+      "name": "林可綸",
+      "short": "林可綸",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 7
+    },
+    {
       "id": "band_drsiw0_58",
       "name": "麋先生",
       "short": "麋先生",
@@ -375,6 +383,14 @@
       "short": "P!SCO",
       "color": "#fb5607",
       "category": "樂團",
+      "eventCount": 7
+    },
+    {
+      "id": "band_drsiw0_73",
+      "name": "高爾宣",
+      "short": "高爾宣",
+      "color": "#ef476f",
+      "category": "個人",
       "eventCount": 7
     },
     {
@@ -426,6 +442,14 @@
       "eventCount": 7
     },
     {
+      "id": "juiceboy",
+      "name": "Juice Boy",
+      "short": "Juice Boy",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
       "id": "PatrickBrasca",
       "name": "派偉俊",
       "short": "派偉俊",
@@ -466,14 +490,6 @@
       "eventCount": 6
     },
     {
-      "id": "band_drsiw0_21",
-      "name": "林可綸",
-      "short": "林可綸",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 6
-    },
-    {
       "id": "band_drsiw0_39",
       "name": "脆樂團",
       "short": "脆樂團",
@@ -503,14 +519,6 @@
       "short": "薄暮",
       "color": "#06d6a0",
       "category": "樂團",
-      "eventCount": 6
-    },
-    {
-      "id": "band_drsiw0_73",
-      "name": "高爾宣",
-      "short": "高爾宣",
-      "color": "#ef476f",
-      "category": "個人",
       "eventCount": 6
     },
     {
@@ -554,20 +562,20 @@
       "eventCount": 6
     },
     {
+      "id": "band_drsiw0_160",
+      "name": "閻奕格",
+      "short": "閻奕格",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
       "id": "band_qqiyec_35",
       "name": "小男孩樂團",
       "short": "小男孩樂團",
       "color": "#2ec4b6",
       "category": "樂團",
       "eventCount": 6
-    },
-    {
-      "id": "juiceboy",
-      "name": "Juice Boy",
-      "short": "Juice Boy",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 5
     },
     {
       "id": "ffo",
@@ -591,6 +599,14 @@
       "short": "慶記",
       "color": "#ffd166",
       "category": "團體",
+      "eventCount": 5
+    },
+    {
+      "id": "band_drsiw0_34",
+      "name": "羅文裕",
+      "short": "羅文裕",
+      "color": "#118ab2",
+      "category": "個人",
       "eventCount": 5
     },
     {
@@ -794,14 +810,6 @@
       "eventCount": 5
     },
     {
-      "id": "band_drsiw0_160",
-      "name": "閻奕格",
-      "short": "閻奕格",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 5
-    },
-    {
       "id": "band_drsiw0_14",
       "name": "翁鈺鈞",
       "short": "翁鈺鈞",
@@ -834,19 +842,19 @@
       "eventCount": 4
     },
     {
-      "id": "band_drsiw0_34",
-      "name": "羅文裕",
-      "short": "羅文裕",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 4
-    },
-    {
       "id": "band_6u8lrj_5",
       "name": "庸俗救星",
       "short": "庸俗救星",
       "color": "#118ab2",
       "category": "樂團",
+      "eventCount": 4
+    },
+    {
+      "id": "band_drsiw0_48",
+      "name": "李聖傑",
+      "short": "李聖傑",
+      "color": "#2ec4b6",
+      "category": "個人",
       "eventCount": 4
     },
     {
@@ -1122,14 +1130,6 @@
       "eventCount": 3
     },
     {
-      "id": "band_drsiw0_48",
-      "name": "李聖傑",
-      "short": "李聖傑",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
       "id": "band_drsiw0_54",
       "name": "王艷薇",
       "short": "王艷薇",
@@ -1278,6 +1278,14 @@
       "name": "郭書瑤",
       "short": "郭書瑤",
       "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_92",
+      "name": "曹雅雯",
+      "short": "曹雅雯",
+      "color": "#00b4d8",
       "category": "個人",
       "eventCount": 3
     },
@@ -1514,10 +1522,26 @@
       "eventCount": 3
     },
     {
+      "id": "band_drsiw0_156",
+      "name": "林亭翰",
+      "short": "林亭翰",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "band_6gp8um_53",
       "name": "丁噹",
       "short": "丁噹",
       "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_157",
+      "name": "戴曉君",
+      "short": "戴曉君",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 3
     },
@@ -1614,6 +1638,14 @@
       "name": "DJKenLin林軒",
       "short": "DJKenLin林軒",
       "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_6u8lrj_79",
+      "name": "黃祝賢儒",
+      "short": "黃祝賢儒",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 3
     },
@@ -1862,14 +1894,6 @@
       "name": "賴銘偉",
       "short": "賴銘偉",
       "color": "#3a86ff",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_92",
-      "name": "曹雅雯",
-      "short": "曹雅雯",
-      "color": "#00b4d8",
       "category": "個人",
       "eventCount": 2
     },
@@ -2258,27 +2282,11 @@
       "eventCount": 2
     },
     {
-      "id": "band_drsiw0_156",
-      "name": "林亭翰",
-      "short": "林亭翰",
-      "color": "#ffd166",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "sam3pay",
       "name": "SAM3PAY",
       "short": "SAM3PAY",
       "color": "#ff006e",
       "category": "樂團",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_157",
-      "name": "戴曉君",
-      "short": "戴曉君",
-      "color": "#fb5607",
-      "category": "個人",
       "eventCount": 2
     },
     {
@@ -2594,14 +2602,6 @@
       "eventCount": 2
     },
     {
-      "id": "band_6u8lrj_79",
-      "name": "黃祝賢儒",
-      "short": "黃祝賢儒",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "band_drsiw0_237",
       "name": "張羽靚",
       "short": "張羽靚",
@@ -2686,6 +2686,38 @@
       "name": "綠龍",
       "short": "綠龍",
       "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_270",
+      "name": "吳思賢",
+      "short": "吳思",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_271",
+      "name": "洪暐哲",
+      "short": "洪暐",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_272",
+      "name": "舞炯恩",
+      "short": "舞炯",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_273",
+      "name": "莊馨蒂",
+      "short": "莊馨",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 2
     },
@@ -9030,38 +9062,6 @@
       "name": "馬念先",
       "short": "馬念",
       "color": "#06d6a0",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_270",
-      "name": "吳思賢",
-      "short": "吳思",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_271",
-      "name": "洪暐哲",
-      "short": "洪暐",
-      "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_272",
-      "name": "舞炯恩",
-      "short": "舞炯",
-      "color": "#ff006e",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_273",
-      "name": "莊馨蒂",
-      "short": "莊馨",
-      "color": "#fb5607",
       "category": "個人",
       "eventCount": 1
     },
@@ -33908,6 +33908,166 @@
       "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
     },
     {
+      "id": "upcoming-row-898",
+      "date": "20261231",
+      "band": "band_drsiw0_48",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-899",
+      "date": "20261231",
+      "band": "band_drsiw0_73",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-900",
+      "date": "20261231",
+      "band": "band_drsiw0_92",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-901",
+      "date": "20261231",
+      "band": "band_drsiw0_160",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-902",
+      "date": "20261231",
+      "band": "band_drsiw0_34",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-903",
+      "date": "20261231",
+      "band": "band_drsiw0_270",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-904",
+      "date": "20261231",
+      "band": "band_drsiw0_272",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-905",
+      "date": "20261231",
+      "band": "band_drsiw0_157",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-906",
+      "date": "20261231",
+      "band": "band_drsiw0_21",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-907",
+      "date": "20261231",
+      "band": "band_drsiw0_271",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-908",
+      "date": "20261231",
+      "band": "band_drsiw0_156",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-909",
+      "date": "20261231",
+      "band": "band_drsiw0_273",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-910",
+      "date": "20261231",
+      "band": "band_6u8lrj_79",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-911",
+      "date": "20261231",
+      "band": "pizzali",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-912",
+      "date": "20261231",
+      "band": "fenix",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-913",
+      "date": "20261231",
+      "band": "juiceboy",
+      "time": "未公布",
+      "name": "屏東 2027 屏東縣跨年晚會・High歌之夜",
+      "location": "屏東市體育館前方草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -34963,6 +35123,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "0c310679-461c-410c-b51a-0f12c070bf1a",
-  "updatedAt": "2026-11-30T04:15:39.192Z"
+  "revision": "ab386a8d-92e4-45c5-b889-01640575f661",
+  "updatedAt": "2026-11-30T06:55:03.531Z"
 }
