@@ -922,6 +922,14 @@
       "eventCount": 4
     },
     {
+      "id": "band_drsiw0_90",
+      "name": "郭書瑤",
+      "short": "郭書瑤",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
       "id": "gary",
       "name": "洪紹欽 Gary",
       "short": "洪紹欽 Gary",
@@ -1274,18 +1282,18 @@
       "eventCount": 3
     },
     {
-      "id": "band_drsiw0_90",
-      "name": "郭書瑤",
-      "short": "郭書瑤",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
       "id": "band_drsiw0_92",
       "name": "曹雅雯",
       "short": "曹雅雯",
       "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_93",
+      "name": "陳孟賢",
+      "short": "陳孟賢",
+      "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 3
     },
@@ -1898,14 +1906,6 @@
       "eventCount": 2
     },
     {
-      "id": "band_drsiw0_93",
-      "name": "陳孟賢",
-      "short": "陳孟賢",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "band_drsiw0_94",
       "name": "沈文程",
       "short": "沈文程",
@@ -2106,6 +2106,14 @@
       "eventCount": 2
     },
     {
+      "id": "band_6gp8um_39",
+      "name": "林姍",
+      "short": "林姍",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "band_drsiw0_130",
       "name": "蕭煌奇",
       "short": "蕭煌奇",
@@ -2159,6 +2167,14 @@
       "short": "BUTTER RIOT",
       "color": "#8338ec",
       "category": "樂團",
+      "eventCount": 2
+    },
+    {
+      "id": "momo",
+      "name": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
+      "short": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
+      "color": "#3a86ff",
+      "category": "團體",
       "eventCount": 2
     },
     {
@@ -4274,14 +4290,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_6gp8um_39",
-      "name": "林姍",
-      "short": "林姍",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
       "id": "band_drsiw0_128",
       "name": "杜忻恬",
       "short": "杜忻恬",
@@ -4607,14 +4615,6 @@
       "short": "Isyana Sarasvati (ID)",
       "color": "#fb5607",
       "category": "樂團",
-      "eventCount": 1
-    },
-    {
-      "id": "momo",
-      "name": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
-      "short": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
-      "color": "#3a86ff",
-      "category": "團體",
       "eventCount": 1
     },
     {
@@ -9174,6 +9174,46 @@
       "name": "「當權力跨越國界」 《報導者》許詩愷 × 人權工作者 李明哲",
       "short": "「當",
       "color": "#ef476f",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_274",
+      "name": "荒山亮",
+      "short": "荒山",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_275",
+      "name": "吳美琳",
+      "short": "吳美",
+      "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_276",
+      "name": "王茉聿",
+      "short": "王茉",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6gp8um_108",
+      "name": "琳娜",
+      "short": "琳娜",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "kiris",
+      "name": "KIRIS",
+      "short": "KI",
+      "color": "#ff006e",
       "category": "樂團",
       "eventCount": 1
     },
@@ -34068,6 +34108,96 @@
       "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
+      "id": "upcoming-row-914",
+      "date": "20261231",
+      "band": "band_drsiw0_90",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-915",
+      "date": "20261231",
+      "band": "band_drsiw0_274",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-916",
+      "date": "20261231",
+      "band": "band_drsiw0_93",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-917",
+      "date": "20261231",
+      "band": "band_drsiw0_275",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-918",
+      "date": "20261231",
+      "band": "band_drsiw0_276",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-919",
+      "date": "20261231",
+      "band": "band_6gp8um_108",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-920",
+      "date": "20261231",
+      "band": "band_6gp8um_39",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-921",
+      "date": "20261231",
+      "band": "kiris",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
+      "id": "upcoming-row-922",
+      "date": "20261231",
+      "band": "momo",
+      "time": "15:00-00:30",
+      "name": "雲林 西螺跨年晚會・西螺羊漾紅",
+      "location": "雲林縣西螺大橋西側草坪",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B%E8%A5%BF%E5%81%B4%E8%8D%89%E5%9D%AA",
+      "note": "［免費］\n2027西螺跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、吳美琳、王茉聿、琳娜、林姍、KIRIS、MOMO家族。"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -35123,6 +35253,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "ab386a8d-92e4-45c5-b889-01640575f661",
-  "updatedAt": "2026-11-30T06:55:03.531Z"
+  "revision": "0dbda83f-368a-4bb2-a7f6-a8d62f153ca0",
+  "updatedAt": "2026-11-30T09:55:32.027Z"
 }
