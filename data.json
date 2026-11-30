@@ -258,6 +258,14 @@
       "eventCount": 8
     },
     {
+      "id": "band_drsiw0_20",
+      "name": "梁河懸",
+      "short": "梁河懸",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 8
+    },
+    {
       "id": "cholly",
       "name": "C.HOLLY",
       "short": "C.HOLLY",
@@ -343,14 +351,6 @@
       "short": "ARKis",
       "color": "#8338ec",
       "category": "團體",
-      "eventCount": 7
-    },
-    {
-      "id": "band_drsiw0_20",
-      "name": "梁河懸",
-      "short": "梁河懸",
-      "color": "#2ec4b6",
-      "category": "個人",
       "eventCount": 7
     },
     {
@@ -474,6 +474,14 @@
       "eventCount": 6
     },
     {
+      "id": "band_drsiw0_39",
+      "name": "脆樂團",
+      "short": "脆樂團",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 6
+    },
+    {
       "id": "band_drsiw0_50",
       "name": "黃宇寒",
       "short": "黃宇寒",
@@ -586,11 +594,11 @@
       "eventCount": 5
     },
     {
-      "id": "band_drsiw0_39",
-      "name": "脆樂團",
-      "short": "脆樂團",
-      "color": "#ffd166",
-      "category": "樂團",
+      "id": "yoyo",
+      "name": "YOYO 家族",
+      "short": "YOYO 家族",
+      "color": "#118ab2",
+      "category": "團體",
       "eventCount": 5
     },
     {
@@ -831,14 +839,6 @@
       "short": "羅文裕",
       "color": "#118ab2",
       "category": "個人",
-      "eventCount": 4
-    },
-    {
-      "id": "yoyo",
-      "name": "YOYO 家族",
-      "short": "YOYO 家族",
-      "color": "#118ab2",
-      "category": "團體",
       "eventCount": 4
     },
     {
@@ -27444,6 +27444,16 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、鼓鼓 呂思緯、粗大Band、郁欣、忻恩CN等。"
     },
     {
+      "id": "upcoming-row-884",
+      "date": "20261205",
+      "band": "band_drsiw0_20",
+      "time": "10:00-17:00",
+      "name": "桃園 桃食安心健康永續嘉年華",
+      "location": "桃園藝文廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E8%97%9D%E6%96%87%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n包含梁河懸、Crispy脆樂團、YOYO家族演出。"
+    },
+    {
       "id": "upcoming-row-85",
       "date": "20261206",
       "band": "AmazingShow",
@@ -27672,6 +27682,26 @@
       "location": "台南市大東橋商圈",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%A4%A7%E6%9D%B1%E6%A9%8B%E5%95%86%E5%9C%88",
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
+    },
+    {
+      "id": "upcoming-row-885",
+      "date": "20261206",
+      "band": "band_drsiw0_39",
+      "time": "10:00-17:00",
+      "name": "桃園 桃食安心健康永續嘉年華",
+      "location": "桃園藝文廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E8%97%9D%E6%96%87%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n包含梁河懸、Crispy脆樂團、YOYO家族演出。"
+    },
+    {
+      "id": "upcoming-row-886",
+      "date": "20261206",
+      "band": "yoyo",
+      "time": "10:00-17:00",
+      "name": "桃園 桃食安心健康永續嘉年華",
+      "location": "桃園藝文廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E8%97%9D%E6%96%87%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n包含梁河懸、Crispy脆樂團、YOYO家族演出。"
     },
     {
       "id": "upcoming-row-580",
@@ -34759,6 +34789,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "c54ae161-74ff-4c59-9351-bd16ca7e0b61",
-  "updatedAt": "2026-11-29T22:07:37.023Z"
+  "revision": "e21f31de-ff44-489a-b7b4-bed20ed43f31",
+  "updatedAt": "2026-11-30T00:52:00.760Z"
 }
