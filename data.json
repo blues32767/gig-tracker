@@ -82,6 +82,14 @@
       "eventCount": 16
     },
     {
+      "id": "band_6gp8um_61",
+      "name": "團名",
+      "short": "團名",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 15
+    },
+    {
       "id": "band_drsiw0_25",
       "name": "許富凱",
       "short": "許富凱",
@@ -95,14 +103,6 @@
       "short": "吳霏 FEI",
       "color": "#3a86ff",
       "category": "個人",
-      "eventCount": 14
-    },
-    {
-      "id": "band_6gp8um_61",
-      "name": "團名",
-      "short": "團名",
-      "color": "#118ab2",
-      "category": "樂團",
       "eventCount": 14
     },
     {
@@ -35138,6 +35138,16 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
+      "id": "upcoming-row-993",
+      "date": "20261231",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -36193,6 +36203,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "2e19d1f8-d525-438d-9cc5-421a211ba52d",
-  "updatedAt": "2026-11-30T22:08:42.370Z"
+  "revision": "42ca8ef0-665e-4399-96a1-57d297e58024",
+  "updatedAt": "2026-11-30T22:14:14.272Z"
 }
