@@ -9218,6 +9218,86 @@
       "eventCount": 1
     },
     {
+      "id": "janice",
+      "name": "Janice",
+      "short": "Ja",
+      "color": "#fb5607",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_277",
+      "name": "吳恩賢",
+      "short": "吳恩",
+      "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_278",
+      "name": "羅文翰",
+      "short": "羅文",
+      "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "osn",
+      "name": "高瀚宣OSN",
+      "short": "高瀚",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_279",
+      "name": "陳漢典",
+      "short": "陳漢",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_280",
+      "name": "洪皓哲",
+      "short": "洪皓",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_281",
+      "name": "莊蕾蒂",
+      "short": "莊蕾",
+      "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_282",
+      "name": "林亨翰",
+      "short": "林亨",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_283",
+      "name": "舞翔恩",
+      "short": "舞翔",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6gp8um_109",
+      "name": "凱莉",
+      "short": "凱莉",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
       "id": "laniyaro",
       "name": "馬太鞍部落青年 Laniyaro’",
       "short": "馬太鞍部落青年 Laniyaro’",
@@ -33761,11 +33841,11 @@
       "id": "upcoming-row-854",
       "date": "20261231",
       "band": "band_drsiw0_48",
-      "time": "未公布",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-855",
@@ -33775,27 +33855,27 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-856",
       "date": "20261231",
       "band": "band_drsiw0_92",
-      "time": "未公布",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-857",
       "date": "20261231",
       "band": "fenix",
-      "time": "未公布",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-858",
@@ -33805,7 +33885,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-859",
@@ -33815,7 +33895,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-860",
@@ -33825,17 +33905,17 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-861",
       "date": "20261231",
       "band": "pizzali",
-      "time": "未公布",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-862",
@@ -33845,7 +33925,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-863",
@@ -33855,7 +33935,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-864",
@@ -33865,27 +33945,27 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-865",
       "date": "20261231",
       "band": "juiceboy",
-      "time": "未公布",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-866",
       "date": "20261231",
       "band": "band_drsiw0_157",
-      "time": "未公布",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-867",
@@ -33895,7 +33975,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-868",
@@ -33905,7 +33985,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-869",
@@ -33915,7 +33995,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-870",
@@ -33925,7 +34005,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-881",
@@ -33935,7 +34015,7 @@
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。"
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-882",
@@ -34206,6 +34286,106 @@
       "location": "屏東市體育館前方草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E5%B8%82%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E6%96%B9%E8%8D%89%E7%9A%AE",
       "note": "［免費］\n2027跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
+    },
+    {
+      "id": "upcoming-row-924",
+      "date": "20261231",
+      "band": "janice",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-925",
+      "date": "20261231",
+      "band": "band_drsiw0_277",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-926",
+      "date": "20261231",
+      "band": "band_drsiw0_278",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-927",
+      "date": "20261231",
+      "band": "osn",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-928",
+      "date": "20261231",
+      "band": "band_drsiw0_279",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-929",
+      "date": "20261231",
+      "band": "band_drsiw0_280",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-930",
+      "date": "20261231",
+      "band": "band_drsiw0_281",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-931",
+      "date": "20261231",
+      "band": "band_drsiw0_282",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-932",
+      "date": "20261231",
+      "band": "band_drsiw0_283",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-933",
+      "date": "20261231",
+      "band": "band_6gp8um_109",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
       "id": "upcoming-row-447",
@@ -35263,6 +35443,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "bc629508-669e-45e7-9050-673ca7906bc5",
-  "updatedAt": "2026-11-30T13:05:43.785Z"
+  "revision": "1f794423-2818-4aae-9434-53047d70b00b",
+  "updatedAt": "2026-11-30T13:11:05.232Z"
 }
