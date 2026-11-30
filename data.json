@@ -79,7 +79,7 @@
       "short": "...",
       "color": "#ffd166",
       "category": "樂團",
-      "eventCount": 15
+      "eventCount": 16
     },
     {
       "id": "band_drsiw0_25",
@@ -106,6 +106,14 @@
       "eventCount": 13
     },
     {
+      "id": "band_6gp8um_61",
+      "name": "團名",
+      "short": "團名",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 13
+    },
+    {
       "id": "fenix",
       "name": "FEniX",
       "short": "FEniX",
@@ -119,14 +127,6 @@
       "short": "玖壹壹",
       "color": "#118ab2",
       "category": "團體",
-      "eventCount": 12
-    },
-    {
-      "id": "band_6gp8um_61",
-      "name": "團名",
-      "short": "團名",
-      "color": "#118ab2",
-      "category": "樂團",
       "eventCount": 12
     },
     {
@@ -27800,6 +27800,26 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
+      "id": "upcoming-row-985",
+      "date": "20261205",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "高雄 下酒祭 FEAT. 日本",
+      "location": "高雄流行音樂中心海風廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83%E6%B5%B7%E9%A2%A8%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n本祭演出時間尚未公布|*蛋頭 BG8LOCC、存在証明、庸俗救星、DSPS、工口紳士 Ero Gent、宅邦戰隊、JP THE WAVY [JP]、薄荷綠工廠 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
+      "id": "upcoming-row-986",
+      "date": "20261205",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "高雄 下酒祭 FEAT. 日本",
+      "location": "高雄流行音樂中心海風廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83%E6%B5%B7%E9%A2%A8%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n本祭演出時間尚未公布|*蛋頭 BG8LOCC、存在証明、庸俗救星、DSPS、工口紳士 Ero Gent、宅邦戰隊、JP THE WAVY [JP]、薄荷綠工廠 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
       "id": "upcoming-row-71",
       "date": "20261206",
       "band": "band_6u8lrj_5",
@@ -36105,6 +36125,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "6b7bc3a9-583f-4eac-878c-98096b348b9d",
-  "updatedAt": "2026-11-30T19:15:41.382Z"
+  "revision": "aba612b1-53e1-4a8d-bd5a-d7df36db6754",
+  "updatedAt": "2026-11-30T21:53:18.446Z"
 }
