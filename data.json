@@ -90,18 +90,18 @@
       "eventCount": 14
     },
     {
-      "id": "trash",
-      "name": "TRASH",
-      "short": "TRASH",
-      "color": "#06d6a0",
-      "category": "樂團",
-      "eventCount": 13
-    },
-    {
       "id": "band_l0o0l9",
       "name": "...",
       "short": "...",
       "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 14
+    },
+    {
+      "id": "trash",
+      "name": "TRASH",
+      "short": "TRASH",
+      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 13
     },
@@ -474,6 +474,14 @@
       "eventCount": 6
     },
     {
+      "id": "joyce",
+      "name": "JOYCE 就以斯",
+      "short": "就以斯",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
       "id": "band_drsiw0_18",
       "name": "黃偉晉",
       "short": "黃偉晉",
@@ -594,10 +602,10 @@
       "eventCount": 6
     },
     {
-      "id": "joyce",
-      "name": "JOYCE 就以斯",
-      "short": "就以斯",
-      "color": "#ff006e",
+      "id": "band_drsiw0_14",
+      "name": "翁鈺鈞",
+      "short": "翁鈺鈞",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 5
     },
@@ -810,14 +818,6 @@
       "eventCount": 5
     },
     {
-      "id": "band_drsiw0_14",
-      "name": "翁鈺鈞",
-      "short": "翁鈺鈞",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 4
-    },
-    {
       "id": "band_6gp8um_4",
       "name": "品冠",
       "short": "品冠",
@@ -862,6 +862,14 @@
       "name": "洪佩瑜",
       "short": "洪佩瑜",
       "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
+      "id": "band_drsiw0_57",
+      "name": "阿跨面",
+      "short": "阿跨面",
+      "color": "#00b4d8",
       "category": "個人",
       "eventCount": 4
     },
@@ -1058,6 +1066,14 @@
       "eventCount": 3
     },
     {
+      "id": "buy",
+      "name": "Bu$y",
+      "short": "Bu$y",
+      "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "band_drsiw0_19",
       "name": "邱淑蟬",
       "short": "邱淑蟬",
@@ -1142,14 +1158,6 @@
       "name": "王艷薇",
       "short": "王艷薇",
       "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
-      "id": "band_drsiw0_57",
-      "name": "阿跨面",
-      "short": "阿跨面",
-      "color": "#00b4d8",
       "category": "個人",
       "eventCount": 3
     },
@@ -1298,6 +1306,14 @@
       "eventCount": 3
     },
     {
+      "id": "band_drsiw0_94",
+      "name": "沈文程",
+      "short": "沈文程",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "sonnie",
       "name": "SONNIE 桑尼",
       "short": "SONNIE 桑尼",
@@ -1438,6 +1454,14 @@
       "name": "草屯囝仔",
       "short": "草屯囝仔",
       "color": "#118ab2",
+      "category": "團體",
+      "eventCount": 3
+    },
+    {
+      "id": "momo",
+      "name": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
+      "short": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
+      "color": "#3a86ff",
       "category": "團體",
       "eventCount": 3
     },
@@ -1698,14 +1722,6 @@
       "eventCount": 2
     },
     {
-      "id": "buy",
-      "name": "Bu$y",
-      "short": "Bu$y",
-      "color": "#3a86ff",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "pia",
       "name": "PiA 吳蓓雅",
       "short": "吳蓓雅",
@@ -1775,6 +1791,14 @@
       "short": "施文彬",
       "color": "#3a86ff",
       "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_35",
+      "name": "黑旋風",
+      "short": "黑旋風",
+      "color": "#8338ec",
+      "category": "樂團",
       "eventCount": 2
     },
     {
@@ -1874,6 +1898,14 @@
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_81",
+      "name": "葉璦菱",
+      "short": "葉璦菱",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "bido",
       "name": "BIDO",
       "short": "BIDO",
@@ -1918,14 +1950,6 @@
       "name": "賴銘偉",
       "short": "賴銘偉",
       "color": "#3a86ff",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_94",
-      "name": "沈文程",
-      "short": "沈文程",
-      "color": "#118ab2",
       "category": "個人",
       "eventCount": 2
     },
@@ -2183,14 +2207,6 @@
       "short": "BUTTER RIOT",
       "color": "#8338ec",
       "category": "樂團",
-      "eventCount": 2
-    },
-    {
-      "id": "momo",
-      "name": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
-      "short": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
-      "color": "#3a86ff",
-      "category": "團體",
       "eventCount": 2
     },
     {
@@ -2922,14 +2938,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_drsiw0_35",
-      "name": "黑旋風",
-      "short": "黑旋風",
-      "color": "#8338ec",
-      "category": "樂團",
-      "eventCount": 1
-    },
-    {
       "id": "band_drsiw0_36",
       "name": "陳以諾",
       "short": "陳以諾",
@@ -3607,14 +3615,6 @@
       "short": "蒙古 UUHAI",
       "color": "#06d6a0",
       "category": "樂團",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_81",
-      "name": "葉璦菱",
-      "short": "葉璦菱",
-      "color": "#118ab2",
-      "category": "個人",
       "eventCount": 1
     },
     {
@@ -9375,6 +9375,30 @@
       "short": "KT",
       "color": "#8338ec",
       "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_285",
+      "name": "戴梅君",
+      "short": "戴梅",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_286",
+      "name": "魏嘉榆",
+      "short": "魏嘉",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_287",
+      "name": "邱振哲",
+      "short": "邱振",
+      "color": "#3a86ff",
+      "category": "個人",
       "eventCount": 1
     },
     {
@@ -34620,6 +34644,126 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
+      "id": "upcoming-row-950",
+      "date": "20261231",
+      "band": "band_drsiw0_94",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-951",
+      "date": "20261231",
+      "band": "band_drsiw0_81",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-952",
+      "date": "20261231",
+      "band": "band_drsiw0_285",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-953",
+      "date": "20261231",
+      "band": "band_drsiw0_14",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-954",
+      "date": "20261231",
+      "band": "band_drsiw0_35",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-955",
+      "date": "20261231",
+      "band": "band_drsiw0_57",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-956",
+      "date": "20261231",
+      "band": "band_drsiw0_286",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-957",
+      "date": "20261231",
+      "band": "band_drsiw0_287",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-958",
+      "date": "20261231",
+      "band": "joyce",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-959",
+      "date": "20261231",
+      "band": "buy",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-960",
+      "date": "20261231",
+      "band": "momo",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
+      "id": "upcoming-row-961",
+      "date": "20261231",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "屏東 鹽埔鄉跨年晚會",
+      "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
+      "note": "［免費］\n卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族,主持人為梅東生、林芳淇。"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -35675,6 +35819,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "c468c463-924e-44b4-b426-91e607cc4aca",
-  "updatedAt": "2026-11-30T16:09:46.259Z"
+  "revision": "ec103bef-a1a6-4a41-a6c8-47241de54eb6",
+  "updatedAt": "2026-11-30T16:14:36.181Z"
 }
