@@ -34923,7 +34923,7 @@
       "id": "upcoming-row-950",
       "date": "20261231",
       "band": "band_drsiw0_94",
-      "time": "未公布",
+      "time": "18:30-00:30",
       "name": "屏東 鹽埔鄉跨年晚會",
       "location": "屏東縣鹽埔鄉鹽埔國中前重劃區",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E9%B9%BD%E5%9F%94%E9%84%89%E9%B9%BD%E5%9F%94%E5%9C%8B%E4%B8%AD%E5%89%8D%E9%87%8D%E5%8A%83%E5%8D%80",
@@ -36105,6 +36105,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "908dd98c-c0aa-4cd2-bf7b-006a2ccb328c",
-  "updatedAt": "2026-11-30T19:10:38.149Z"
+  "revision": "6b7bc3a9-583f-4eac-878c-98096b348b9d",
+  "updatedAt": "2026-11-30T19:15:41.382Z"
 }
