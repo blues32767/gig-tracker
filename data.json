@@ -106,6 +106,14 @@
       "eventCount": 13
     },
     {
+      "id": "fenix",
+      "name": "FEniX",
+      "short": "FEniX",
+      "color": "#8338ec",
+      "category": "團體",
+      "eventCount": 12
+    },
+    {
       "id": "band_drsiw0_27",
       "name": "玖壹壹",
       "short": "玖壹壹",
@@ -135,14 +143,6 @@
       "short": "婁峻碩",
       "color": "#3a86ff",
       "category": "個人",
-      "eventCount": 11
-    },
-    {
-      "id": "fenix",
-      "name": "FEniX",
-      "short": "FEniX",
-      "color": "#8338ec",
-      "category": "團體",
       "eventCount": 11
     },
     {
@@ -338,6 +338,14 @@
       "eventCount": 7
     },
     {
+      "id": "ffo",
+      "name": "F.F.O",
+      "short": "F.F.O",
+      "color": "#00b4d8",
+      "category": "團體",
+      "eventCount": 7
+    },
+    {
       "id": "NeciKen",
       "name": "南西肯恩",
       "short": "南西肯恩",
@@ -365,6 +373,14 @@
       "id": "band_drsiw0_21",
       "name": "林可綸",
       "short": "林可綸",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 7
+    },
+    {
+      "id": "band_drsiw0_34",
+      "name": "羅文裕",
+      "short": "羅文裕",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 7
@@ -466,14 +482,6 @@
       "eventCount": 6
     },
     {
-      "id": "ffo",
-      "name": "F.F.O",
-      "short": "F.F.O",
-      "color": "#00b4d8",
-      "category": "團體",
-      "eventCount": 6
-    },
-    {
       "id": "joyce",
       "name": "JOYCE 就以斯",
       "short": "就以斯",
@@ -503,14 +511,6 @@
       "short": "無妄合作社",
       "color": "#ef476f",
       "category": "樂團",
-      "eventCount": 6
-    },
-    {
-      "id": "band_drsiw0_34",
-      "name": "羅文裕",
-      "short": "羅文裕",
-      "color": "#118ab2",
-      "category": "個人",
       "eventCount": 6
     },
     {
@@ -970,6 +970,14 @@
       "eventCount": 4
     },
     {
+      "id": "zoomie",
+      "name": "柔米 Zoomie",
+      "short": "柔米 Zoomie",
+      "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
       "id": "band_6gp8um_38",
       "name": "旅人",
       "short": "旅人",
@@ -1110,6 +1118,14 @@
       "name": "李翊君",
       "short": "李翊君",
       "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_38",
+      "name": "吳汶芳",
+      "short": "吳汶芳",
+      "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 3
     },
@@ -1342,14 +1358,6 @@
       "name": "CJ Mit",
       "short": "CJ Mit",
       "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
-      "id": "zoomie",
-      "name": "柔米 Zoomie",
-      "short": "柔米 Zoomie",
-      "color": "#3a86ff",
       "category": "個人",
       "eventCount": 3
     },
@@ -1807,14 +1815,6 @@
       "short": "黑旋風",
       "color": "#8338ec",
       "category": "樂團",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_38",
-      "name": "吳汶芳",
-      "short": "吳汶芳",
-      "color": "#2ec4b6",
-      "category": "個人",
       "eventCount": 2
     },
     {
@@ -2434,6 +2434,14 @@
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_170",
+      "name": "江美琪",
+      "short": "江美琪",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "band_6u8lrj_51",
       "name": "多重宇宙",
       "short": "多重宇宙",
@@ -2791,6 +2799,38 @@
       "short": "莊馨",
       "color": "#fb5607",
       "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_6u8lrj_89",
+      "name": "吉那罐子",
+      "short": "吉那",
+      "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_maaxir_18",
+      "name": "黃子軒與山平快",
+      "short": "黃子",
+      "color": "#2ec4b6",
+      "category": "樂團",
+      "eventCount": 2
+    },
+    {
+      "id": "band_6u8lrj_90",
+      "name": "烏魚老友",
+      "short": "烏魚",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "kts",
+      "name": "KTS烤吐司人聲樂團",
+      "short": "KT",
+      "color": "#06d6a0",
+      "category": "樂團",
       "eventCount": 2
     },
     {
@@ -5615,14 +5655,6 @@
       "short": "luv",
       "color": "#06d6a0",
       "category": "樂團",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_170",
-      "name": "江美琪",
-      "short": "江美琪",
-      "color": "#8338ec",
-      "category": "個人",
       "eventCount": 1
     },
     {
@@ -9322,43 +9354,11 @@
       "eventCount": 1
     },
     {
-      "id": "band_6u8lrj_89",
-      "name": "吉那罐子",
-      "short": "吉那",
-      "color": "#00b4d8",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_maaxir_18",
-      "name": "黃子軒與山平快",
-      "short": "黃子",
-      "color": "#2ec4b6",
-      "category": "樂團",
-      "eventCount": 1
-    },
-    {
       "id": "band_drsiw0_284",
       "name": "曾仲瑋",
       "short": "曾仲",
       "color": "#ef476f",
       "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_6u8lrj_90",
-      "name": "烏魚老友",
-      "short": "烏魚",
-      "color": "#ffd166",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "kts",
-      "name": "KTS烤吐司人聲樂團",
-      "short": "KT",
-      "color": "#06d6a0",
-      "category": "樂團",
       "eventCount": 1
     },
     {
@@ -9439,6 +9439,14 @@
       "short": "Vu",
       "color": "#06d6a0",
       "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_288",
+      "name": "楊淑喻",
+      "short": "楊淑",
+      "color": "#118ab2",
+      "category": "個人",
       "eventCount": 1
     },
     {
@@ -32224,6 +32232,56 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、彩排及聚星唱客音樂會。\n包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O等演出。"
     },
     {
+      "id": "upcoming-row-972",
+      "date": "20261219",
+      "band": "band_drsiw0_170",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-973",
+      "date": "20261219",
+      "band": "band_drsiw0_38",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-974",
+      "date": "20261219",
+      "band": "band_drsiw0_34",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-975",
+      "date": "20261219",
+      "band": "band_6u8lrj_89",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-976",
+      "date": "20261219",
+      "band": "fenix",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
       "id": "upcoming-row-357",
       "date": "20261220",
       "band": "AmazingShow",
@@ -32462,6 +32520,66 @@
       "location": "桃園市龍潭區建林里中正路三林段500號",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E9%BE%8D%E6%BD%AD%E5%8D%80%E5%BB%BA%E6%9E%97%E9%87%8C%E4%B8%AD%E6%AD%A3%E8%B7%AF%E4%B8%89%E6%9E%97%E6%AE%B5500%E8%99%9F",
       "note": "［免費］\n包含開館儀式、街頭藝人、彩排及聚星唱客音樂會。\n包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O等演出。"
+    },
+    {
+      "id": "upcoming-row-977",
+      "date": "20261220",
+      "band": "ffo",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-978",
+      "date": "20261220",
+      "band": "band_drsiw0_288",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-979",
+      "date": "20261220",
+      "band": "zoomie",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-980",
+      "date": "20261220",
+      "band": "band_6u8lrj_90",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-981",
+      "date": "20261220",
+      "band": "band_maaxir_18",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
+    },
+    {
+      "id": "upcoming-row-982",
+      "date": "20261220",
+      "band": "kts",
+      "time": "15:00-18:00",
+      "name": "桃園 聚星唱客音樂會",
+      "location": "桃園市客家文化館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8",
+      "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。"
     },
     {
       "id": "upcoming-row-596",
@@ -35959,6 +36077,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "ab379040-7355-4771-abd0-4c206efa0066",
-  "updatedAt": "2026-11-30T18:55:00.363Z"
+  "revision": "ae1ab509-2dd3-46d7-9ad2-4df191ed4d06",
+  "updatedAt": "2026-11-30T18:57:29.930Z"
 }
