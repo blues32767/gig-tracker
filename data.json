@@ -146,6 +146,14 @@
       "eventCount": 11
     },
     {
+      "id": "captainlu",
+      "name": "盧廣仲",
+      "short": "盧廣仲",
+      "color": "#36cc00",
+      "category": "個人",
+      "eventCount": 10
+    },
+    {
       "id": "WhoCares",
       "name": "胡凱兒",
       "short": "胡凱兒",
@@ -200,14 +208,6 @@
       "color": "#00b4d8",
       "category": "個人",
       "eventCount": 10
-    },
-    {
-      "id": "captainlu",
-      "name": "盧廣仲",
-      "short": "盧廣仲",
-      "color": "#36cc00",
-      "category": "個人",
-      "eventCount": 9
     },
     {
       "id": "WendyWander",
@@ -279,6 +279,14 @@
       "short": "C.HOLLY",
       "color": "#3a86ff",
       "category": "個人",
+      "eventCount": 8
+    },
+    {
+      "id": "band_drsiw0_58",
+      "name": "麋先生",
+      "short": "麋先生",
+      "color": "#2ec4b6",
+      "category": "樂團",
       "eventCount": 8
     },
     {
@@ -399,14 +407,6 @@
       "short": "羅文裕",
       "color": "#118ab2",
       "category": "個人",
-      "eventCount": 7
-    },
-    {
-      "id": "band_drsiw0_58",
-      "name": "麋先生",
-      "short": "麋先生",
-      "color": "#2ec4b6",
-      "category": "樂團",
       "eventCount": 7
     },
     {
@@ -818,6 +818,14 @@
       "eventCount": 5
     },
     {
+      "id": "band_drsiw0_174",
+      "name": "戴愛玲",
+      "short": "戴愛玲",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 5
+    },
+    {
       "id": "band_6gp8um_4",
       "name": "品冠",
       "short": "品冠",
@@ -903,6 +911,22 @@
       "short": "西屯純愛組",
       "color": "#ffd166",
       "category": "團體",
+      "eventCount": 4
+    },
+    {
+      "id": "gummyb",
+      "name": "Gummy B × 陳嫺靜",
+      "short": "Gummy B × 陳嫺靜",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
+      "id": "band_drsiw0_82",
+      "name": "八三夭",
+      "short": "八三夭",
+      "color": "#06d6a0",
+      "category": "樂團",
       "eventCount": 4
     },
     {
@@ -1047,14 +1071,6 @@
       "short": "多情牛奶糖",
       "color": "#06d6a0",
       "category": "樂團",
-      "eventCount": 4
-    },
-    {
-      "id": "band_drsiw0_174",
-      "name": "戴愛玲",
-      "short": "戴愛玲",
-      "color": "#ffd166",
-      "category": "個人",
       "eventCount": 4
     },
     {
@@ -1250,14 +1266,6 @@
       "eventCount": 3
     },
     {
-      "id": "gummyb",
-      "name": "Gummy B × 陳嫺靜",
-      "short": "Gummy B × 陳嫺靜",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
       "id": "pallas",
       "name": "PALLAS",
       "short": "PALLAS",
@@ -1278,14 +1286,6 @@
       "name": "粹垢TRAEGO",
       "short": "粹垢TRAEGO",
       "color": "#ef476f",
-      "category": "樂團",
-      "eventCount": 3
-    },
-    {
-      "id": "band_drsiw0_82",
-      "name": "八三夭",
-      "short": "八三夭",
-      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 3
     },
@@ -1862,6 +1862,14 @@
       "name": "鄒序",
       "short": "鄒序",
       "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_49",
+      "name": "孫盛希",
+      "short": "孫盛希",
+      "color": "#ef476f",
       "category": "個人",
       "eventCount": 2
     },
@@ -3231,14 +3239,6 @@
       "short": "火星",
       "color": "#3a86ff",
       "category": "樂團",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_49",
-      "name": "孫盛希",
-      "short": "孫盛希",
-      "color": "#ef476f",
-      "category": "個人",
       "eventCount": 1
     },
     {
@@ -9487,6 +9487,30 @@
       "short": "鳳小",
       "color": "#00b4d8",
       "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "alin",
+      "name": "A-Lin",
+      "short": "A-",
+      "color": "#2ec4b6",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "5566",
+      "name": "5566",
+      "short": "55",
+      "color": "#ef476f",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "yena",
+      "name": "YENA",
+      "short": "YE",
+      "color": "#ffd166",
+      "category": "樂團",
       "eventCount": 1
     },
     {
@@ -35292,6 +35316,96 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
+      "id": "upcoming-row-1006",
+      "date": "20261231",
+      "band": "captainlu",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1007",
+      "date": "20261231",
+      "band": "band_drsiw0_82",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1008",
+      "date": "20261231",
+      "band": "alin",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1009",
+      "date": "20261231",
+      "band": "band_drsiw0_58",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1010",
+      "date": "20261231",
+      "band": "band_drsiw0_174",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1011",
+      "date": "20261231",
+      "band": "band_drsiw0_49",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1012",
+      "date": "20261231",
+      "band": "5566",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1013",
+      "date": "20261231",
+      "band": "gummyb",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
+      "id": "upcoming-row-1014",
+      "date": "20261231",
+      "band": "yena",
+      "time": "19:00-01:00",
+      "name": "台北 2027 臺北最HIGH新年城",
+      "location": "臺北市政府前市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%89%8D%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -36347,6 +36461,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "18af2f43-7f79-4575-9cde-9f83ed9ca438",
-  "updatedAt": "2026-12-01T03:52:57.353Z"
+  "revision": "75b5d1a3-3cec-4f19-ba3c-4db6a82b7526",
+  "updatedAt": "2026-12-01T03:55:56.403Z"
 }
