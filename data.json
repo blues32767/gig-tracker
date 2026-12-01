@@ -79,7 +79,7 @@
       "short": "...",
       "color": "#ffd166",
       "category": "樂團",
-      "eventCount": 16
+      "eventCount": 17
     },
     {
       "id": "band_6gp8um_61",
@@ -30426,6 +30426,16 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
+      "id": "upcoming-row-1019",
+      "date": "20261212",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "台北 寫信馬拉松",
+      "location": "台北市華山 1914 文創園區中 4A 館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%8F%AF%E5%B1%B1%201914%20%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80%E4%B8%AD%204A%20%E9%A4%A8",
+      "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
       "id": "upcoming-row-92",
       "date": "20261213",
       "band": "band_drsiw0_58",
@@ -36501,6 +36511,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "70829aae-1ea9-432c-955b-c8f70b7777e1",
-  "updatedAt": "2026-12-01T04:18:25.328Z"
+  "revision": "b31fb60e-ee03-42e0-8071-e7bf71504e98",
+  "updatedAt": "2026-12-01T04:34:13.571Z"
 }
