@@ -58,20 +58,20 @@
       "eventCount": 18
     },
     {
+      "id": "band_nmq1yt",
+      "name": "鼓鼓 呂思緯",
+      "short": "鼓鼓 呂思緯",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 17
+    },
+    {
       "id": "pizzali",
       "name": "PIZZALI",
       "short": "PIZZALI",
       "color": "#06d6a0",
       "category": "個人",
       "eventCount": 17
-    },
-    {
-      "id": "band_nmq1yt",
-      "name": "鼓鼓 呂思緯",
-      "short": "鼓鼓 呂思緯",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 16
     },
     {
       "id": "band_l0o0l9",
@@ -106,6 +106,14 @@
       "eventCount": 14
     },
     {
+      "id": "band_drsiw0_27",
+      "name": "玖壹壹",
+      "short": "玖壹壹",
+      "color": "#118ab2",
+      "category": "團體",
+      "eventCount": 13
+    },
+    {
       "id": "trash",
       "name": "TRASH",
       "short": "TRASH",
@@ -118,14 +126,6 @@
       "name": "FEniX",
       "short": "FEniX",
       "color": "#8338ec",
-      "category": "團體",
-      "eventCount": 12
-    },
-    {
-      "id": "band_drsiw0_27",
-      "name": "玖壹壹",
-      "short": "玖壹壹",
-      "color": "#118ab2",
       "category": "團體",
       "eventCount": 12
     },
@@ -218,6 +218,14 @@
       "eventCount": 9
     },
     {
+      "id": "unus",
+      "name": "U:NUS",
+      "short": "U:NUS",
+      "color": "#2ec4b6",
+      "category": "團體",
+      "eventCount": 9
+    },
+    {
       "id": "ozone",
       "name": "Ozone",
       "short": "Ozone",
@@ -230,6 +238,14 @@
       "name": "魏嘉瑩",
       "short": "魏嘉瑩",
       "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 9
+    },
+    {
+      "id": "band_drsiw0_138",
+      "name": "蕭秉治",
+      "short": "蕭秉治",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 9
     },
@@ -247,14 +263,6 @@
       "short": "溫室雜草",
       "color": "#8338ec",
       "category": "樂團",
-      "eventCount": 8
-    },
-    {
-      "id": "unus",
-      "name": "U:NUS",
-      "short": "U:NUS",
-      "color": "#2ec4b6",
-      "category": "團體",
       "eventCount": 8
     },
     {
@@ -290,10 +298,26 @@
       "eventCount": 8
     },
     {
+      "id": "band_drsiw0_73",
+      "name": "高爾宣",
+      "short": "高爾宣",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 8
+    },
+    {
       "id": "sinby",
       "name": "欣菲 Sinby",
       "short": "欣菲",
       "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 8
+    },
+    {
+      "id": "band_drsiw0_85",
+      "name": "蕭景鴻",
+      "short": "蕭景鴻",
+      "color": "#06d6a0",
       "category": "個人",
       "eventCount": 8
     },
@@ -311,14 +335,6 @@
       "short": "上山",
       "color": "#ef476f",
       "category": "樂團",
-      "eventCount": 8
-    },
-    {
-      "id": "band_drsiw0_138",
-      "name": "蕭秉治",
-      "short": "蕭秉治",
-      "color": "#fb5607",
-      "category": "個人",
       "eventCount": 8
     },
     {
@@ -402,14 +418,6 @@
       "eventCount": 7
     },
     {
-      "id": "band_drsiw0_73",
-      "name": "高爾宣",
-      "short": "高爾宣",
-      "color": "#ef476f",
-      "category": "個人",
-      "eventCount": 7
-    },
-    {
       "id": "band_6gp8um_25",
       "name": "陳華",
       "short": "陳華",
@@ -422,14 +430,6 @@
       "name": "周湯豪",
       "short": "周湯豪",
       "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 7
-    },
-    {
-      "id": "band_drsiw0_85",
-      "name": "蕭景鴻",
-      "short": "蕭景鴻",
-      "color": "#06d6a0",
       "category": "個人",
       "eventCount": 7
     },
@@ -1282,6 +1282,14 @@
       "eventCount": 3
     },
     {
+      "id": "band_drsiw0_82",
+      "name": "八三夭",
+      "short": "八三夭",
+      "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 3
+    },
+    {
       "id": "belish",
       "name": "BELISH",
       "short": "BELISH",
@@ -1402,6 +1410,14 @@
       "eventCount": 3
     },
     {
+      "id": "band_drsiw0_114",
+      "name": "安心亞",
+      "short": "安心亞",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "multiversemu",
       "name": "Multiverse Music",
       "short": "Multiverse Music",
@@ -1430,6 +1446,14 @@
       "name": "阿布絲",
       "short": "阿布絲",
       "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_130",
+      "name": "蕭煌奇",
+      "short": "蕭煌奇",
+      "color": "#ffd166",
       "category": "個人",
       "eventCount": 3
     },
@@ -1930,14 +1954,6 @@
       "eventCount": 2
     },
     {
-      "id": "band_drsiw0_82",
-      "name": "八三夭",
-      "short": "八三夭",
-      "color": "#06d6a0",
-      "category": "樂團",
-      "eventCount": 2
-    },
-    {
       "id": "band_6u8lrj_22",
       "name": "河北彩花",
       "short": "河北彩花",
@@ -2058,14 +2074,6 @@
       "eventCount": 2
     },
     {
-      "id": "band_drsiw0_114",
-      "name": "安心亞",
-      "short": "安心亞",
-      "color": "#ffd166",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "band_drsiw0_115",
       "name": "謝金燕",
       "short": "謝金燕",
@@ -2158,14 +2166,6 @@
       "name": "林姍",
       "short": "林姍",
       "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_130",
-      "name": "蕭煌奇",
-      "short": "蕭煌奇",
-      "color": "#ffd166",
       "category": "個人",
       "eventCount": 2
     },
@@ -9463,6 +9463,30 @@
       "short": "西川",
       "color": "#ff006e",
       "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_289",
+      "name": "楊乃文",
+      "short": "楊乃",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_290",
+      "name": "蘇慧倫",
+      "short": "蘇慧",
+      "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_291",
+      "name": "鳳小岳",
+      "short": "鳳小",
+      "color": "#00b4d8",
+      "category": "個人",
       "eventCount": 1
     },
     {
@@ -35148,6 +35172,126 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
+      "id": "upcoming-row-994",
+      "date": "20261231",
+      "band": "band_drsiw0_27",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-995",
+      "date": "20261231",
+      "band": "band_drsiw0_82",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-996",
+      "date": "20261231",
+      "band": "band_drsiw0_289",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-997",
+      "date": "20261231",
+      "band": "band_drsiw0_290",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-998",
+      "date": "20261231",
+      "band": "band_drsiw0_130",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-999",
+      "date": "20261231",
+      "band": "band_drsiw0_85",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-1000",
+      "date": "20261231",
+      "band": "band_drsiw0_114",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-1001",
+      "date": "20261231",
+      "band": "band_drsiw0_73",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-1002",
+      "date": "20261231",
+      "band": "band_drsiw0_291",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-1003",
+      "date": "20261231",
+      "band": "band_nmq1yt",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-1004",
+      "date": "20261231",
+      "band": "band_drsiw0_138",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
+      "id": "upcoming-row-1005",
+      "date": "20261231",
+      "band": "unus",
+      "time": "19:00-00:30",
+      "name": "桃園 2027 桃園跨年晚會 SMART ON:啟航未來",
+      "location": "桃園市機捷A16橫山站旁航青路與群英大道口廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A9%9F%E6%8D%B7A16%E6%A9%AB%E5%B1%B1%E7%AB%99%E6%97%81%E8%88%AA%E9%9D%92%E8%B7%AF%E8%88%87%E7%BE%A4%E8%8B%B1%E5%A4%A7%E9%81%93%E5%8F%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
+    },
+    {
       "id": "upcoming-row-447",
       "date": "20270102",
       "band": "awkward",
@@ -36203,6 +36347,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "228b146f-9995-41b8-b274-341c6fd56bc2",
-  "updatedAt": "2026-12-01T01:11:50.732Z"
+  "revision": "18af2f43-7f79-4575-9cde-9f83ed9ca438",
+  "updatedAt": "2026-12-01T03:52:57.353Z"
 }
