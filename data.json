@@ -9562,6 +9562,14 @@
       "eventCount": 1
     },
     {
+      "id": "bkvigoz92843",
+      "name": "BK&Vigoz92843461",
+      "short": "BK",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
       "id": "laniyaro",
       "name": "馬太鞍部落青年 Laniyaro’",
       "short": "馬太鞍部落青年 Laniyaro’",
@@ -35804,6 +35812,16 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
+      "id": "upcoming-row-1050",
+      "date": "20261231",
+      "band": "bkvigoz92843",
+      "time": "未公布",
+      "name": "嘉義 嘉義市跨年晚會",
+      "location": "嘉義市立體育場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A0%B4",
+      "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
+    },
+    {
       "id": "upcoming-row-448",
       "date": "20270102",
       "band": "awkward",
@@ -36859,6 +36877,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "4bc85071-7d02-4f0c-b526-445ca8bee2b9",
-  "updatedAt": "2026-12-02T10:37:06.924Z"
+  "revision": "a2753dcc-9382-4ca0-9bb3-a4f437a62976",
+  "updatedAt": "2026-12-02T10:37:58.559Z"
 }
