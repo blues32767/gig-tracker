@@ -354,6 +354,14 @@
       "eventCount": 8
     },
     {
+      "id": "band_6gp8um_25",
+      "name": "陳華",
+      "short": "陳華",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 8
+    },
+    {
       "id": "band_drsiw0_85",
       "name": "蕭景鴻",
       "short": "蕭景鴻",
@@ -442,14 +450,6 @@
       "eventCount": 7
     },
     {
-      "id": "band_6gp8um_25",
-      "name": "陳華",
-      "short": "陳華",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 7
-    },
-    {
       "id": "band_drsiw0_84",
       "name": "周湯豪",
       "short": "周湯豪",
@@ -527,6 +527,14 @@
       "short": "脆樂團",
       "color": "#ffd166",
       "category": "樂團",
+      "eventCount": 6
+    },
+    {
+      "id": "yoyo",
+      "name": "YOYO 家族",
+      "short": "YOYO 家族",
+      "color": "#118ab2",
+      "category": "團體",
       "eventCount": 6
     },
     {
@@ -638,14 +646,6 @@
       "name": "慶記KTV 羅曼迪克",
       "short": "慶記",
       "color": "#ffd166",
-      "category": "團體",
-      "eventCount": 5
-    },
-    {
-      "id": "yoyo",
-      "name": "YOYO 家族",
-      "short": "YOYO 家族",
-      "color": "#118ab2",
       "category": "團體",
       "eventCount": 5
     },
@@ -9686,6 +9686,14 @@
       "name": "白吉勝",
       "short": "白吉",
       "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6gp8um_112",
+      "name": "小鐘",
+      "short": "小鐘",
+      "color": "#8338ec",
       "category": "個人",
       "eventCount": 1
     },
@@ -37220,6 +37228,36 @@
       "location": "臺北市",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82",
       "note": "［售票］\n本祭演出時間尚未公布"
+    },
+    {
+      "id": "upcoming-row-1081",
+      "date": "20270320",
+      "band": "band_6gp8um_25",
+      "time": "15:00-17:30",
+      "name": "台北 國泰金控健康走賽後表演",
+      "location": "台北市美堤河濱公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
+    },
+    {
+      "id": "upcoming-row-1082",
+      "date": "20270320",
+      "band": "band_6gp8um_112",
+      "time": "15:00-17:30",
+      "name": "台北 國泰金控健康走賽後表演",
+      "location": "台北市美堤河濱公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
+    },
+    {
+      "id": "upcoming-row-1083",
+      "date": "20270320",
+      "band": "yoyo",
+      "time": "15:00-17:30",
+      "name": "台北 國泰金控健康走賽後表演",
+      "location": "台北市美堤河濱公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
     }
   ],
   "songsMap": {
@@ -37457,6 +37495,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "3a84f79e-c642-4c04-b3b7-4aa3aea371d1",
-  "updatedAt": "2026-12-02T16:12:45.891Z"
+  "revision": "65a0bd31-8e08-4014-a103-2f6c70e54964",
+  "updatedAt": "2026-12-02T16:15:38.603Z"
 }
