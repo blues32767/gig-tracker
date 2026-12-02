@@ -1074,6 +1074,14 @@
       "eventCount": 4
     },
     {
+      "id": "bcrush",
+      "name": "B CRUSH",
+      "short": "B CRUSH",
+      "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 4
+    },
+    {
       "id": "band_qqiyec_25",
       "name": "多情牛奶糖",
       "short": "多情牛奶糖",
@@ -1631,14 +1639,6 @@
       "short": "DJ李翰",
       "color": "#ef476f",
       "category": "個人",
-      "eventCount": 3
-    },
-    {
-      "id": "bcrush",
-      "name": "B CRUSH",
-      "short": "B CRUSH",
-      "color": "#06d6a0",
-      "category": "樂團",
       "eventCount": 3
     },
     {
@@ -9518,6 +9518,22 @@
       "name": "Sabrina 胡絢舞",
       "short": "Sa",
       "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_maaxir_20",
+      "name": "慕獅女孩啦啦隊",
+      "short": "慕獅",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "fumon_1",
+      "name": "FUMON 福夢",
+      "short": "FU",
+      "color": "#8338ec",
       "category": "個人",
       "eventCount": 1
     },
@@ -28744,6 +28760,36 @@
       "note": "［免費］\n臺北大巨蛋拾光祭2026,包含DJ Jamie Q、上山、甜約翰、DJ Ryan、康士坦的變化球、DJ JOLIN等演出。"
     },
     {
+      "id": "upcoming-row-1029",
+      "date": "20261211",
+      "band": "band_maaxir_20",
+      "time": "10:00-14:30",
+      "name": "新竹 115年新竹縣青年成年禮",
+      "location": "新竹縣體育館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%AB%94%E8%82%B2%E9%A4%A8",
+      "note": "［免費］\n卡司包含慕獅女孩啦啦隊、B CRUSH、FUMON 福夢"
+    },
+    {
+      "id": "upcoming-row-1030",
+      "date": "20261211",
+      "band": "bcrush",
+      "time": "10:00-14:30",
+      "name": "新竹 115年新竹縣青年成年禮",
+      "location": "新竹縣體育館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%AB%94%E8%82%B2%E9%A4%A8",
+      "note": "［免費］\n卡司包含慕獅女孩啦啦隊、B CRUSH、FUMON 福夢"
+    },
+    {
+      "id": "upcoming-row-1031",
+      "date": "20261211",
+      "band": "fumon_1",
+      "time": "10:00-14:30",
+      "name": "新竹 115年新竹縣青年成年禮",
+      "location": "新竹縣體育館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%AB%94%E8%82%B2%E9%A4%A8",
+      "note": "［免費］\n卡司包含慕獅女孩啦啦隊、B CRUSH、FUMON 福夢"
+    },
+    {
       "id": "upcoming-row-93",
       "date": "20261212",
       "band": "band_qqiyec",
@@ -36609,6 +36655,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "98f0e5b9-c3d8-492f-ba43-f4c970f58270",
-  "updatedAt": "2026-12-02T10:16:38.145Z"
+  "revision": "3ef5fc89-c7b7-4a80-9eca-c260180c4357",
+  "updatedAt": "2026-12-02T10:21:19.640Z"
 }
