@@ -9698,6 +9698,14 @@
       "eventCount": 1
     },
     {
+      "id": "band_drsiw0_300",
+      "name": "寶寶熊",
+      "short": "寶寶",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
       "id": "laniyaro",
       "name": "馬太鞍部落青年 Laniyaro’",
       "short": "馬太鞍部落青年 Laniyaro’",
@@ -28124,7 +28132,7 @@
       "date": "20261205",
       "band": "band_drsiw0_57",
       "time": "19:30-20:00",
-      "name": "嘉義 少年吔攏抵嘉",
+      "name": "嘉義 少年吔攏抵嘉2026",
       "location": "嘉義縣竹崎親水公園(風雨球場旁停車場)",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
       "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
@@ -28134,7 +28142,7 @@
       "date": "20261205",
       "band": "band_drsiw0_27",
       "time": "20:30-21:00",
-      "name": "嘉義 少年吔攏抵嘉",
+      "name": "嘉義 少年吔攏抵嘉2026",
       "location": "嘉義縣竹崎親水公園(風雨球場旁停車場)",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
       "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
@@ -28198,6 +28206,16 @@
       "location": "竹崎親水公園 風雨球場停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%20%E9%A2%A8%E9%9B%A8%E7%90%83%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4",
       "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
+    },
+    {
+      "id": "upcoming-row-1086",
+      "date": "20261205",
+      "band": "band_drsiw0_300",
+      "time": "19:30-20:00",
+      "name": "嘉義 少年吔攏抵嘉2026",
+      "location": "嘉義縣竹崎親水公園(風雨球場旁停車場)",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
     },
     {
       "id": "upcoming-row-61",
@@ -37515,6 +37533,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "b834ef50-33a8-4d78-85ab-9b58a79ce00a",
-  "updatedAt": "2026-12-02T16:28:23.174Z"
+  "revision": "473df60a-2976-4a14-96e1-3672fcdba5c3",
+  "updatedAt": "2026-12-02T16:30:18.733Z"
 }
