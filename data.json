@@ -23,7 +23,7 @@
       "short": "怕胖團",
       "color": "#1d3557",
       "category": "樂團",
-      "eventCount": 25
+      "eventCount": 26
     },
     {
       "id": "band_qqiyec_5",
@@ -58,6 +58,14 @@
       "eventCount": 18
     },
     {
+      "id": "band_6gp8um_61",
+      "name": "團名",
+      "short": "團名",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 18
+    },
+    {
       "id": "band_nmq1yt",
       "name": "鼓鼓 呂思緯",
       "short": "鼓鼓 呂思緯",
@@ -78,14 +86,6 @@
       "name": "...",
       "short": "...",
       "color": "#ffd166",
-      "category": "樂團",
-      "eventCount": 17
-    },
-    {
-      "id": "band_6gp8um_61",
-      "name": "團名",
-      "short": "團名",
-      "color": "#118ab2",
       "category": "樂團",
       "eventCount": 17
     },
@@ -154,6 +154,14 @@
       "eventCount": 11
     },
     {
+      "id": "SweetJohn",
+      "name": "甜約翰",
+      "short": "甜約翰",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 11
+    },
+    {
       "id": "captainlu",
       "name": "盧廣仲",
       "short": "盧廣仲",
@@ -166,14 +174,6 @@
       "name": "胡凱兒",
       "short": "胡凱兒",
       "color": "#385c6e",
-      "category": "樂團",
-      "eventCount": 10
-    },
-    {
-      "id": "SweetJohn",
-      "name": "甜約翰",
-      "short": "甜約翰",
-      "color": "#ffd166",
       "category": "樂團",
       "eventCount": 10
     },
@@ -218,6 +218,22 @@
       "eventCount": 10
     },
     {
+      "id": "band_drsiw0_87",
+      "name": "魏嘉瑩",
+      "short": "魏嘉瑩",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 10
+    },
+    {
+      "id": "band_drsiw0_138",
+      "name": "蕭秉治",
+      "short": "蕭秉治",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 10
+    },
+    {
       "id": "WendyWander",
       "name": "溫蒂漫步",
       "short": "溫蒂漫步",
@@ -234,26 +250,18 @@
       "eventCount": 9
     },
     {
-      "id": "band_drsiw0_87",
-      "name": "魏嘉瑩",
-      "short": "魏嘉瑩",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 9
-    },
-    {
-      "id": "band_drsiw0_138",
-      "name": "蕭秉治",
-      "short": "蕭秉治",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 9
-    },
-    {
       "id": "LuYun",
       "name": "呂允",
       "short": "呂允",
       "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 8
+    },
+    {
+      "id": "juiceboy",
+      "name": "Juice Boy",
+      "short": "Juice Boy",
+      "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 8
     },
@@ -368,14 +376,6 @@
       "color": "#fb5607",
       "category": "團體",
       "eventCount": 8
-    },
-    {
-      "id": "juiceboy",
-      "name": "Juice Boy",
-      "short": "Juice Boy",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 7
     },
     {
       "id": "band_6gp8um_1",
@@ -514,6 +514,14 @@
       "eventCount": 6
     },
     {
+      "id": "band_drsiw0_33",
+      "name": "韋禮安",
+      "short": "韋禮安",
+      "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
       "id": "band_drsiw0_39",
       "name": "脆樂團",
       "short": "脆樂團",
@@ -631,14 +639,6 @@
       "short": "慶記",
       "color": "#ffd166",
       "category": "團體",
-      "eventCount": 5
-    },
-    {
-      "id": "band_drsiw0_33",
-      "name": "韋禮安",
-      "short": "韋禮安",
-      "color": "#06d6a0",
-      "category": "個人",
       "eventCount": 5
     },
     {
@@ -834,6 +834,14 @@
       "eventCount": 5
     },
     {
+      "id": "band_6gp8um_53",
+      "name": "丁噹",
+      "short": "丁噹",
+      "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 5
+    },
+    {
       "id": "band_drsiw0_174",
       "name": "戴愛玲",
       "short": "戴愛玲",
@@ -911,6 +919,14 @@
       "short": "西屯純愛組",
       "color": "#ffd166",
       "category": "團體",
+      "eventCount": 4
+    },
+    {
+      "id": "band_drsiw0_75",
+      "name": "呂士軒",
+      "short": "呂士軒",
+      "color": "#8338ec",
+      "category": "個人",
       "eventCount": 4
     },
     {
@@ -1026,6 +1042,14 @@
       "eventCount": 4
     },
     {
+      "id": "band_6u8lrj_35",
+      "name": "旺福樂團",
+      "short": "旺福樂團",
+      "color": "#3a86ff",
+      "category": "樂團",
+      "eventCount": 4
+    },
+    {
       "id": "band_drsiw0_137",
       "name": "郭家瑋",
       "short": "郭家瑋",
@@ -1082,14 +1106,6 @@
       "eventCount": 4
     },
     {
-      "id": "band_6gp8um_53",
-      "name": "丁噹",
-      "short": "丁噹",
-      "color": "#06d6a0",
-      "category": "個人",
-      "eventCount": 4
-    },
-    {
       "id": "bcrush",
       "name": "B CRUSH",
       "short": "B CRUSH",
@@ -1102,6 +1118,14 @@
       "name": "多情牛奶糖",
       "short": "多情牛奶糖",
       "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 4
+    },
+    {
+      "id": "band_maaxir_14",
+      "name": "八十八顆芭樂籽",
+      "short": "八十八顆芭樂籽",
+      "color": "#8338ec",
       "category": "樂團",
       "eventCount": 4
     },
@@ -1314,14 +1338,6 @@
       "eventCount": 3
     },
     {
-      "id": "band_drsiw0_75",
-      "name": "呂士軒",
-      "short": "呂士軒",
-      "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
       "id": "pallas",
       "name": "PALLAS",
       "short": "PALLAS",
@@ -1511,14 +1527,6 @@
       "short": "蕭煌奇",
       "color": "#ffd166",
       "category": "個人",
-      "eventCount": 3
-    },
-    {
-      "id": "band_6u8lrj_35",
-      "name": "旺福樂團",
-      "short": "旺福樂團",
-      "color": "#3a86ff",
-      "category": "樂團",
       "eventCount": 3
     },
     {
@@ -1714,14 +1722,6 @@
       "eventCount": 3
     },
     {
-      "id": "band_maaxir_14",
-      "name": "八十八顆芭樂籽",
-      "short": "八十八顆芭樂籽",
-      "color": "#8338ec",
-      "category": "樂團",
-      "eventCount": 3
-    },
-    {
       "id": "emoment",
       "name": "emoment",
       "short": "emoment",
@@ -1766,6 +1766,14 @@
       "name": "黃祝賢儒",
       "short": "黃祝賢儒",
       "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "kire",
+      "name": "KIRE 凱爾",
+      "short": "KIRE 凱爾",
+      "color": "#118ab2",
       "category": "個人",
       "eventCount": 3
     },
@@ -1863,6 +1871,14 @@
       "short": "施文彬",
       "color": "#3a86ff",
       "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "jhall",
+      "name": "J Hall樂團",
+      "short": "J Hall樂團",
+      "color": "#fb5607",
+      "category": "樂團",
       "eventCount": 2
     },
     {
@@ -2006,6 +2022,14 @@
       "name": "劉阿昌",
       "short": "劉阿昌",
       "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_100",
+      "name": "黃連煜",
+      "short": "黃連煜",
+      "color": "#ef476f",
       "category": "個人",
       "eventCount": 2
     },
@@ -2666,6 +2690,14 @@
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_226",
+      "name": "卓義峯",
+      "short": "卓義峯",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "blumush",
       "name": "blu mush",
       "short": "blu mush",
@@ -2762,17 +2794,9 @@
       "eventCount": 2
     },
     {
-      "id": "kire",
-      "name": "KIRE 凱爾",
-      "short": "KIRE 凱爾",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "band_drsiw0_258",
       "name": "李東軒",
-      "short": "李東",
+      "short": "李東軒",
       "color": "#00b4d8",
       "category": "個人",
       "eventCount": 2
@@ -2780,7 +2804,7 @@
     {
       "id": "band_drsiw0_267",
       "name": "李千娜",
-      "short": "李千",
+      "short": "李千娜",
       "color": "#8338ec",
       "category": "個人",
       "eventCount": 2
@@ -2796,7 +2820,7 @@
     {
       "id": "band_drsiw0_270",
       "name": "吳思賢",
-      "short": "吳思",
+      "short": "吳思賢",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 2
@@ -2804,7 +2828,7 @@
     {
       "id": "band_drsiw0_271",
       "name": "洪暐哲",
-      "short": "洪暐",
+      "short": "洪暐哲",
       "color": "#8338ec",
       "category": "個人",
       "eventCount": 2
@@ -2812,7 +2836,7 @@
     {
       "id": "band_drsiw0_272",
       "name": "舞炯恩",
-      "short": "舞炯",
+      "short": "舞炯恩",
       "color": "#ff006e",
       "category": "個人",
       "eventCount": 2
@@ -2820,7 +2844,7 @@
     {
       "id": "band_drsiw0_273",
       "name": "莊馨蒂",
-      "short": "莊馨",
+      "short": "莊馨蒂",
       "color": "#fb5607",
       "category": "個人",
       "eventCount": 2
@@ -2828,7 +2852,7 @@
     {
       "id": "band_6u8lrj_89",
       "name": "吉那罐子",
-      "short": "吉那",
+      "short": "吉那罐子",
       "color": "#00b4d8",
       "category": "個人",
       "eventCount": 2
@@ -2836,7 +2860,7 @@
     {
       "id": "band_maaxir_18",
       "name": "黃子軒與山平快",
-      "short": "黃子",
+      "short": "黃子軒與山平快",
       "color": "#2ec4b6",
       "category": "樂團",
       "eventCount": 2
@@ -2844,7 +2868,7 @@
     {
       "id": "band_6u8lrj_90",
       "name": "烏魚老友",
-      "short": "烏魚",
+      "short": "烏魚老友",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 2
@@ -2852,15 +2876,23 @@
     {
       "id": "kts",
       "name": "KTS烤吐司人聲樂團",
-      "short": "KT",
+      "short": "KTS烤吐司人聲樂團",
       "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_287",
+      "name": "邱振哲",
+      "short": "邱振哲",
+      "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "band_maaxir_19",
       "name": "西川流日本舞踊",
-      "short": "西川",
+      "short": "西川流日本舞踊",
       "color": "#00b4d8",
       "category": "樂團",
       "eventCount": 2
@@ -2868,7 +2900,7 @@
     {
       "id": "otakuni",
       "name": "OTAKUNI",
-      "short": "OT",
+      "short": "OTAKUNI",
       "color": "#2ec4b6",
       "category": "樂團",
       "eventCount": 2
@@ -2876,7 +2908,7 @@
     {
       "id": "mintgreenmil",
       "name": "Mint Green Mill",
-      "short": "Mi",
+      "short": "Mint Green Mill",
       "color": "#ef476f",
       "category": "樂團",
       "eventCount": 2
@@ -2884,7 +2916,7 @@
     {
       "id": "terpsii",
       "name": "Terp.Sii",
-      "short": "Te",
+      "short": "Terp.Sii",
       "color": "#ffd166",
       "category": "樂團",
       "eventCount": 2
@@ -2892,15 +2924,23 @@
     {
       "id": "vulgarsavior",
       "name": "Vulgar Savior",
-      "short": "Vu",
+      "short": "Vulgar Savior",
       "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_291",
+      "name": "鳳小岳",
+      "short": "鳳小岳",
+      "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "5566",
       "name": "5566",
-      "short": "55",
+      "short": "5566",
       "color": "#ef476f",
       "category": "樂團",
       "eventCount": 2
@@ -2908,7 +2948,7 @@
     {
       "id": "ariel",
       "name": "Ariel 蔡佩軒",
-      "short": "Ar",
+      "short": "Ariel 蔡佩軒",
       "color": "#fb5607",
       "category": "個人",
       "eventCount": 2
@@ -2916,7 +2956,7 @@
     {
       "id": "wilke",
       "name": "Wilke 無稽",
-      "short": "Wi",
+      "short": "Wilke 無稽",
       "color": "#3a86ff",
       "category": "個人",
       "eventCount": 2
@@ -3095,14 +3135,6 @@
       "short": "陳以諾",
       "color": "#ff006e",
       "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "jhall",
-      "name": "J Hall樂團",
-      "short": "J Hall樂團",
-      "color": "#fb5607",
-      "category": "樂團",
       "eventCount": 1
     },
     {
@@ -3990,14 +4022,6 @@
       "name": "張涵雅",
       "short": "張涵雅",
       "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_100",
-      "name": "黃連煜",
-      "short": "黃連煜",
-      "color": "#ef476f",
       "category": "個人",
       "eventCount": 1
     },
@@ -7946,14 +7970,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_drsiw0_226",
-      "name": "卓義峯",
-      "short": "卓義峯",
-      "color": "#ff006e",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
       "id": "whytete",
       "name": "Whyte ?te壞特",
       "short": "Whyte ?te壞特",
@@ -8988,7 +9004,7 @@
     {
       "id": "band_drsiw0_257",
       "name": "幻藍熊",
-      "short": "幻藍",
+      "short": "幻藍熊",
       "color": "#3a86ff",
       "category": "個人",
       "eventCount": 1
@@ -8996,7 +9012,7 @@
     {
       "id": "band_drsiw0_259",
       "name": "黃晉督",
-      "short": "黃晉",
+      "short": "黃晉督",
       "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 1
@@ -9004,7 +9020,7 @@
     {
       "id": "xtone",
       "name": "X-TONE",
-      "short": "X-",
+      "short": "X-TONE",
       "color": "#ef476f",
       "category": "樂團",
       "eventCount": 1
@@ -9012,7 +9028,7 @@
     {
       "id": "band_drsiw0_260",
       "name": "周予天",
-      "short": "周予",
+      "short": "周予天",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
@@ -9020,7 +9036,7 @@
     {
       "id": "fenixxtone",
       "name": "FEniX & X-TONE",
-      "short": "FE",
+      "short": "FEniX & X-TONE",
       "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 1
@@ -9028,7 +9044,7 @@
     {
       "id": "band_drsiw0_261",
       "name": "陳忻頤",
-      "short": "陳忻",
+      "short": "陳忻頤",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 1
@@ -9036,7 +9052,7 @@
     {
       "id": "band_drsiw0_262",
       "name": "林柏昇",
-      "short": "林柏",
+      "short": "林柏昇",
       "color": "#8338ec",
       "category": "個人",
       "eventCount": 1
@@ -9044,7 +9060,7 @@
     {
       "id": "band_drsiw0_263",
       "name": "謝雨芝",
-      "short": "謝雨",
+      "short": "謝雨芝",
       "color": "#ff006e",
       "category": "個人",
       "eventCount": 1
@@ -9060,7 +9076,7 @@
     {
       "id": "ken",
       "name": "阿Ken",
-      "short": "阿K",
+      "short": "阿Ken",
       "color": "#3a86ff",
       "category": "個人",
       "eventCount": 1
@@ -9068,7 +9084,7 @@
     {
       "id": "band_drsiw0_264",
       "name": "陳忻穎",
-      "short": "陳忻",
+      "short": "陳忻穎",
       "color": "#00b4d8",
       "category": "個人",
       "eventCount": 1
@@ -9076,7 +9092,7 @@
     {
       "id": "mindbodysoul",
       "name": "心頭肉 MindBodySoul",
-      "short": "心頭",
+      "short": "心頭肉 MindBodySoul",
       "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 1
@@ -9084,7 +9100,7 @@
     {
       "id": "band_drsiw0_265",
       "name": "黃晉昏",
-      "short": "黃晉",
+      "short": "黃晉昏",
       "color": "#ef476f",
       "category": "個人",
       "eventCount": 1
@@ -9092,7 +9108,7 @@
     {
       "id": "band_drsiw0_266",
       "name": "李承桓",
-      "short": "李承",
+      "short": "李承桓",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
@@ -9108,7 +9124,7 @@
     {
       "id": "band_6u8lrj_88",
       "name": "崴崴孟孟",
-      "short": "崴崴",
+      "short": "崴崴孟孟",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 1
@@ -9116,7 +9132,7 @@
     {
       "id": "band_drsiw0_268",
       "name": "鄭雙雙",
-      "short": "鄭雙",
+      "short": "鄭雙雙",
       "color": "#ff006e",
       "category": "個人",
       "eventCount": 1
@@ -9124,7 +9140,7 @@
     {
       "id": "2000wtx",
       "name": "王泰翔 2000wtx",
-      "short": "王泰",
+      "short": "王泰翔 2000wtx",
       "color": "#fb5607",
       "category": "樂團",
       "eventCount": 1
@@ -9132,7 +9148,7 @@
     {
       "id": "band_qqiyec_40",
       "name": "哈哈台蓋瑞",
-      "short": "哈哈",
+      "short": "哈哈台蓋瑞",
       "color": "#3a86ff",
       "category": "樂團",
       "eventCount": 1
@@ -9140,7 +9156,7 @@
     {
       "id": "yamonsocialc_3",
       "name": "Ya Mon SocialClub",
-      "short": "Ya",
+      "short": "Ya Mon SocialClub",
       "color": "#00b4d8",
       "category": "樂團",
       "eventCount": 1
@@ -9148,7 +9164,7 @@
     {
       "id": "band_z5bvs1",
       "name": "忻恩CN",
-      "short": "忻恩",
+      "short": "忻恩CN",
       "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 1
@@ -9156,7 +9172,7 @@
     {
       "id": "coco",
       "name": "簡葳 Coco",
-      "short": "簡葳",
+      "short": "簡葳 Coco",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
@@ -9164,7 +9180,7 @@
     {
       "id": "band_drsiw0_269",
       "name": "馬念先",
-      "short": "馬念",
+      "short": "馬念先",
       "color": "#06d6a0",
       "category": "個人",
       "eventCount": 1
@@ -9172,7 +9188,7 @@
     {
       "id": "trapped",
       "name": "Trapped",
-      "short": "Tr",
+      "short": "Trapped",
       "color": "#3a86ff",
       "category": "樂團",
       "eventCount": 1
@@ -9180,7 +9196,7 @@
     {
       "id": "djhawaii",
       "name": "DJ Hawaii",
-      "short": "DJ",
+      "short": "DJ Hawaii",
       "color": "#00b4d8",
       "category": "樂團",
       "eventCount": 1
@@ -9188,7 +9204,7 @@
     {
       "id": "maximumgrey",
       "name": "臨界點 Maximum Grey",
-      "short": "臨界",
+      "short": "臨界點 Maximum Grey",
       "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 1
@@ -9196,7 +9212,7 @@
     {
       "id": "streakingbea",
       "name": "裸奔野獸 Streaking Beast",
-      "short": "裸奔",
+      "short": "裸奔野獸 Streaking Beast",
       "color": "#ef476f",
       "category": "個人",
       "eventCount": 1
@@ -9204,7 +9220,7 @@
     {
       "id": "haezee",
       "name": "Haezee 黃瑋昕",
-      "short": "Ha",
+      "short": "Haezee 黃瑋昕",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
@@ -9212,7 +9228,7 @@
     {
       "id": "band_jnpjhs",
       "name": "主持人:吳建恆",
-      "short": "主持",
+      "short": "主持人:吳建恆",
       "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 1
@@ -9220,7 +9236,7 @@
     {
       "id": "band_os4u85",
       "name": "寶島少年兄 宜蘭 × 酸酸 吳映軒",
-      "short": "寶島",
+      "short": "寶島少年兄 宜蘭 × 酸酸 吳映軒",
       "color": "#118ab2",
       "category": "樂團",
       "eventCount": 1
@@ -9228,7 +9244,7 @@
     {
       "id": "band_8v5ksj",
       "name": "寶島少年兄 宜蘭 × 郭家佑",
-      "short": "寶島",
+      "short": "寶島少年兄 宜蘭 × 郭家佑",
       "color": "#8338ec",
       "category": "樂團",
       "eventCount": 1
@@ -9236,7 +9252,7 @@
     {
       "id": "band_n24zhm",
       "name": "許詩愷 × 陳思妤",
-      "short": "許詩",
+      "short": "許詩愷 × 陳思妤",
       "color": "#ff006e",
       "category": "樂團",
       "eventCount": 1
@@ -9244,7 +9260,7 @@
     {
       "id": "band_n24zhm_1",
       "name": "許詩愷 × 李明哲",
-      "short": "許詩",
+      "short": "許詩愷 × 李明哲",
       "color": "#fb5607",
       "category": "樂團",
       "eventCount": 1
@@ -9252,7 +9268,7 @@
     {
       "id": "band_2c4i3j",
       "name": "「當日常變成不好笑的笑話」 寶島少年兄 宜蘭 × 喜劇演員 酸酸 吳映軒",
-      "short": "「當",
+      "short": "「當日常變成不好笑的笑話」 寶島少年兄 宜蘭 × 喜劇演員 酸酸 吳映軒",
       "color": "#3a86ff",
       "category": "樂團",
       "eventCount": 1
@@ -9260,7 +9276,7 @@
     {
       "id": "band_mkqsxi",
       "name": "「當發聲的人被消音」 寶島少年兄 宜蘭 × 數位外交協會 郭家佑",
-      "short": "「當",
+      "short": "「當發聲的人被消音」 寶島少年兄 宜蘭 × 數位外交協會 郭家佑",
       "color": "#00b4d8",
       "category": "樂團",
       "eventCount": 1
@@ -9268,7 +9284,7 @@
     {
       "id": "band_xv2tlq",
       "name": "「當律師坐上被告席」 《報導者》許詩愷 × 律師 陳思妤",
-      "short": "「當",
+      "short": "「當律師坐上被告席」 《報導者》許詩愷 × 律師 陳思妤",
       "color": "#2ec4b6",
       "category": "樂團",
       "eventCount": 1
@@ -9276,7 +9292,7 @@
     {
       "id": "band_rtuene",
       "name": "「當權力跨越國界」 《報導者》許詩愷 × 人權工作者 李明哲",
-      "short": "「當",
+      "short": "「當權力跨越國界」 《報導者》許詩愷 × 人權工作者 李明哲",
       "color": "#ef476f",
       "category": "樂團",
       "eventCount": 1
@@ -9284,7 +9300,7 @@
     {
       "id": "band_drsiw0_274",
       "name": "荒山亮",
-      "short": "荒山",
+      "short": "荒山亮",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
@@ -9292,7 +9308,7 @@
     {
       "id": "band_drsiw0_275",
       "name": "吳美琳",
-      "short": "吳美",
+      "short": "吳美琳",
       "color": "#06d6a0",
       "category": "個人",
       "eventCount": 1
@@ -9300,7 +9316,7 @@
     {
       "id": "band_drsiw0_276",
       "name": "王茉聿",
-      "short": "王茉",
+      "short": "王茉聿",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 1
@@ -9316,7 +9332,7 @@
     {
       "id": "kiris",
       "name": "KIRIS",
-      "short": "KI",
+      "short": "KIRIS",
       "color": "#ff006e",
       "category": "樂團",
       "eventCount": 1
@@ -9324,7 +9340,7 @@
     {
       "id": "janice",
       "name": "Janice",
-      "short": "Ja",
+      "short": "Janice",
       "color": "#fb5607",
       "category": "樂團",
       "eventCount": 1
@@ -9332,7 +9348,7 @@
     {
       "id": "band_drsiw0_277",
       "name": "吳恩賢",
-      "short": "吳恩",
+      "short": "吳恩賢",
       "color": "#3a86ff",
       "category": "個人",
       "eventCount": 1
@@ -9340,7 +9356,7 @@
     {
       "id": "band_drsiw0_278",
       "name": "羅文翰",
-      "short": "羅文",
+      "short": "羅文翰",
       "color": "#00b4d8",
       "category": "個人",
       "eventCount": 1
@@ -9348,7 +9364,7 @@
     {
       "id": "osn",
       "name": "高瀚宣OSN",
-      "short": "高瀚",
+      "short": "高瀚宣OSN",
       "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 1
@@ -9356,7 +9372,7 @@
     {
       "id": "band_drsiw0_279",
       "name": "陳漢典",
-      "short": "陳漢",
+      "short": "陳漢典",
       "color": "#ef476f",
       "category": "個人",
       "eventCount": 1
@@ -9364,7 +9380,7 @@
     {
       "id": "band_drsiw0_280",
       "name": "洪皓哲",
-      "short": "洪皓",
+      "short": "洪皓哲",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
@@ -9372,7 +9388,7 @@
     {
       "id": "band_drsiw0_281",
       "name": "莊蕾蒂",
-      "short": "莊蕾",
+      "short": "莊蕾蒂",
       "color": "#06d6a0",
       "category": "個人",
       "eventCount": 1
@@ -9380,7 +9396,7 @@
     {
       "id": "band_drsiw0_282",
       "name": "林亨翰",
-      "short": "林亨",
+      "short": "林亨翰",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 1
@@ -9388,7 +9404,7 @@
     {
       "id": "band_drsiw0_283",
       "name": "舞翔恩",
-      "short": "舞翔",
+      "short": "舞翔恩",
       "color": "#8338ec",
       "category": "個人",
       "eventCount": 1
@@ -9404,7 +9420,7 @@
     {
       "id": "band_qqiyec_41",
       "name": "打幫你樂團",
-      "short": "打幫",
+      "short": "打幫你樂團",
       "color": "#fb5607",
       "category": "樂團",
       "eventCount": 1
@@ -9412,7 +9428,7 @@
     {
       "id": "band_32tclr_11",
       "name": "與十鼓擊樂團",
-      "short": "與十",
+      "short": "與十鼓擊樂團",
       "color": "#3a86ff",
       "category": "樂團",
       "eventCount": 1
@@ -9420,7 +9436,7 @@
     {
       "id": "band_drsiw0_284",
       "name": "曾仲瑋",
-      "short": "曾仲",
+      "short": "曾仲瑋",
       "color": "#ef476f",
       "category": "個人",
       "eventCount": 1
@@ -9428,7 +9444,7 @@
     {
       "id": "band_6u8lrj_91",
       "name": "烏魚友人",
-      "short": "烏魚",
+      "short": "烏魚友人",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 1
@@ -9436,7 +9452,7 @@
     {
       "id": "kts_1",
       "name": "KTS烤土司人聲樂團",
-      "short": "KT",
+      "short": "KTS烤土司人聲樂團",
       "color": "#8338ec",
       "category": "樂團",
       "eventCount": 1
@@ -9444,7 +9460,7 @@
     {
       "id": "band_drsiw0_285",
       "name": "戴梅君",
-      "short": "戴梅",
+      "short": "戴梅君",
       "color": "#ff006e",
       "category": "個人",
       "eventCount": 1
@@ -9452,23 +9468,15 @@
     {
       "id": "band_drsiw0_286",
       "name": "魏嘉榆",
-      "short": "魏嘉",
+      "short": "魏嘉榆",
       "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_287",
-      "name": "邱振哲",
-      "short": "邱振",
-      "color": "#3a86ff",
       "category": "個人",
       "eventCount": 1
     },
     {
       "id": "band_drsiw0_288",
       "name": "楊淑喻",
-      "short": "楊淑",
+      "short": "楊淑喻",
       "color": "#118ab2",
       "category": "個人",
       "eventCount": 1
@@ -9476,7 +9484,7 @@
     {
       "id": "band_w4v68l",
       "name": "氣球天使-家家",
-      "short": "氣球",
+      "short": "氣球天使-家家",
       "color": "#8338ec",
       "category": "樂團",
       "eventCount": 1
@@ -9484,7 +9492,7 @@
     {
       "id": "band_uhxcnu_6",
       "name": "西川流流日本舞踊",
-      "short": "西川",
+      "short": "西川流流日本舞踊",
       "color": "#ff006e",
       "category": "樂團",
       "eventCount": 1
@@ -9492,7 +9500,7 @@
     {
       "id": "band_drsiw0_289",
       "name": "楊乃文",
-      "short": "楊乃",
+      "short": "楊乃文",
       "color": "#fb5607",
       "category": "個人",
       "eventCount": 1
@@ -9500,23 +9508,15 @@
     {
       "id": "band_drsiw0_290",
       "name": "蘇慧倫",
-      "short": "蘇慧",
+      "short": "蘇慧倫",
       "color": "#3a86ff",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_291",
-      "name": "鳳小岳",
-      "short": "鳳小",
-      "color": "#00b4d8",
       "category": "個人",
       "eventCount": 1
     },
     {
       "id": "alin",
       "name": "A-Lin",
-      "short": "A-",
+      "short": "A-Lin",
       "color": "#2ec4b6",
       "category": "樂團",
       "eventCount": 1
@@ -9524,7 +9524,7 @@
     {
       "id": "yena",
       "name": "YENA",
-      "short": "YE",
+      "short": "YENA",
       "color": "#ffd166",
       "category": "樂團",
       "eventCount": 1
@@ -9532,7 +9532,7 @@
     {
       "id": "sabrina_1",
       "name": "Sabrina 胡絢舞",
-      "short": "Sa",
+      "short": "Sabrina 胡絢舞",
       "color": "#06d6a0",
       "category": "個人",
       "eventCount": 1
@@ -9540,7 +9540,7 @@
     {
       "id": "band_maaxir_20",
       "name": "慕獅女孩啦啦隊",
-      "short": "慕獅",
+      "short": "慕獅女孩啦啦隊",
       "color": "#118ab2",
       "category": "樂團",
       "eventCount": 1
@@ -9548,7 +9548,7 @@
     {
       "id": "fumon_1",
       "name": "FUMON 福夢",
-      "short": "FU",
+      "short": "FUMON 福夢",
       "color": "#8338ec",
       "category": "個人",
       "eventCount": 1
@@ -9556,7 +9556,7 @@
     {
       "id": "bkvigoz92441",
       "name": "BK&Vigoz92441461",
-      "short": "BK",
+      "short": "BK&Vigoz92441461",
       "color": "#ff006e",
       "category": "樂團",
       "eventCount": 1
@@ -9564,7 +9564,7 @@
     {
       "id": "bkvigoz92843",
       "name": "BK&Vigoz92843461",
-      "short": "BK",
+      "short": "BK&Vigoz92843461",
       "color": "#00b4d8",
       "category": "樂團",
       "eventCount": 1
@@ -9572,7 +9572,7 @@
     {
       "id": "cliff",
       "name": "克리夫 Cliff",
-      "short": "克리",
+      "short": "克리夫 Cliff",
       "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 1
@@ -9580,7 +9580,7 @@
     {
       "id": "band_6u8lrj_92",
       "name": "吉他彈唱",
-      "short": "吉他",
+      "short": "吉他彈唱",
       "color": "#ef476f",
       "category": "個人",
       "eventCount": 1
@@ -9588,7 +9588,7 @@
     {
       "id": "flag",
       "name": "Flag 復雷閣",
-      "short": "Fl",
+      "short": "Flag 復雷閣",
       "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
@@ -9596,9 +9596,57 @@
     {
       "id": "djtaro",
       "name": "DJ TARO",
-      "short": "DJ",
+      "short": "DJ TARO",
       "color": "#06d6a0",
       "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "marz",
+      "name": "Marz",
+      "short": "Ma",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_292",
+      "name": "林沛蕎",
+      "short": "林沛",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6gp8um_110",
+      "name": "林凡",
+      "short": "林凡",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_293",
+      "name": "芓芷婷",
+      "short": "芓芷",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_294",
+      "name": "元若藍",
+      "short": "元若",
+      "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_295",
+      "name": "林曉培",
+      "short": "林曉",
+      "color": "#00b4d8",
+      "category": "個人",
       "eventCount": 1
     },
     {
@@ -33444,6 +33492,66 @@
       "note": "［免費］\n包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
+      "id": "upcoming-row-1063",
+      "date": "20261224",
+      "band": "band_drsiw0_33",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1064",
+      "date": "20261224",
+      "band": "kire",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1065",
+      "date": "20261224",
+      "band": "band_drsiw0_75",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1066",
+      "date": "20261224",
+      "band": "juiceboy",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1067",
+      "date": "20261224",
+      "band": "marz",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1085",
+      "date": "20261224",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
       "id": "upcoming-row-373",
       "date": "20261225",
       "band": "mango",
@@ -33764,6 +33872,56 @@
       "note": "［免費］\n本祭演出時間尚未公布|*FunkyMo、麋先生 MIXER、someshiit 山姆、巴大雄、Juice Boy、小男孩樂團、babyMINT、洪佩瑜、Sabrina 胡恂舞、打倒三明治、鄒序 Hogan T.、西屯純愛組 (High Loc & Henry)、魏嘉瑩、鼓鼓 呂思緯、hue 未訂(演出日期未定,暫列活動首日)"
     },
     {
+      "id": "upcoming-row-1068",
+      "date": "20261225",
+      "band": "band_drsiw0_292",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1069",
+      "date": "20261225",
+      "band": "band_drsiw0_87",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1070",
+      "date": "20261225",
+      "band": "band_drsiw0_287",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1071",
+      "date": "20261225",
+      "band": "band_6gp8um_53",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1072",
+      "date": "20261225",
+      "band": "band_6gp8um_110",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
       "id": "upcoming-row-405",
       "date": "20261226",
       "band": "kenshiyonezu",
@@ -34054,6 +34212,66 @@
       "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
     },
     {
+      "id": "upcoming-row-1073",
+      "date": "20261226",
+      "band": "band_drsiw0_100",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1074",
+      "date": "20261226",
+      "band": "band_drsiw0_293",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1075",
+      "date": "20261226",
+      "band": "band_drsiw0_294",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1076",
+      "date": "20261226",
+      "band": "band_drsiw0_226",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1077",
+      "date": "20261226",
+      "band": "band_drsiw0_295",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1078",
+      "date": "20261226",
+      "band": "band_drsiw0_138",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
       "id": "upcoming-row-421",
       "date": "20261227",
       "band": "kenshiyonezu",
@@ -34102,6 +34320,66 @@
       "location": "台北市華山 1914 文創園區中 4A 館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%8F%AF%E5%B1%B1%201914%20%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80%E4%B8%AD%204A%20%E9%A4%A8",
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
+      "id": "upcoming-row-1079",
+      "date": "20261227",
+      "band": "jhall",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1080",
+      "date": "20261227",
+      "band": "SweetJohn",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1081",
+      "date": "20261227",
+      "band": "band_drsiw0_291",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1082",
+      "date": "20261227",
+      "band": "band_6u8lrj_35",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1083",
+      "date": "20261227",
+      "band": "band_maaxir_14",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1084",
+      "date": "20261227",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "未公布 未公布",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
       "id": "upcoming-row-430",
@@ -37029,6 +37307,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "f4457f5a-cba7-42c3-b95e-39ff876467fd",
-  "updatedAt": "2026-12-02T13:28:39.412Z"
+  "revision": "2992d578-d6d3-4d17-80a8-200c8dd79f96",
+  "updatedAt": "2026-12-02T13:32:02.413Z"
 }
