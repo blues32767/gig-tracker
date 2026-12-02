@@ -28005,9 +28005,9 @@
       "band": "band_drsiw0_57",
       "time": "19:30-20:00",
       "name": "嘉義 少年吔攏抵嘉",
-      "location": "嘉義縣竹崎親水公園",
+      "location": "嘉義縣竹崎親水公園(風雨球場旁停車場)",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹"
+      "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
     },
     {
       "id": "upcoming-row-1028",
@@ -28015,9 +28015,9 @@
       "band": "band_drsiw0_27",
       "time": "20:30-21:00",
       "name": "嘉義 少年吔攏抵嘉",
-      "location": "嘉義縣竹崎親水公園",
+      "location": "嘉義縣竹崎親水公園(風雨球場旁停車場)",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E7%B8%A3%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹"
+      "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
     },
     {
       "id": "upcoming-row-1051",
@@ -36905,6 +36905,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "c277ae63-704a-45ed-83a0-ad0c67c47963",
-  "updatedAt": "2026-12-02T10:56:57.133Z"
+  "revision": "77a8bf00-0be6-4d4c-af61-627cf8873910",
+  "updatedAt": "2026-12-02T13:14:57.784Z"
 }
