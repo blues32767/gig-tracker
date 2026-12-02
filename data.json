@@ -103,7 +103,7 @@
       "short": "玖壹壹",
       "color": "#118ab2",
       "category": "團體",
-      "eventCount": 14
+      "eventCount": 15
     },
     {
       "id": "trash",
@@ -538,6 +538,14 @@
       "eventCount": 6
     },
     {
+      "id": "band_drsiw0_57",
+      "name": "阿跨面",
+      "short": "阿跨面",
+      "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
       "id": "band_6gp8um_19",
       "name": "薄暮",
       "short": "薄暮",
@@ -655,14 +663,6 @@
       "short": "幽靈水晶",
       "color": "#ffd166",
       "category": "團體",
-      "eventCount": 5
-    },
-    {
-      "id": "band_drsiw0_57",
-      "name": "阿跨面",
-      "short": "阿跨面",
-      "color": "#00b4d8",
-      "category": "個人",
       "eventCount": 5
     },
     {
@@ -9575,6 +9575,30 @@
       "short": "克리",
       "color": "#2ec4b6",
       "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6u8lrj_92",
+      "name": "吉他彈唱",
+      "short": "吉他",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "flag",
+      "name": "Flag 復雷閣",
+      "short": "Fl",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "djtaro",
+      "name": "DJ TARO",
+      "short": "DJ",
+      "color": "#06d6a0",
+      "category": "樂團",
       "eventCount": 1
     },
     {
@@ -28030,6 +28054,56 @@
       "note": "［免費］\n活動原定10/24,因颱風延期至2026/12/5舉辦,原班人馬\n活動因颱風/天候/故延期,但新日期未定。\n活動於 2026/12/05 下午 14:00 至 23:00 舉辦,卡司包含 Saturnday、LCY 呂植宇、ARKis、F.F.O、禾羽 Kimi、How Z、DJ BBOMI、AMOW、梁河懸、無妄合作社、怕胖團、慶記 KTV 羅曼迪克,主持為聖恩。\n音樂祭頁面資訊,活動於 2026/12/05 (六) 舉辦,陣容共 13 組演出。\n2026 FUN肆音樂節,共 13 組演出陣容。\n可校外參加\n來源：https://www.threads.com/share/QAPYySrr3/"
     },
     {
+      "id": "upcoming-row-1053",
+      "date": "20261205",
+      "band": "band_6u8lrj_92",
+      "time": "16:00-16:50",
+      "name": "竹崎 少年地 攏抵嘉",
+      "location": "竹崎親水公園 風雨球場停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%20%E9%A2%A8%E9%9B%A8%E7%90%83%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4",
+      "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
+    },
+    {
+      "id": "upcoming-row-1054",
+      "date": "20261205",
+      "band": "flag",
+      "time": "17:20-17:30",
+      "name": "竹崎 少年地 攏抵嘉",
+      "location": "竹崎親水公園 風雨球場停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%20%E9%A2%A8%E9%9B%A8%E7%90%83%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4",
+      "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
+    },
+    {
+      "id": "upcoming-row-1055",
+      "date": "20261205",
+      "band": "djtaro",
+      "time": "18:00-19:00",
+      "name": "竹崎 少年地 攏抵嘉",
+      "location": "竹崎親水公園 風雨球場停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%20%E9%A2%A8%E9%9B%A8%E7%90%83%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4",
+      "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
+    },
+    {
+      "id": "upcoming-row-1056",
+      "date": "20261205",
+      "band": "band_drsiw0_57",
+      "time": "19:30-20:00",
+      "name": "竹崎 少年地 攏抵嘉",
+      "location": "竹崎親水公園 風雨球場停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%20%E9%A2%A8%E9%9B%A8%E7%90%83%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4",
+      "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
+    },
+    {
+      "id": "upcoming-row-1057",
+      "date": "20261205",
+      "band": "band_drsiw0_27",
+      "time": "20:30-21:00",
+      "name": "竹崎 少年地 攏抵嘉",
+      "location": "竹崎親水公園 風雨球場停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%B4%8E%E8%A6%AA%E6%B0%B4%E5%85%AC%E5%9C%92%20%E9%A2%A8%E9%9B%A8%E7%90%83%E5%A0%B4%E5%81%9C%E8%BB%8A%E5%A0%B4",
+      "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
+    },
+    {
       "id": "upcoming-row-71",
       "date": "20261206",
       "band": "band_6u8lrj_5",
@@ -36905,6 +36979,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "77a8bf00-0be6-4d4c-af61-627cf8873910",
-  "updatedAt": "2026-12-02T13:14:57.784Z"
+  "revision": "c89f36e5-cb03-4e32-b108-49be057d9314",
+  "updatedAt": "2026-12-02T13:17:48.931Z"
 }
