@@ -178,6 +178,14 @@
       "eventCount": 10
     },
     {
+      "id": "unus",
+      "name": "U:NUS",
+      "short": "U:NUS",
+      "color": "#2ec4b6",
+      "category": "團體",
+      "eventCount": 10
+    },
+    {
       "id": "band",
       "name": "粗大Band",
       "short": "粗大Band",
@@ -215,14 +223,6 @@
       "short": "溫蒂漫步",
       "color": "#06d6a0",
       "category": "樂團",
-      "eventCount": 9
-    },
-    {
-      "id": "unus",
-      "name": "U:NUS",
-      "short": "U:NUS",
-      "color": "#2ec4b6",
-      "category": "團體",
       "eventCount": 9
     },
     {
@@ -1058,6 +1058,14 @@
       "eventCount": 4
     },
     {
+      "id": "band_6u8lrj_46",
+      "name": "香蕉哥哥",
+      "short": "香蕉哥哥",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
       "id": "hur",
       "name": "HUR+",
       "short": "HUR+",
@@ -1126,6 +1134,14 @@
       "name": "LCY 呂植宇",
       "short": "呂植宇",
       "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "kimi",
+      "name": "禾羽 Kimi",
+      "short": "禾羽",
+      "color": "#ff006e",
       "category": "個人",
       "eventCount": 3
     },
@@ -1506,6 +1522,14 @@
       "eventCount": 3
     },
     {
+      "id": "band_drsiw0_16",
+      "name": "張文綺",
+      "short": "張文綺",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "momo",
       "name": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
       "short": "MOMO 家族歡樂會 (泡芙姐姐 & 柚子哥哥)",
@@ -1582,14 +1606,6 @@
       "name": "手合鐵鼓 CrossMetal",
       "short": "手合鐵鼓 CrossMetal",
       "color": "#06d6a0",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
-      "id": "band_6u8lrj_46",
-      "name": "香蕉哥哥",
-      "short": "香蕉哥哥",
-      "color": "#8338ec",
       "category": "個人",
       "eventCount": 3
     },
@@ -1791,14 +1807,6 @@
       "short": "壓滿俱樂部",
       "color": "#2ec4b6",
       "category": "樂團",
-      "eventCount": 2
-    },
-    {
-      "id": "kimi",
-      "name": "禾羽 Kimi",
-      "short": "禾羽",
-      "color": "#ff006e",
-      "category": "個人",
       "eventCount": 2
     },
     {
@@ -2215,14 +2223,6 @@
       "short": "中山高中熱舞社",
       "color": "#ef476f",
       "category": "團體",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_16",
-      "name": "張文綺",
-      "short": "張文綺",
-      "color": "#ff006e",
-      "category": "個人",
       "eventCount": 2
     },
     {
@@ -9535,6 +9535,14 @@
       "short": "FU",
       "color": "#8338ec",
       "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "bkvigoz92441",
+      "name": "BK&Vigoz92441461",
+      "short": "BK",
+      "color": "#ff006e",
+      "category": "樂團",
       "eventCount": 1
     },
     {
@@ -35600,6 +35608,56 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
+      "id": "upcoming-row-1032",
+      "date": "20261231",
+      "band": "unus",
+      "time": "未公布",
+      "name": "嘉義 嘉義市跨年晚會",
+      "location": "嘉義市立體育場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A0%B4",
+      "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
+    },
+    {
+      "id": "upcoming-row-1033",
+      "date": "20261231",
+      "band": "band_6u8lrj_46",
+      "time": "未公布",
+      "name": "嘉義 嘉義市跨年晚會",
+      "location": "嘉義市立體育場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A0%B4",
+      "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
+    },
+    {
+      "id": "upcoming-row-1034",
+      "date": "20261231",
+      "band": "band_drsiw0_16",
+      "time": "未公布",
+      "name": "嘉義 嘉義市跨年晚會",
+      "location": "嘉義市立體育場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A0%B4",
+      "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
+    },
+    {
+      "id": "upcoming-row-1035",
+      "date": "20261231",
+      "band": "kimi",
+      "time": "未公布",
+      "name": "嘉義 嘉義市跨年晚會",
+      "location": "嘉義市立體育場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A0%B4",
+      "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
+    },
+    {
+      "id": "upcoming-row-1036",
+      "date": "20261231",
+      "band": "bkvigoz92441",
+      "time": "未公布",
+      "name": "嘉義 嘉義市跨年晚會",
+      "location": "嘉義市立體育場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E7%AB%8B%E9%AB%94%E8%82%B2%E5%A0%B4",
+      "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
+    },
+    {
       "id": "upcoming-row-448",
       "date": "20270102",
       "band": "awkward",
@@ -36655,6 +36713,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "3ef5fc89-c7b7-4a80-9eca-c260180c4357",
-  "updatedAt": "2026-12-02T10:21:19.640Z"
+  "revision": "6e2f176a-f1a5-4632-af1f-fd296b86db6e",
+  "updatedAt": "2026-12-02T10:25:38.306Z"
 }
