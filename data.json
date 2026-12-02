@@ -27671,7 +27671,7 @@
       "id": "upcoming-row-611",
       "date": "20261205",
       "band": "marz23",
-      "time": "15:00-17:30",
+      "time": "16:40-17:20",
       "name": "嘉義 青春有愛・年輕樂起來世界愛滋日演唱會",
       "location": "嘉義市北香湖公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E5%8C%97%E9%A6%99%E6%B9%96%E5%85%AC%E5%9C%92",
@@ -27681,7 +27681,7 @@
       "id": "upcoming-row-612",
       "date": "20261205",
       "band": "band_6u8lrj_81",
-      "time": "15:00-17:30",
+      "time": "16:00-16:30",
       "name": "嘉義 青春有愛・年輕樂起來世界愛滋日演唱會",
       "location": "嘉義市北香湖公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E5%8C%97%E9%A6%99%E6%B9%96%E5%85%AC%E5%9C%92",
@@ -27691,7 +27691,7 @@
       "id": "upcoming-row-613",
       "date": "20261205",
       "band": "aoi",
-      "time": "15:00-17:30",
+      "time": "15:20-15:50",
       "name": "嘉義 青春有愛・年輕樂起來世界愛滋日演唱會",
       "location": "嘉義市北香湖公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E7%BE%A9%E5%B8%82%E5%8C%97%E9%A6%99%E6%B9%96%E5%85%AC%E5%9C%92",
@@ -37533,6 +37533,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "eec292a4-aae3-4d76-9558-089b3e1de605",
-  "updatedAt": "2026-12-02T19:21:25.092Z"
+  "revision": "9ae638ee-e31c-4c3a-b9f6-eb04a9c7a128",
+  "updatedAt": "2026-12-02T19:35:06.820Z"
 }
