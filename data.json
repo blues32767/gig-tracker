@@ -98,6 +98,14 @@
       "eventCount": 14
     },
     {
+      "id": "trash",
+      "name": "TRASH",
+      "short": "TRASH",
+      "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 14
+    },
+    {
       "id": "fei",
       "name": "吳霏 FEI",
       "short": "吳霏 FEI",
@@ -111,14 +119,6 @@
       "short": "玖壹壹",
       "color": "#118ab2",
       "category": "團體",
-      "eventCount": 13
-    },
-    {
-      "id": "trash",
-      "name": "TRASH",
-      "short": "TRASH",
-      "color": "#06d6a0",
-      "category": "樂團",
       "eventCount": 13
     },
     {
@@ -146,6 +146,14 @@
       "eventCount": 11
     },
     {
+      "id": "band_drsiw0_1",
+      "name": "李浩瑋",
+      "short": "李浩瑋",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 11
+    },
+    {
       "id": "captainlu",
       "name": "盧廣仲",
       "short": "盧廣仲",
@@ -159,14 +167,6 @@
       "short": "胡凱兒",
       "color": "#385c6e",
       "category": "樂團",
-      "eventCount": 10
-    },
-    {
-      "id": "band_drsiw0_1",
-      "name": "李浩瑋",
-      "short": "李浩瑋",
-      "color": "#ef476f",
-      "category": "個人",
       "eventCount": 10
     },
     {
@@ -255,6 +255,14 @@
       "short": "呂允",
       "color": "#00b4d8",
       "category": "個人",
+      "eventCount": 8
+    },
+    {
+      "id": "NeciKen",
+      "name": "南西肯恩",
+      "short": "南西肯恩",
+      "color": "#118ab2",
+      "category": "團體",
       "eventCount": 8
     },
     {
@@ -362,18 +370,18 @@
       "eventCount": 7
     },
     {
+      "id": "PatrickBrasca",
+      "name": "派偉俊",
+      "short": "派偉俊",
+      "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 7
+    },
+    {
       "id": "ffo",
       "name": "F.F.O",
       "short": "F.F.O",
       "color": "#00b4d8",
-      "category": "團體",
-      "eventCount": 7
-    },
-    {
-      "id": "NeciKen",
-      "name": "南西肯恩",
-      "short": "南西肯恩",
-      "color": "#118ab2",
       "category": "團體",
       "eventCount": 7
     },
@@ -462,14 +470,6 @@
       "name": "Juice Boy",
       "short": "Juice Boy",
       "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 6
-    },
-    {
-      "id": "PatrickBrasca",
-      "name": "派偉俊",
-      "short": "派偉俊",
-      "color": "#06d6a0",
       "category": "個人",
       "eventCount": 6
     },
@@ -1066,6 +1066,14 @@
       "eventCount": 4
     },
     {
+      "id": "band_drsiw0_151",
+      "name": "聖結石",
+      "short": "聖結石",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
       "id": "band_qqiyec_25",
       "name": "多情牛奶糖",
       "short": "多情牛奶糖",
@@ -1582,14 +1590,6 @@
       "name": "福夢 FUMON",
       "short": "福夢 FUMON",
       "color": "#ff006e",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
-      "id": "band_drsiw0_151",
-      "name": "聖結石",
-      "short": "聖結石",
-      "color": "#118ab2",
       "category": "個人",
       "eventCount": 3
     },
@@ -9511,6 +9511,14 @@
       "short": "YE",
       "color": "#ffd166",
       "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "sabrina_1",
+      "name": "Sabrina 胡絢舞",
+      "short": "Sa",
+      "color": "#06d6a0",
+      "category": "個人",
       "eventCount": 1
     },
     {
@@ -28046,6 +28054,16 @@
       "note": "［免費］\n活動日期為 2026/12/05 (六) – 12/06 (日),共 8 組演出。卡司包含芒果醬Mango Jump、DJ KEN LIN、米非 Mify、icyball 冰球樂團、高爾宣 OSN、范逸臣等。\n12/5來源:https://www.facebook.com/share/v/19wRa948Uz/\n來源：https://www.facebook.com/share/v/19wRa948Uz/\n來源：https://www.facebook.com/share/v/191enQ8A8N/"
     },
     {
+      "id": "upcoming-row-574",
+      "date": "20261206",
+      "band": "gongguan",
+      "time": "18:35-19:10",
+      "name": "台北市 北一女中123週年校慶舞會",
+      "location": "台北市北一女中操場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
+    },
+    {
       "id": "upcoming-row-578",
       "date": "20261206",
       "band": "band_drsiw0_151",
@@ -28294,6 +28312,66 @@
       "location": "高雄流行音樂中心海風廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83%E6%B5%B7%E9%A2%A8%E5%BB%A3%E5%A0%B4",
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY"
+    },
+    {
+      "id": "upcoming-row-1021",
+      "date": "20261206",
+      "band": "sabrina_1",
+      "time": "19:10-19:25",
+      "name": "台北市 北一女中123週年校慶舞會",
+      "location": "台北市北一女中操場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
+    },
+    {
+      "id": "upcoming-row-1022",
+      "date": "20261206",
+      "band": "band_drsiw0_1",
+      "time": "19:25-19:40",
+      "name": "台北市 北一女中123週年校慶舞會",
+      "location": "台北市北一女中操場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
+    },
+    {
+      "id": "upcoming-row-1023",
+      "date": "20261206",
+      "band": "PatrickBrasca",
+      "time": "19:40-19:55",
+      "name": "台北市 北一女中123週年校慶舞會",
+      "location": "台北市北一女中操場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
+    },
+    {
+      "id": "upcoming-row-1024",
+      "date": "20261206",
+      "band": "NeciKen",
+      "time": "20:00-20:30",
+      "name": "台北市 北一女中123週年校慶舞會",
+      "location": "台北市北一女中操場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
+    },
+    {
+      "id": "upcoming-row-1025",
+      "date": "20261206",
+      "band": "band_drsiw0_151",
+      "time": "20:30-20:50",
+      "name": "台北市 北一女中123週年校慶舞會",
+      "location": "台北市北一女中操場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
+    },
+    {
+      "id": "upcoming-row-1026",
+      "date": "20261206",
+      "band": "trash",
+      "time": "未公布",
+      "name": "台北市 北一女中123週年校慶舞會",
+      "location": "台北市北一女中操場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
       "id": "upcoming-row-581",
@@ -32583,7 +32661,7 @@
       "name": "台北市 北一女中123週年校慶舞會",
       "location": "台北市北一女中操場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
-      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。"
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
       "id": "upcoming-row-573",
@@ -32593,7 +32671,7 @@
       "name": "台北市 北一女中123週年校慶舞會",
       "location": "台北市北一女中操場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
-      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。"
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
       "id": "upcoming-row-575",
@@ -32603,7 +32681,7 @@
       "name": "台北市 北一女中123週年校慶舞會",
       "location": "台北市北一女中操場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
-      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。"
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
       "id": "upcoming-row-576",
@@ -32613,7 +32691,7 @@
       "name": "台北市 北一女中123週年校慶舞會",
       "location": "台北市北一女中操場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
-      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。"
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
       "id": "upcoming-row-577",
@@ -32623,7 +32701,7 @@
       "name": "台北市 北一女中123週年校慶舞會",
       "location": "台北市北一女中操場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
-      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。"
+      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
       "id": "upcoming-row-703",
@@ -33034,16 +33112,6 @@
       "location": "台南市政府永華市政中心西側廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%96%B0%E7%87%9F%E5%8D%97%E7%80%9B%E7%B6%A0%E9%83%BD%E5%BF%83%E5%85%AC%E5%9C%92",
       "note": "［免費］\n活動於 2026/12/24 在台南市政府永華市政中心西側廣場舉辦,卡司包含玉澤演、周湯豪、彭佳慧、麋先生、THE BEAT GARDEN、胡恂舞、公館青少年、Martin Hurkens、張羽靚,主持人為徐凱希、籃籃、李多慧。\n本祭演出時間尚未公布"
-    },
-    {
-      "id": "upcoming-row-574",
-      "date": "20261224",
-      "band": "gongguan",
-      "time": "未公布",
-      "name": "台北市 北一女中123週年校慶舞會",
-      "location": "台北市北一女中操場",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E5%8C%97%E4%B8%80%E5%A5%B3%E4%B8%AD%E6%93%8D%E5%A0%B4",
-      "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。"
     },
     {
       "id": "upcoming-row-373",
@@ -36521,6 +36589,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "198edaca-4d13-4c77-b225-7292bc2d7a7e",
-  "updatedAt": "2026-12-01T14:16:24.301Z"
+  "revision": "5350d95d-df09-442e-bc31-39dbdc2ad437",
+  "updatedAt": "2026-12-02T10:14:17.941Z"
 }
