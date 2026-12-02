@@ -37272,7 +37272,7 @@
       "date": "20270320",
       "band": "band_6gp8um_25",
       "time": "15:00-17:30",
-      "name": "台北 國泰金控健康走賽後表演",
+      "name": "台北市 國泰金控健康走賽後表演",
       "location": "台北市美堤河濱公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
@@ -37282,7 +37282,7 @@
       "date": "20270320",
       "band": "band_6gp8um_112",
       "time": "15:00-17:30",
-      "name": "台北 國泰金控健康走賽後表演",
+      "name": "台北市 國泰金控健康走賽後表演",
       "location": "台北市美堤河濱公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
@@ -37292,7 +37292,7 @@
       "date": "20270320",
       "band": "yoyo",
       "time": "15:00-17:30",
-      "name": "台北 國泰金控健康走賽後表演",
+      "name": "台北市 國泰金控健康走賽後表演",
       "location": "台北市美堤河濱公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
@@ -37533,6 +37533,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "e68b51f3-0e89-4554-b66e-7a17bc30caa1",
-  "updatedAt": "2026-12-02T16:45:09.792Z"
+  "revision": "1efa7dad-1fde-4922-8a14-11d99a864f24",
+  "updatedAt": "2026-12-02T19:17:41.559Z"
 }
