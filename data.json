@@ -26476,69 +26476,69 @@
       "location": "新竹市玄奘大學善導活動中心2F元亨堂",
       "note": "［售票］\n卡司包含邱鋒澤、Jocelyn 9.4.0、艾薇、吳霏、王謙、靜芳;主持人為黃少康。\n地圖：https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%AB%B9%E5%B8%82%E7%8E%84%E5%A5%98%E5%A4%A7%E5%AD%B8%E5%96%84%E5%B0%8E%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%832F%E5%85%83%E4%BA%A8%E5%A0%82",
       "setlist": []
+    },
+    {
+      "id": "EV_20261203_BAND_bec430",
+      "date": "20261203",
+      "band": "band_drsiw0_70",
+      "time": "",
+      "name": "高雄 CR校園新聲造星計畫高餐賽區",
+      "location": "高雄餐旅大學大草坪",
+      "note": "［免費］\n卡司包含邱鋒澤、艾薇、吳霏\n包含芒果醬、福夢演出。\nCR校園新聲造星計畫臺藝大賽區,可校外參與。\n地圖：https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8%E5%A4%A7%E8%8D%89%E5%9D%AA",
+      "setlist": []
+    },
+    {
+      "id": "EV_20261203_BAND_f0482f",
+      "date": "20261203",
+      "band": "band_qqiyec_5",
+      "time": "",
+      "name": "高雄 CR校園新聲造星計畫高餐賽區",
+      "location": "高雄餐旅大學大草坪",
+      "note": "［免費］\n卡司包含邱鋒澤、艾薇、吳霏\n包含芒果醬、福夢演出。\nCR校園新聲造星計畫臺藝大賽區,可校外參與。\n地圖：https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8%E5%A4%A7%E8%8D%89%E5%9D%AA",
+      "setlist": []
+    },
+    {
+      "id": "EV_20261203_FEI_4a0641",
+      "date": "20261203",
+      "band": "fei",
+      "time": "",
+      "name": "高雄 CR校園新聲造星計畫高餐賽區",
+      "location": "高雄餐旅大學大草坪",
+      "note": "［免費］\n卡司包含邱鋒澤、艾薇、吳霏\n包含芒果醬、福夢演出。\nCR校園新聲造星計畫臺藝大賽區,可校外參與。\n地圖：https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8%E5%A4%A7%E8%8D%89%E5%9D%AA",
+      "setlist": []
+    },
+    {
+      "id": "EV_20261203_BAND_c1de4e",
+      "date": "20261203",
+      "band": "band_drsiw0_70",
+      "time": "",
+      "name": "CR 造星計畫:高餐場",
+      "location": "",
+      "note": "［免費］\n卡司包含邱鋒澤、吳霏、艾薇",
+      "setlist": []
+    },
+    {
+      "id": "EV_20261203_FEI_ead159",
+      "date": "20261203",
+      "band": "fei",
+      "time": "",
+      "name": "CR 造星計畫:高餐場",
+      "location": "",
+      "note": "［免費］\n卡司包含邱鋒澤、吳霏、艾薇",
+      "setlist": []
+    },
+    {
+      "id": "EV_20261203_BAND_4e562d",
+      "date": "20261203",
+      "band": "band_qqiyec_5",
+      "time": "",
+      "name": "CR 造星計畫:高餐場",
+      "location": "",
+      "note": "［免費］\n卡司包含邱鋒澤、吳霏、艾薇",
+      "setlist": []
     }
   ],
   "upcoming": [
-    {
-      "id": "upcoming-row-595",
-      "date": "20261203",
-      "band": "band_drsiw0_70",
-      "time": "未公布",
-      "name": "高雄 CR校園新聲造星計畫高餐賽區",
-      "location": "高雄餐旅大學大草坪",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8%E5%A4%A7%E8%8D%89%E5%9D%AA",
-      "note": "［免費］\n卡司包含邱鋒澤、艾薇、吳霏\n包含芒果醬、福夢演出。\nCR校園新聲造星計畫臺藝大賽區,可校外參與。"
-    },
-    {
-      "id": "upcoming-row-596",
-      "date": "20261203",
-      "band": "band_qqiyec_5",
-      "time": "未公布",
-      "name": "高雄 CR校園新聲造星計畫高餐賽區",
-      "location": "高雄餐旅大學大草坪",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8%E5%A4%A7%E8%8D%89%E5%9D%AA",
-      "note": "［免費］\n卡司包含邱鋒澤、艾薇、吳霏\n包含芒果醬、福夢演出。\nCR校園新聲造星計畫臺藝大賽區,可校外參與。"
-    },
-    {
-      "id": "upcoming-row-597",
-      "date": "20261203",
-      "band": "fei",
-      "time": "未公布",
-      "name": "高雄 CR校園新聲造星計畫高餐賽區",
-      "location": "高雄餐旅大學大草坪",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E9%A4%90%E6%97%85%E5%A4%A7%E5%AD%B8%E5%A4%A7%E8%8D%89%E5%9D%AA",
-      "note": "［免費］\n卡司包含邱鋒澤、艾薇、吳霏\n包含芒果醬、福夢演出。\nCR校園新聲造星計畫臺藝大賽區,可校外參與。"
-    },
-    {
-      "id": "upcoming-row-603",
-      "date": "20261203",
-      "band": "band_drsiw0_70",
-      "time": "未公布",
-      "name": "CR 造星計畫:高餐場",
-      "location": "未公布",
-      "mapLink": "",
-      "note": "［免費］\n卡司包含邱鋒澤、吳霏、艾薇"
-    },
-    {
-      "id": "upcoming-row-604",
-      "date": "20261203",
-      "band": "fei",
-      "time": "未公布",
-      "name": "CR 造星計畫:高餐場",
-      "location": "未公布",
-      "mapLink": "",
-      "note": "［免費］\n卡司包含邱鋒澤、吳霏、艾薇"
-    },
-    {
-      "id": "upcoming-row-605",
-      "date": "20261203",
-      "band": "band_qqiyec_5",
-      "time": "未公布",
-      "name": "CR 造星計畫:高餐場",
-      "location": "未公布",
-      "mapLink": "",
-      "note": "［免費］\n卡司包含邱鋒澤、吳霏、艾薇"
-    },
     {
       "id": "upcoming-row-2",
       "date": "20261204",
@@ -26930,7 +26930,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*克里夫 Cliff、ALOHA Production 夏悅舞集、蘇文劭 Shao、安慶 Age [JP]、嶼浵.Isle of tone、HARIKUYAMAKU [JP] feat. 才能有限公司 紹凡、孟萱、Barbara [JP]、Troy Lin、搭好,我們出不去、Junkyard Shaman [FI] × Afra Lin、睡後故事、裘海正、PiNkChAiN、emoment、YoungLee、DSPS、伍悅 TUMO、Cen Cen、馬尾、PUZZLEMAN、someshiit 山姆、Danny Tsai 蔡丹尼 未訂(演出日期未定,暫列活動首日)\n2026 黑熊部落,包含李翰 / Haniboi, WOODO, 大腸哥, James Ho, XIXI, 蓋亞村 GaiaVille - TAWEI / 襲泊川 / MUNKEE, B E N N 等藝人。\n2026 黑熊部落,陣容共 47 組。"
     },
     {
-      "id": "upcoming-row-616",
+      "id": "upcoming-row-610",
       "date": "20261204",
       "band": "band_drsiw0_70",
       "time": "未公布",
@@ -26940,7 +26940,7 @@
       "note": "［售票］\n嘉義高中聖誕晚會,可校外人士購票進場。"
     },
     {
-      "id": "upcoming-row-617",
+      "id": "upcoming-row-611",
       "date": "20261204",
       "band": "band_drsiw0_250",
       "time": "未公布",
@@ -26950,7 +26950,7 @@
       "note": "［售票］\n嘉義高中聖誕晚會,可校外人士購票進場。"
     },
     {
-      "id": "upcoming-row-618",
+      "id": "upcoming-row-612",
       "date": "20261204",
       "band": "band_drsiw0_71",
       "time": "未公布",
@@ -26960,7 +26960,7 @@
       "note": "［售票］\n嘉義高中聖誕晚會,可校外人士購票進場。"
     },
     {
-      "id": "upcoming-row-619",
+      "id": "upcoming-row-613",
       "date": "20261204",
       "band": "fei",
       "time": "未公布",
@@ -26970,7 +26970,7 @@
       "note": "［售票］\n嘉義高中聖誕晚會,可校外人士購票進場。"
     },
     {
-      "id": "upcoming-row-620",
+      "id": "upcoming-row-614",
       "date": "20261204",
       "band": "band_qqiyec_5",
       "time": "未公布",
@@ -26980,7 +26980,7 @@
       "note": "［售票］\n嘉義高中聖誕晚會,可校外人士購票進場。"
     },
     {
-      "id": "upcoming-row-621",
+      "id": "upcoming-row-615",
       "date": "20261204",
       "band": "sabrina",
       "time": "未公布",
@@ -26990,7 +26990,7 @@
       "note": "［售票］\n嘉義高中聖誕晚會,可校外人士購票進場。"
     },
     {
-      "id": "upcoming-row-631",
+      "id": "upcoming-row-625",
       "date": "20261204",
       "band": "band_hm2kvc",
       "time": "18:00-19:00",
@@ -27000,7 +27000,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*克里夫 Cliff、ALOHA Production 夏悅舞集、蘇文劭 Shao、安慶 Age [JP]、嶼浵.Isle of tone、HARIKUYAMAKU [JP] feat. 才能有限公司 紹凡、孟萱、Barbara [JP]、Troy Lin、搭好,我們出不去、Junkyard Shaman [FI] × Afra Lin、睡後故事、裘海正、PiNkChAiN、emoment、YoungLee、DSPS、伍悅 TUMO、Cen Cen、馬尾、PUZZLEMAN、someshiit 山姆、Danny Tsai 蔡丹尼 未訂(演出日期未定,暫列活動首日)\n2026 黑熊部落,包含李翰 / Haniboi, WOODO, 大腸哥, James Ho, XIXI, 蓋亞村 GaiaVille - TAWEI / 襲泊川 / MUNKEE, B E N N 等藝人。\n2026 黑熊部落,陣容共 47 組。"
     },
     {
-      "id": "upcoming-row-632",
+      "id": "upcoming-row-626",
       "date": "20261204",
       "band": "gaiaville",
       "time": "23:00-02:00",
@@ -27010,7 +27010,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*克里夫 Cliff、ALOHA Production 夏悅舞集、蘇文劭 Shao、安慶 Age [JP]、嶼浵.Isle of tone、HARIKUYAMAKU [JP] feat. 才能有限公司 紹凡、孟萱、Barbara [JP]、Troy Lin、搭好,我們出不去、Junkyard Shaman [FI] × Afra Lin、睡後故事、裘海正、PiNkChAiN、emoment、YoungLee、DSPS、伍悅 TUMO、Cen Cen、馬尾、PUZZLEMAN、someshiit 山姆、Danny Tsai 蔡丹尼 未訂(演出日期未定,暫列活動首日)\n2026 黑熊部落,包含李翰 / Haniboi, WOODO, 大腸哥, James Ho, XIXI, 蓋亞村 GaiaVille - TAWEI / 襲泊川 / MUNKEE, B E N N 等藝人。\n2026 黑熊部落,陣容共 47 組。"
     },
     {
-      "id": "upcoming-row-659",
+      "id": "upcoming-row-653",
       "date": "20261204",
       "band": "band_6gp8um_25",
       "time": "20:10-20:30",
@@ -27020,7 +27020,7 @@
       "note": "［免費］\n校慶晚會活動,可校外人士參加。\n校慶晚會活動,包含陳華演出。"
     },
     {
-      "id": "upcoming-row-667",
+      "id": "upcoming-row-661",
       "date": "20261204",
       "band": "band_6gp8um_1",
       "time": "18:00-21:30",
@@ -27030,7 +27030,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-668",
+      "id": "upcoming-row-662",
       "date": "20261204",
       "band": "band_6gp8um_100",
       "time": "18:00-21:30",
@@ -27040,7 +27040,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-669",
+      "id": "upcoming-row-663",
       "date": "20261204",
       "band": "sinby",
       "time": "18:00-21:30",
@@ -27050,7 +27050,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-670",
+      "id": "upcoming-row-664",
       "date": "20261204",
       "band": "band_6gp8um_101",
       "time": "18:00-21:30",
@@ -27060,7 +27060,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-671",
+      "id": "upcoming-row-665",
       "date": "20261204",
       "band": "band_6u8lrj_22",
       "time": "18:00-21:30",
@@ -27070,7 +27070,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-672",
+      "id": "upcoming-row-666",
       "date": "20261204",
       "band": "band_drsiw0_72",
       "time": "18:00-21:30",
@@ -27080,7 +27080,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-673",
+      "id": "upcoming-row-667",
       "date": "20261204",
       "band": "8lak",
       "time": "18:00-21:30",
@@ -27090,7 +27090,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-787",
+      "id": "upcoming-row-781",
       "date": "20261204",
       "band": "band_qqiyec_25",
       "time": "18:00-21:30",
@@ -27100,7 +27100,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-788",
+      "id": "upcoming-row-782",
       "date": "20261204",
       "band": "howz",
       "time": "18:00-21:30",
@@ -27110,7 +27110,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-790",
+      "id": "upcoming-row-784",
       "date": "20261204",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -27120,7 +27120,7 @@
       "note": "［售票］\n聖誕晚會,卡司包含王謙、老吾、欣菲、兆群、河北彩花、謝語恩、8lak 張鈞,主持人為聖恩。\n售票,可校外人士參加。主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-802",
+      "id": "upcoming-row-796",
       "date": "20261204",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -27700,7 +27700,7 @@
       "note": "［免費］\n2026年FUN肆音樂節,於12月5日舉辦。活動包含白天舞台與晚間舞台,演出時間表詳見海報。\n活動於 2026 年 12 月 5 日舉辦,地點在 ATT4FUN 1F 東側戶外。演出時間為 14:00-23:00,分為白天舞台與晚間舞台兩場次。"
     },
     {
-      "id": "upcoming-row-611",
+      "id": "upcoming-row-605",
       "date": "20261205",
       "band": "marz23",
       "time": "16:40-17:20",
@@ -27710,7 +27710,7 @@
       "note": "［免費］\n世界愛滋日主題演唱會,卡司包含Marz23、原子邦妮、青虫aoi,主持人為羅世棠。"
     },
     {
-      "id": "upcoming-row-612",
+      "id": "upcoming-row-606",
       "date": "20261205",
       "band": "band_6u8lrj_81",
       "time": "16:00-16:30",
@@ -27720,7 +27720,7 @@
       "note": "［免費］\n世界愛滋日主題演唱會,卡司包含Marz23、原子邦妮、青虫aoi,主持人為羅世棠。"
     },
     {
-      "id": "upcoming-row-613",
+      "id": "upcoming-row-607",
       "date": "20261205",
       "band": "aoi",
       "time": "15:20-15:50",
@@ -27730,7 +27730,7 @@
       "note": "［免費］\n世界愛滋日主題演唱會,卡司包含Marz23、原子邦妮、青虫aoi,主持人為羅世棠。"
     },
     {
-      "id": "upcoming-row-644",
+      "id": "upcoming-row-638",
       "date": "20261205",
       "band": "band_drsiw0_138",
       "time": "18:00-21:00",
@@ -27740,7 +27740,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-645",
+      "id": "upcoming-row-639",
       "date": "20261205",
       "band": "band_nmq1yt",
       "time": "18:00-21:00",
@@ -27750,7 +27750,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-646",
+      "id": "upcoming-row-640",
       "date": "20261205",
       "band": "PatrickBrasca",
       "time": "18:00-21:00",
@@ -27760,7 +27760,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-647",
+      "id": "upcoming-row-641",
       "date": "20261205",
       "band": "band_6gp8um_25",
       "time": "18:00-21:00",
@@ -27770,7 +27770,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-678",
+      "id": "upcoming-row-672",
       "date": "20261205",
       "band": "ffo",
       "time": "18:00-21:00",
@@ -27780,7 +27780,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-679",
+      "id": "upcoming-row-673",
       "date": "20261205",
       "band": "band_drsiw0_69",
       "time": "18:00-21:00",
@@ -27790,7 +27790,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-680",
+      "id": "upcoming-row-674",
       "date": "20261205",
       "band": "kire",
       "time": "18:00-21:00",
@@ -27800,7 +27800,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-681",
+      "id": "upcoming-row-675",
       "date": "20261205",
       "band": "band_drsiw0_47",
       "time": "18:00-21:00",
@@ -27810,7 +27810,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-682",
+      "id": "upcoming-row-676",
       "date": "20261205",
       "band": "band_6gp8um_103",
       "time": "18:00-21:00",
@@ -27820,7 +27820,7 @@
       "note": "［免費］\n校慶演唱會,包含王識賢、陳勢安、陳華、蕭秉治、鼓鼓 呂思緯、派偉俊、KIRE 凱爾、F.F.O、木木"
     },
     {
-      "id": "upcoming-row-683",
+      "id": "upcoming-row-677",
       "date": "20261205",
       "band": "gongguan",
       "time": "未公布",
@@ -27830,7 +27830,7 @@
       "note": "［免費］\n待公佈"
     },
     {
-      "id": "upcoming-row-734",
+      "id": "upcoming-row-728",
       "date": "20261205",
       "band": "gongguan",
       "time": "14:30-16:30",
@@ -27840,7 +27840,7 @@
       "note": "［免費］\n特別嘉賓包含宇宙啦啦隊、公館青少年。現場設有行動服務車提供免費眼鏡清潔、調整及眼部SPA按摩。\nJINS GO 行動服務車活動,包含藝人演出、抽獎及眼鏡清潔服務。卡司包含宇宙啦啦隊、公館青少年。"
     },
     {
-      "id": "upcoming-row-735",
+      "id": "upcoming-row-729",
       "date": "20261205",
       "band": "band_qqiyec_32",
       "time": "14:30-16:30",
@@ -27850,7 +27850,7 @@
       "note": "［免費］\n特別嘉賓包含宇宙啦啦隊、公館青少年。現場設有行動服務車提供免費眼鏡清潔、調整及眼部SPA按摩。\nJINS GO 行動服務車活動,包含藝人演出、抽獎及眼鏡清潔服務。卡司包含宇宙啦啦隊、公館青少年。"
     },
     {
-      "id": "upcoming-row-747",
+      "id": "upcoming-row-741",
       "date": "20261205",
       "band": "papunband",
       "time": "未公布",
@@ -27860,7 +27860,7 @@
       "note": "［免費］\n活動於2026/11/26舉行,入場時間17:40,演出開始18:00。卡司包含畢書盡、蕭秉治、鼓鼓 呂思緯、徐暐翔、艾薇、吳霏、欣菲、李貞潤、ARKis,主持人為聖恩。\n校內限定演出"
     },
     {
-      "id": "upcoming-row-792",
+      "id": "upcoming-row-786",
       "date": "20261205",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -27870,7 +27870,7 @@
       "note": "［免費］\n主舞台演出包含壓滿俱樂部、後山霓虹、宋德鶴、公館青少年、南西肯恩、小男孩樂團。兒童舞台有魔術劇場、特技秀等活動。\n2026嘉義花海生活節,包含主舞台與兒童舞台演出。提供免費接駁車路線1(嘉義火車站至活動會場)。\n可校外\n嘉義花海生活節,包含多個時段演出,當天有紀念品小活動。\n包含壓滿俱樂部、公館青少年、南西肯恩等藝人演出,當天有許多紀念品小活動。\n2026花海生活節演出時間表"
     },
     {
-      "id": "upcoming-row-794",
+      "id": "upcoming-row-788",
       "date": "20261205",
       "band": "yamonsocialc_3",
       "time": "14:30-15:00",
@@ -27880,7 +27880,7 @@
       "note": "［免費］\n主舞台演出包含壓滿俱樂部、後山霓虹、宋德鶴、公館青少年、南西肯恩、小男孩樂團。兒童舞台有魔術劇場、特技秀等活動。\n2026嘉義花海生活節,包含主舞台與兒童舞台演出。提供免費接駁車路線1(嘉義火車站至活動會場)。\n可校外\n嘉義花海生活節,包含多個時段演出,當天有紀念品小活動。\n包含壓滿俱樂部、公館青少年、南西肯恩等藝人演出,當天有許多紀念品小活動。\n2026花海生活節演出時間表"
     },
     {
-      "id": "upcoming-row-801",
+      "id": "upcoming-row-795",
       "date": "20261205",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -27890,7 +27890,7 @@
       "note": "［售票］\n活動原定10/24,因颱風延期至2026/12/5舉辦,原班人馬\n活動因颱風/天候/故延期,但新日期未定。\n活動於 2026/12/05 下午 14:00 至 23:00 舉辦,卡司包含 Saturnday、LCY 呂植宇、ARKis、F.F.O、禾羽 Kimi、How Z、DJ BBOMI、AMOW、梁河懸、無妄合作社、怕胖團、慶記 KTV 羅曼迪克,主持為聖恩。\n音樂祭頁面資訊,活動於 2026/12/05 (六) 舉辦,陣容共 13 組演出。\n2026 FUN肆音樂節,共 13 組演出陣容。\n可校外參加\n怕胖團演出行程\n來源：https://www.threads.com/share/QAPYySrr3/"
     },
     {
-      "id": "upcoming-row-815",
+      "id": "upcoming-row-809",
       "date": "20261205",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -27900,7 +27900,7 @@
       "note": "［免費］\n主舞台演出包含壓滿俱樂部、後山霓虹、宋德鶴、公館青少年、南西肯恩、小男孩樂團。兒童舞台有魔術劇場、特技秀等活動。\n2026嘉義花海生活節,包含主舞台與兒童舞台演出。提供免費接駁車路線1(嘉義火車站至活動會場)。\n可校外\n嘉義花海生活節,包含多個時段演出,當天有紀念品小活動。\n包含壓滿俱樂部、公館青少年、南西肯恩等藝人演出,當天有許多紀念品小活動。\n2026花海生活節演出時間表"
     },
     {
-      "id": "upcoming-row-817",
+      "id": "upcoming-row-811",
       "date": "20261205",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -27910,7 +27910,7 @@
       "note": "［免費］\n特別嘉賓包含宇宙啦啦隊、公館青少年。現場設有行動服務車提供免費眼鏡清潔、調整及眼部SPA按摩。\nJINS GO 行動服務車活動,包含藝人演出、抽獎及眼鏡清潔服務。卡司包含宇宙啦啦隊、公館青少年。"
     },
     {
-      "id": "upcoming-row-818",
+      "id": "upcoming-row-812",
       "date": "20261205",
       "band": "band_drsiw0_138",
       "time": "未公布",
@@ -27920,7 +27920,7 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、鼓鼓 呂思緯、粗大Band、郁欣、忻恩CN等。"
     },
     {
-      "id": "upcoming-row-819",
+      "id": "upcoming-row-813",
       "date": "20261205",
       "band": "band",
       "time": "未公布",
@@ -27930,7 +27930,7 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、鼓鼓 呂思緯、粗大Band、郁欣、忻恩CN等。"
     },
     {
-      "id": "upcoming-row-820",
+      "id": "upcoming-row-814",
       "date": "20261205",
       "band": "sinby",
       "time": "未公布",
@@ -27940,7 +27940,7 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、鼓鼓 呂思緯、粗大Band、郁欣、忻恩CN等。"
     },
     {
-      "id": "upcoming-row-821",
+      "id": "upcoming-row-815",
       "date": "20261205",
       "band": "band_z5bvs1",
       "time": "未公布",
@@ -27950,7 +27950,7 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、鼓鼓 呂思緯、粗大Band、郁欣、忻恩CN等。"
     },
     {
-      "id": "upcoming-row-822",
+      "id": "upcoming-row-816",
       "date": "20261205",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -27960,7 +27960,7 @@
       "note": "［免費］\n特別嘉賓包含宇宙啦啦隊、公館青少年。現場設有行動服務車提供免費眼鏡清潔、調整及眼部SPA按摩。\nJINS GO 行動服務車活動,包含藝人演出、抽獎及眼鏡清潔服務。卡司包含宇宙啦啦隊、公館青少年。"
     },
     {
-      "id": "upcoming-row-823",
+      "id": "upcoming-row-817",
       "date": "20261205",
       "band": "band_drsiw0_61",
       "time": "10:00-18:00",
@@ -27970,7 +27970,7 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
-      "id": "upcoming-row-824",
+      "id": "upcoming-row-818",
       "date": "20261205",
       "band": "band_6gp8um_107",
       "time": "10:00-18:00",
@@ -27980,7 +27980,7 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
-      "id": "upcoming-row-825",
+      "id": "upcoming-row-819",
       "date": "20261205",
       "band": "soulsorry",
       "time": "10:00-18:00",
@@ -27990,7 +27990,7 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
-      "id": "upcoming-row-829",
+      "id": "upcoming-row-823",
       "date": "20261205",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -28000,7 +28000,7 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
-      "id": "upcoming-row-830",
+      "id": "upcoming-row-824",
       "date": "20261205",
       "band": "band_nmq1yt",
       "time": "未公布",
@@ -28010,7 +28010,7 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、鼓鼓 呂思緯、粗大Band、郁欣、忻恩CN等。"
     },
     {
-      "id": "upcoming-row-831",
+      "id": "upcoming-row-825",
       "date": "20261205",
       "band": "band_6gp8um_52",
       "time": "未公布",
@@ -28020,7 +28020,7 @@
       "note": "［免費］\n輔大在台復校65週年校慶,卡司包含蕭秉治、鼓鼓 呂思緯、粗大Band、郁欣、忻恩CN等。"
     },
     {
-      "id": "upcoming-row-868",
+      "id": "upcoming-row-862",
       "date": "20261205",
       "band": "band_drsiw0_20",
       "time": "10:00-17:00",
@@ -28030,7 +28030,7 @@
       "note": "［免費］\n包含梁河懸、Crispy脆樂團、YOYO家族演出。"
     },
     {
-      "id": "upcoming-row-947",
+      "id": "upcoming-row-941",
       "date": "20261205",
       "band": "band_maaxir_19",
       "time": "16:00-17:00",
@@ -28040,7 +28040,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-948",
+      "id": "upcoming-row-942",
       "date": "20261205",
       "band": "nofacenoreal",
       "time": "17:10-17:40",
@@ -28050,7 +28050,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-949",
+      "id": "upcoming-row-943",
       "date": "20261205",
       "band": "otakuni",
       "time": "18:10-19:40",
@@ -28060,7 +28060,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-950",
+      "id": "upcoming-row-944",
       "date": "20261205",
       "band": "erogent",
       "time": "20:10-20:50",
@@ -28070,7 +28070,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-951",
+      "id": "upcoming-row-945",
       "date": "20261205",
       "band": "mintgreenmil",
       "time": "21:20-22:00",
@@ -28080,7 +28080,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-970",
+      "id": "upcoming-row-964",
       "date": "20261205",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -28090,7 +28090,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-971",
+      "id": "upcoming-row-965",
       "date": "20261205",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -28100,7 +28100,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-972",
+      "id": "upcoming-row-966",
       "date": "20261205",
       "band": "band_maaxir_19",
       "time": "16:00-17:00",
@@ -28110,7 +28110,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-973",
+      "id": "upcoming-row-967",
       "date": "20261205",
       "band": "nofacenoreal_1",
       "time": "17:10-17:40",
@@ -28120,7 +28120,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-976",
+      "id": "upcoming-row-970",
       "date": "20261205",
       "band": "band_uhxcnu_6",
       "time": "16:00-17:00",
@@ -28130,7 +28130,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1000",
+      "id": "upcoming-row-994",
       "date": "20261205",
       "band": "nofacenoreal",
       "time": "17:10-17:40",
@@ -28140,7 +28140,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1001",
+      "id": "upcoming-row-995",
       "date": "20261205",
       "band": "otakuni",
       "time": "18:10-19:40",
@@ -28150,7 +28150,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1002",
+      "id": "upcoming-row-996",
       "date": "20261205",
       "band": "mintgreenmil",
       "time": "21:20-22:00",
@@ -28160,7 +28160,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1011",
+      "id": "upcoming-row-1005",
       "date": "20261205",
       "band": "band_drsiw0_57",
       "time": "19:30-20:00",
@@ -28170,7 +28170,7 @@
       "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
     },
     {
-      "id": "upcoming-row-1012",
+      "id": "upcoming-row-1006",
       "date": "20261205",
       "band": "band_drsiw0_27",
       "time": "20:30-21:00",
@@ -28180,7 +28180,7 @@
       "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
     },
     {
-      "id": "upcoming-row-1035",
+      "id": "upcoming-row-1029",
       "date": "20261205",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -28190,7 +28190,7 @@
       "note": "［售票］\n活動原定10/24,因颱風延期至2026/12/5舉辦,原班人馬\n活動因颱風/天候/故延期,但新日期未定。\n活動於 2026/12/05 下午 14:00 至 23:00 舉辦,卡司包含 Saturnday、LCY 呂植宇、ARKis、F.F.O、禾羽 Kimi、How Z、DJ BBOMI、AMOW、梁河懸、無妄合作社、怕胖團、慶記 KTV 羅曼迪克,主持為聖恩。\n音樂祭頁面資訊,活動於 2026/12/05 (六) 舉辦,陣容共 13 組演出。\n2026 FUN肆音樂節,共 13 組演出陣容。\n可校外參加\n怕胖團演出行程\n來源：https://www.threads.com/share/QAPYySrr3/"
     },
     {
-      "id": "upcoming-row-1037",
+      "id": "upcoming-row-1031",
       "date": "20261205",
       "band": "band_6u8lrj_92",
       "time": "16:00-16:50",
@@ -28200,7 +28200,7 @@
       "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
     },
     {
-      "id": "upcoming-row-1038",
+      "id": "upcoming-row-1032",
       "date": "20261205",
       "band": "flag",
       "time": "17:20-17:30",
@@ -28210,7 +28210,7 @@
       "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
     },
     {
-      "id": "upcoming-row-1039",
+      "id": "upcoming-row-1033",
       "date": "20261205",
       "band": "djtaro",
       "time": "18:00-19:00",
@@ -28220,7 +28220,7 @@
       "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
     },
     {
-      "id": "upcoming-row-1040",
+      "id": "upcoming-row-1034",
       "date": "20261205",
       "band": "band_drsiw0_57",
       "time": "19:30-20:00",
@@ -28230,7 +28230,7 @@
       "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
     },
     {
-      "id": "upcoming-row-1041",
+      "id": "upcoming-row-1035",
       "date": "20261205",
       "band": "band_drsiw0_27",
       "time": "20:30-21:00",
@@ -28240,7 +28240,7 @@
       "note": "［免費］\n2026竹崎鄉觀光文化暨環境教育活動"
     },
     {
-      "id": "upcoming-row-1086",
+      "id": "upcoming-row-1080",
       "date": "20261205",
       "band": "band_drsiw0_300",
       "time": "19:30-20:00",
@@ -28250,7 +28250,7 @@
       "note": "［免費］\n卡司包含阿跨面 × 寶寶熊、玖壹壹。"
     },
     {
-      "id": "upcoming-row-1087",
+      "id": "upcoming-row-1081",
       "date": "20261205",
       "band": "band_6u8lrj_93",
       "time": "18:00-18:30",
@@ -28420,7 +28420,7 @@
       "note": "［免費］\n成功大學九十五週年校慶演唱會,包含公館青少年、Sabrina 胡恂舞、李浩瑋、派偉俊、南西肯恩、聖結石、TRASH等演出。\n校慶演唱會,可校外人士參加。\n待公佈"
     },
     {
-      "id": "upcoming-row-602",
+      "id": "upcoming-row-599",
       "date": "20261206",
       "band": "sabrina",
       "time": "19:10-19:25",
@@ -28430,7 +28430,7 @@
       "note": "［免費］\n成功大學九十五週年校慶演唱會,包含公館青少年、Sabrina 胡恂舞、李浩瑋、派偉俊、南西肯恩、聖結石、TRASH等演出。\n校慶演唱會,可校外人士參加。\n待公佈"
     },
     {
-      "id": "upcoming-row-606",
+      "id": "upcoming-row-600",
       "date": "20261206",
       "band": "sabrina",
       "time": "未公布",
@@ -28440,7 +28440,7 @@
       "note": "［免費］\n包含胡恂舞、公館青少年、聖結石、南西肯恩、李浩瑋,主持人為雨婷"
     },
     {
-      "id": "upcoming-row-607",
+      "id": "upcoming-row-601",
       "date": "20261206",
       "band": "gongguan",
       "time": "未公布",
@@ -28450,7 +28450,7 @@
       "note": "［免費］\n包含胡恂舞、公館青少年、聖結石、南西肯恩、李浩瑋,主持人為雨婷"
     },
     {
-      "id": "upcoming-row-608",
+      "id": "upcoming-row-602",
       "date": "20261206",
       "band": "band_drsiw0_151",
       "time": "未公布",
@@ -28460,7 +28460,7 @@
       "note": "［免費］\n包含胡恂舞、公館青少年、聖結石、南西肯恩、李浩瑋,主持人為雨婷"
     },
     {
-      "id": "upcoming-row-609",
+      "id": "upcoming-row-603",
       "date": "20261206",
       "band": "NeciKen",
       "time": "未公布",
@@ -28470,7 +28470,7 @@
       "note": "［免費］\n包含胡恂舞、公館青少年、聖結石、南西肯恩、李浩瑋,主持人為雨婷"
     },
     {
-      "id": "upcoming-row-610",
+      "id": "upcoming-row-604",
       "date": "20261206",
       "band": "band_drsiw0_1",
       "time": "未公布",
@@ -28480,7 +28480,7 @@
       "note": "［免費］\n包含胡恂舞、公館青少年、聖結石、南西肯恩、李浩瑋,主持人為雨婷"
     },
     {
-      "id": "upcoming-row-622",
+      "id": "upcoming-row-616",
       "date": "20261206",
       "band": "ktv",
       "time": "16:00-18:00",
@@ -28490,7 +28490,7 @@
       "note": "［免費］\n活動日期為 2026/12/05 (六) – 12/06 (日),共 8 組演出。卡司包含芒果醬Mango Jump、DJ KEN LIN、米非 Mify、icyball 冰球樂團、高爾宣 OSN、范逸臣等。\n12/5來源:https://www.facebook.com/share/v/19wRa948Uz/\n來源：https://www.facebook.com/share/v/19wRa948Uz/\n來源：https://www.facebook.com/share/v/191enQ8A8N/"
     },
     {
-      "id": "upcoming-row-641",
+      "id": "upcoming-row-635",
       "date": "20261206",
       "band": "trash",
       "time": "未公布",
@@ -28500,7 +28500,7 @@
       "note": "［免費］\n成功大學九十五週年校慶演唱會,包含公館青少年、Sabrina 胡恂舞、李浩瑋、派偉俊、南西肯恩、聖結石、TRASH等演出。\n校慶演唱會,可校外人士參加。\n待公佈"
     },
     {
-      "id": "upcoming-row-642",
+      "id": "upcoming-row-636",
       "date": "20261206",
       "band": "PatrickBrasca",
       "time": "19:40-20:00",
@@ -28510,7 +28510,7 @@
       "note": "［免費］\n成功大學九十五週年校慶演唱會,包含公館青少年、Sabrina 胡恂舞、李浩瑋、派偉俊、南西肯恩、聖結石、TRASH等演出。\n校慶演唱會,可校外人士參加。\n待公佈"
     },
     {
-      "id": "upcoming-row-684",
+      "id": "upcoming-row-678",
       "date": "20261206",
       "band": "gongguan",
       "time": "未公布",
@@ -28520,7 +28520,7 @@
       "note": "［免費］"
     },
     {
-      "id": "upcoming-row-826",
+      "id": "upcoming-row-820",
       "date": "20261206",
       "band": "band_drsiw0_148",
       "time": "10:00-18:00",
@@ -28530,7 +28530,7 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
-      "id": "upcoming-row-827",
+      "id": "upcoming-row-821",
       "date": "20261206",
       "band": "band_6gp8um_107",
       "time": "10:00-18:00",
@@ -28540,7 +28540,7 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
-      "id": "upcoming-row-828",
+      "id": "upcoming-row-822",
       "date": "20261206",
       "band": "coco",
       "time": "10:00-18:00",
@@ -28550,7 +28550,7 @@
       "note": "［免費］\n包含白頻率、綠龍、Soul Sorry、虎小島、簡葳 Coco等演出。"
     },
     {
-      "id": "upcoming-row-869",
+      "id": "upcoming-row-863",
       "date": "20261206",
       "band": "band_drsiw0_39",
       "time": "10:00-17:00",
@@ -28560,7 +28560,7 @@
       "note": "［免費］\n包含梁河懸、Crispy脆樂團、YOYO家族演出。"
     },
     {
-      "id": "upcoming-row-870",
+      "id": "upcoming-row-864",
       "date": "20261206",
       "band": "yoyo",
       "time": "10:00-17:00",
@@ -28570,7 +28570,7 @@
       "note": "［免費］\n包含梁河懸、Crispy脆樂團、YOYO家族演出。"
     },
     {
-      "id": "upcoming-row-952",
+      "id": "upcoming-row-946",
       "date": "20261206",
       "band": "terpsii",
       "time": "16:00-17:00",
@@ -28580,7 +28580,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-953",
+      "id": "upcoming-row-947",
       "date": "20261206",
       "band": "dsps",
       "time": "17:30-18:10",
@@ -28590,7 +28590,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-954",
+      "id": "upcoming-row-948",
       "date": "20261206",
       "band": "vulgarsavior",
       "time": "18:40-19:20",
@@ -28600,7 +28600,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-955",
+      "id": "upcoming-row-949",
       "date": "20261206",
       "band": "bg8locc",
       "time": "19:50-20:20",
@@ -28610,7 +28610,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-956",
+      "id": "upcoming-row-950",
       "date": "20261206",
       "band": "jpthewavy",
       "time": "20:50-21:20",
@@ -28620,7 +28620,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY等演出。"
     },
     {
-      "id": "upcoming-row-974",
+      "id": "upcoming-row-968",
       "date": "20261206",
       "band": "terpsii",
       "time": "16:00-17:00",
@@ -28630,7 +28630,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-975",
+      "id": "upcoming-row-969",
       "date": "20261206",
       "band": "vulgarsavior",
       "time": "18:40-19:20",
@@ -28640,7 +28640,7 @@
       "note": "［免費］\n包含西川流日本舞踊、NO FACE NO REALITY、OTAKUNI、Ero Gent、Mint Green Mill、Terp.Sii、DSPS、Vulgar Savior、BG8LOCC、JP THE WAVY\n包含日本舞踊、浴衣踩街遊行及多組演出。|*... 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1005",
+      "id": "upcoming-row-999",
       "date": "20261206",
       "band": "sabrina_1",
       "time": "19:10-19:25",
@@ -28650,7 +28650,7 @@
       "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
-      "id": "upcoming-row-1006",
+      "id": "upcoming-row-1000",
       "date": "20261206",
       "band": "band_drsiw0_1",
       "time": "19:25-19:40",
@@ -28660,7 +28660,7 @@
       "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
-      "id": "upcoming-row-1007",
+      "id": "upcoming-row-1001",
       "date": "20261206",
       "band": "PatrickBrasca",
       "time": "19:40-19:55",
@@ -28670,7 +28670,7 @@
       "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
-      "id": "upcoming-row-1008",
+      "id": "upcoming-row-1002",
       "date": "20261206",
       "band": "NeciKen",
       "time": "20:00-20:30",
@@ -28680,7 +28680,7 @@
       "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
-      "id": "upcoming-row-1009",
+      "id": "upcoming-row-1003",
       "date": "20261206",
       "band": "band_drsiw0_151",
       "time": "20:30-20:50",
@@ -28690,7 +28690,7 @@
       "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
-      "id": "upcoming-row-1010",
+      "id": "upcoming-row-1004",
       "date": "20261206",
       "band": "trash",
       "time": "未公布",
@@ -28700,7 +28700,7 @@
       "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
-      "id": "upcoming-row-832",
+      "id": "upcoming-row-826",
       "date": "20261209",
       "band": "fumon",
       "time": "未公布",
@@ -28710,7 +28710,7 @@
       "note": "［免費］\n卡司包含邱鋒澤、艾薇、吳霏\n包含芒果醬、福夢演出。\nCR校園新聲造星計畫臺藝大賽區,可校外參與。"
     },
     {
-      "id": "upcoming-row-862",
+      "id": "upcoming-row-856",
       "date": "20261209",
       "band": "mango",
       "time": "未公布",
@@ -28720,7 +28720,7 @@
       "note": "［免費］\nCR校園新聲造星計畫臺藝大賽區,可校外人士參加。"
     },
     {
-      "id": "upcoming-row-863",
+      "id": "upcoming-row-857",
       "date": "20261209",
       "band": "fumon",
       "time": "未公布",
@@ -29020,7 +29020,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*傻子與白痴、老大不小、麋先生、Lane 140.、無妄合作社、芒果街老爸、THE EON永夜、怕胖團、上山、Brandy Senki [JP]、KARDI [KR]、LAWA、後站人、brkfstblend [JP]、柯泯薰 ft. 黃玠瑋、吐司貓、7thVega [JP]、白安、PIZZALI、粗大Band、REJAY [JP]、OBSESS、溫蒂漫步、鐵皮貓、yutori [JP]、Leerix 李瑞、逐火、腦體馬戲團、icyball冰球樂團、cephalo [JP]、芒果醬、烈鷹、THE FIX [KR]、Soul Sorry、康士坦的變化球 KST、荒鳴 Wild Cry、步行者 Pacers、八十八顆芭樂籽 88balaz ft. Top Girls、Hernia、Niki the Unicorn、紙鳶 Seizer 未訂(演出日期未定,暫列活動首日)\n可校外參加"
     },
     {
-      "id": "upcoming-row-640",
+      "id": "upcoming-row-634",
       "date": "20261211",
       "band": "zooeywonder",
       "time": "未公布",
@@ -29030,7 +29030,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*傻子與白痴、老大不小、麋先生、Lane 140.、無妄合作社、芒果街老爸、THE EON永夜、怕胖團、上山、Brandy Senki [JP]、KARDI [KR]、LAWA、後站人、brkfstblend [JP]、柯泯薰 ft. 黃玠瑋、吐司貓、7thVega [JP]、白安、PIZZALI、粗大Band、REJAY [JP]、OBSESS、溫蒂漫步、鐵皮貓、yutori [JP]、Leerix 李瑞、逐火、腦體馬戲團、icyball冰球樂團、cephalo [JP]、芒果醬、烈鷹、THE FIX [KR]、Soul Sorry、康士坦的變化球 KST、荒鳴 Wild Cry、步行者 Pacers、八十八顆芭樂籽 88balaz ft. Top Girls、Hernia、Niki the Unicorn、紙鳶 Seizer 未訂(演出日期未定,暫列活動首日)\n可校外參加"
     },
     {
-      "id": "upcoming-row-661",
+      "id": "upcoming-row-655",
       "date": "20261211",
       "band": "djjamieq",
       "time": "18:50-19:30",
@@ -29040,7 +29040,7 @@
       "note": "［免費］\n臺北大巨蛋拾光祭2026,包含DJ Jamie Q、上山、甜約翰、DJ Ryan、康士坦的變化球、DJ JOLIN等演出。"
     },
     {
-      "id": "upcoming-row-1013",
+      "id": "upcoming-row-1007",
       "date": "20261211",
       "band": "band_maaxir_20",
       "time": "10:00-14:30",
@@ -29050,7 +29050,7 @@
       "note": "［免費］\n卡司包含慕獅女孩啦啦隊、B CRUSH、FUMON 福夢"
     },
     {
-      "id": "upcoming-row-1014",
+      "id": "upcoming-row-1008",
       "date": "20261211",
       "band": "bcrush",
       "time": "10:00-14:30",
@@ -29060,7 +29060,7 @@
       "note": "［免費］\n卡司包含慕獅女孩啦啦隊、B CRUSH、FUMON 福夢"
     },
     {
-      "id": "upcoming-row-1015",
+      "id": "upcoming-row-1009",
       "date": "20261211",
       "band": "fumon_1",
       "time": "10:00-14:30",
@@ -30440,7 +30440,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*芒果醬 Mango Jump ft. 哈哈台蓋瑞、倚瑄、洪紹欽 Gary(哈哈台蓋瑞)、雷仔 Leizai、DJ Sonia Calico、高小糕、楊舒雅(饒舌工作坊)、台大嘻研~美少女戰士、女民活動中心、DJ Kenta、DJ Forrest、射後不理、DJ 呱呱樂、宮5事3、DJ Toilet Alien、DJ 2ongya0、DJ Neil、薇薇 Weiwei、你的臣妾好瑋屈、爺奶萬萬說、P!SCO ft. 小白鯨姊姊.企鵝哥哥.珊瑚姐姐、海洋家族、阿超 achau、A_Root 同根生(演出嘉賓:UG)、Arase阿拉斯 ft.那屋瓦KD、CJ MIT、公館青少年 GGteens、Andr、高小糕、青虫aoi、陳以恆、李拾壹、柔米 Zoomie 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-635",
+      "id": "upcoming-row-629",
       "date": "20261212",
       "band": "djmattdjsmas",
       "time": "14:00-14:30",
@@ -30450,7 +30450,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Yuragi [JP]、Hello Nico、持修 Chih Siou、海豚刑警 Iruka Porisu、DJ MATT、DJ SMASH、SUSPENDED 4TH [JP]、拍謝少年 Sorry Youth、陳珊妮 Sandee Chan、盧廣仲 Crowd Lu、DJ SMASH、DJ MATT、溫蒂漫步 Wendy Wander、傻子與白痴 Fool and Idiot、硝子羊 Verrisca、ALI [JP]、傷心欲絕 Wayne's So Sad、XIEXIE [JP] 未訂(演出日期未定,暫列活動首日)\n資訊來源:https://www.threads.com/share/FufhzFKwA/\n✴ 條通祭 2026 Tiaotong Festival ✴\n↪ 條音派對 Tiaotong Music Party\n日  期 ⌇ 2026.12.12 - 13\n地  點 ⌇ 林森公園(台北市中山區林森北路 & 南京東路交叉口)\n盧廣仲|陸續公布中...\n陣容共 16 組音樂人。\n來源：https://www.threads.com/share/FufhzFKwA/"
     },
     {
-      "id": "upcoming-row-636",
+      "id": "upcoming-row-630",
       "date": "20261212",
       "band": "yuragi",
       "time": "20:00-20:30",
@@ -30460,7 +30460,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Yuragi [JP]、Hello Nico、持修 Chih Siou、海豚刑警 Iruka Porisu、DJ MATT、DJ SMASH、SUSPENDED 4TH [JP]、拍謝少年 Sorry Youth、陳珊妮 Sandee Chan、盧廣仲 Crowd Lu、DJ SMASH、DJ MATT、溫蒂漫步 Wendy Wander、傻子與白痴 Fool and Idiot、硝子羊 Verrisca、ALI [JP]、傷心欲絕 Wayne's So Sad、XIEXIE [JP] 未訂(演出日期未定,暫列活動首日)\n資訊來源:https://www.threads.com/share/FufhzFKwA/\n✴ 條通祭 2026 Tiaotong Festival ✴\n↪ 條音派對 Tiaotong Music Party\n日  期 ⌇ 2026.12.12 - 13\n地  點 ⌇ 林森公園(台北市中山區林森北路 & 南京東路交叉口)\n盧廣仲|陸續公布中...\n陣容共 16 組音樂人。\n來源：https://www.threads.com/share/FufhzFKwA/"
     },
     {
-      "id": "upcoming-row-662",
+      "id": "upcoming-row-656",
       "date": "20261212",
       "band": "band_6gp8um_35",
       "time": "14:30-15:10",
@@ -30470,7 +30470,7 @@
       "note": "［免費］\n臺北大巨蛋拾光祭2026,包含DJ Jamie Q、上山、甜約翰、DJ Ryan、康士坦的變化球、DJ JOLIN等演出。"
     },
     {
-      "id": "upcoming-row-663",
+      "id": "upcoming-row-657",
       "date": "20261212",
       "band": "djryan",
       "time": "16:10-17:10",
@@ -30480,7 +30480,7 @@
       "note": "［免費］\n臺北大巨蛋拾光祭2026,包含DJ Jamie Q、上山、甜約翰、DJ Ryan、康士坦的變化球、DJ JOLIN等演出。"
     },
     {
-      "id": "upcoming-row-664",
+      "id": "upcoming-row-658",
       "date": "20261212",
       "band": "SweetJohn",
       "time": "18:40-19:20",
@@ -30490,7 +30490,7 @@
       "note": "［免費］\n臺北大巨蛋拾光祭2026,包含DJ Jamie Q、上山、甜約翰、DJ Ryan、康士坦的變化球、DJ JOLIN等演出。"
     },
     {
-      "id": "upcoming-row-711",
+      "id": "upcoming-row-705",
       "date": "20261212",
       "band": "captainlu",
       "time": "18:00-22:00",
@@ -30500,7 +30500,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-712",
+      "id": "upcoming-row-706",
       "date": "20261212",
       "band": "band_drsiw0_152",
       "time": "18:00-22:00",
@@ -30510,7 +30510,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-713",
+      "id": "upcoming-row-707",
       "date": "20261212",
       "band": "band_drsiw0_257",
       "time": "未公布",
@@ -30520,7 +30520,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-716",
+      "id": "upcoming-row-710",
       "date": "20261212",
       "band": "band_drsiw0_259",
       "time": "未公布",
@@ -30530,7 +30530,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-719",
+      "id": "upcoming-row-713",
       "date": "20261212",
       "band": "fenix",
       "time": "18:00-22:00",
@@ -30540,7 +30540,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-720",
+      "id": "upcoming-row-714",
       "date": "20261212",
       "band": "xtone",
       "time": "18:00-22:00",
@@ -30550,7 +30550,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-742",
+      "id": "upcoming-row-736",
       "date": "20261212",
       "band": "band_drsiw0_262",
       "time": "未公布",
@@ -30560,7 +30560,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-743",
+      "id": "upcoming-row-737",
       "date": "20261212",
       "band": "band_drsiw0_263",
       "time": "未公布",
@@ -30570,7 +30570,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-748",
+      "id": "upcoming-row-742",
       "date": "20261212",
       "band": "papunband",
       "time": "未公布",
@@ -30580,7 +30580,7 @@
       "note": "［免費］\n[免費]不對外開放\n校內限定\n可校外\n校園演唱會"
     },
     {
-      "id": "upcoming-row-753",
+      "id": "upcoming-row-747",
       "date": "20261212",
       "band": "band_drsiw0_265",
       "time": "未公布",
@@ -30590,7 +30590,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-774",
+      "id": "upcoming-row-768",
       "date": "20261212",
       "band": "band_drsiw0_160",
       "time": "18:00-21:00",
@@ -30600,7 +30600,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-775",
+      "id": "upcoming-row-769",
       "date": "20261212",
       "band": "band_6u8lrj_10",
       "time": "18:00-21:00",
@@ -30610,7 +30610,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-776",
+      "id": "upcoming-row-770",
       "date": "20261212",
       "band": "band_drsiw0_268",
       "time": "18:00-21:00",
@@ -30620,7 +30620,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-777",
+      "id": "upcoming-row-771",
       "date": "20261212",
       "band": "2000wtx",
       "time": "18:00-21:00",
@@ -30630,7 +30630,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-778",
+      "id": "upcoming-row-772",
       "date": "20261212",
       "band": "cholly",
       "time": "18:00-21:00",
@@ -30640,9 +30640,29 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-786",
+      "id": "upcoming-row-780",
       "date": "20261212",
       "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "高雄 夢時代星空音樂日2026",
+      "location": "高雄夢時代 1F 夢想廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%A4%A2%E6%99%82%E4%BB%A3%201F%20%E5%A4%A2%E6%83%B3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
+    },
+    {
+      "id": "upcoming-row-783",
+      "date": "20261212",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "新北 2026 新北歡樂耶誕城:萌幻巨星耶誕演唱會",
+      "location": "新北市政府市民廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-785",
+      "date": "20261212",
+      "band": "band_6gp8um_61",
       "time": "未公布",
       "name": "高雄 夢時代星空音樂日2026",
       "location": "高雄夢時代 1F 夢想廣場",
@@ -30652,26 +30672,6 @@
     {
       "id": "upcoming-row-789",
       "date": "20261212",
-      "band": "band_6gp8um_61",
-      "time": "未公布",
-      "name": "新北 2026 新北歡樂耶誕城:萌幻巨星耶誕演唱會",
-      "location": "新北市政府市民廣場",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%94%BF%E5%BA%9C%E5%B8%82%E6%B0%91%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
-    },
-    {
-      "id": "upcoming-row-791",
-      "date": "20261212",
-      "band": "band_6gp8um_61",
-      "time": "未公布",
-      "name": "高雄 夢時代星空音樂日2026",
-      "location": "高雄夢時代 1F 夢想廣場",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%A4%A2%E6%99%82%E4%BB%A3%201F%20%E5%A4%A2%E6%83%B3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
-    },
-    {
-      "id": "upcoming-row-795",
-      "date": "20261212",
       "band": "band_6u8lrj_49",
       "time": "18:00-22:00",
       "name": "新北 2026 新北歡樂耶誕城:萌幻巨星耶誕演唱會",
@@ -30680,7 +30680,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-796",
+      "id": "upcoming-row-790",
       "date": "20261212",
       "band": "band_drsiw0_258",
       "time": "18:00-22:00",
@@ -30690,7 +30690,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-797",
+      "id": "upcoming-row-791",
       "date": "20261212",
       "band": "SHOU",
       "time": "18:00-22:00",
@@ -30700,7 +30700,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-798",
+      "id": "upcoming-row-792",
       "date": "20261212",
       "band": "band_drsiw0_18",
       "time": "18:00-22:00",
@@ -30710,7 +30710,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-799",
+      "id": "upcoming-row-793",
       "date": "20261212",
       "band": "band_drsiw0_87",
       "time": "18:00-22:00",
@@ -30720,7 +30720,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-800",
+      "id": "upcoming-row-794",
       "date": "20261212",
       "band": "arkis",
       "time": "18:00-22:00",
@@ -30730,7 +30730,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-803",
+      "id": "upcoming-row-797",
       "date": "20261212",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -30740,7 +30740,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Yuragi [JP]、Hello Nico、持修 Chih Siou、海豚刑警 Iruka Porisu、DJ MATT、DJ SMASH、SUSPENDED 4TH [JP]、拍謝少年 Sorry Youth、陳珊妮 Sandee Chan、盧廣仲 Crowd Lu、DJ SMASH、DJ MATT、溫蒂漫步 Wendy Wander、傻子與白痴 Fool and Idiot、硝子羊 Verrisca、ALI [JP]、傷心欲絕 Wayne's So Sad、XIEXIE [JP] 未訂(演出日期未定,暫列活動首日)\n資訊來源:https://www.threads.com/share/FufhzFKwA/\n✴ 條通祭 2026 Tiaotong Festival ✴\n↪ 條音派對 Tiaotong Music Party\n日  期 ⌇ 2026.12.12 - 13\n地  點 ⌇ 林森公園(台北市中山區林森北路 & 南京東路交叉口)\n盧廣仲|陸續公布中...\n陣容共 16 組音樂人。\n來源：https://www.threads.com/share/FufhzFKwA/"
     },
     {
-      "id": "upcoming-row-856",
+      "id": "upcoming-row-850",
       "date": "20261212",
       "band": "band_drsiw0_246",
       "time": "未公布",
@@ -30750,7 +30750,7 @@
       "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-857",
+      "id": "upcoming-row-851",
       "date": "20261212",
       "band": "trapped",
       "time": "未公布",
@@ -30760,7 +30760,7 @@
       "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-858",
+      "id": "upcoming-row-852",
       "date": "20261212",
       "band": "djhawaii",
       "time": "未公布",
@@ -30770,7 +30770,7 @@
       "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-859",
+      "id": "upcoming-row-853",
       "date": "20261212",
       "band": "maximumgrey",
       "time": "未公布",
@@ -30780,7 +30780,7 @@
       "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-860",
+      "id": "upcoming-row-854",
       "date": "20261212",
       "band": "streakingbea",
       "time": "未公布",
@@ -30790,7 +30790,7 @@
       "note": "［免費］\n本祭演出時間尚未公布|*LUCKY-RIRI、Sulfur Creek、The Pandan Wangi [ID]、Whaleholic、NAGI、Greasy Alley 油漬艾莉、SHANK [JP]、赤尾青、碎紙花、SHOOT UP、NOYA [KR]、首振りDolls [JP]、JOHNNY PANDORA [JP]、FALSE APART [PH]、普通隊長、Alien Avenge 異族亡魂、龐蟹 Punkshxt!、WOLFGRIEF [CZ]、混亂之島、DJ 大腸哥、Trapped、DEAD CHANT [KR]、LABRET [JP]、轟牙、已己巳己-いこみき- [JP]、BILLFOLD [ID]、Mighty Rise、COPES [JP]、乙水 YEE WATER、蘿拉 LOLLA、HUT BOY [TH]、The Salitus、鯊魚娃娃機、UN AVEC DEUX、蝸牛蓋瑞、Fatuous Rump、伯爵先生、街鼠、Youth404、DJ Hawaii、臨界點 Maximum Grey、裸奔野獸 Streaking Beast 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-871",
+      "id": "upcoming-row-865",
       "date": "20261212",
       "band": "band_os4u85",
       "time": "15:00-15:40",
@@ -30800,7 +30800,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-872",
+      "id": "upcoming-row-866",
       "date": "20261212",
       "band": "band_8v5ksj",
       "time": "16:30-17:10",
@@ -30810,7 +30810,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-877",
+      "id": "upcoming-row-871",
       "date": "20261212",
       "band": "band_2c4i3j",
       "time": "15:00-15:40",
@@ -30820,7 +30820,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-878",
+      "id": "upcoming-row-872",
       "date": "20261212",
       "band": "band_mkqsxi",
       "time": "16:30-17:10",
@@ -30830,7 +30830,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-881",
+      "id": "upcoming-row-875",
       "date": "20261212",
       "band": "babymint",
       "time": "未公布",
@@ -30840,7 +30840,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-882",
+      "id": "upcoming-row-876",
       "date": "20261212",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -30850,7 +30850,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1004",
+      "id": "upcoming-row-998",
       "date": "20261212",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -30860,7 +30860,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1021",
+      "id": "upcoming-row-1015",
       "date": "20261212",
       "band": "163braces",
       "time": "13:00-16:30",
@@ -30870,7 +30870,7 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
-      "id": "upcoming-row-1022",
+      "id": "upcoming-row-1016",
       "date": "20261212",
       "band": "ariel",
       "time": "13:00-16:30",
@@ -30880,7 +30880,7 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
-      "id": "upcoming-row-1023",
+      "id": "upcoming-row-1017",
       "date": "20261212",
       "band": "gongguan",
       "time": "13:00-16:30",
@@ -30890,7 +30890,7 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
-      "id": "upcoming-row-1024",
+      "id": "upcoming-row-1018",
       "date": "20261212",
       "band": "wilke",
       "time": "13:00-16:30",
@@ -31210,7 +31210,7 @@
       "note": "［免費］\n活動期間 12/4-12/20,包含民歌、鄉土、文化、創作、流行主題晚會及蘭陽食旅特展。"
     },
     {
-      "id": "upcoming-row-637",
+      "id": "upcoming-row-631",
       "date": "20261213",
       "band": "xiexie",
       "time": "17:00-17:30",
@@ -31220,7 +31220,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Yuragi [JP]、Hello Nico、持修 Chih Siou、海豚刑警 Iruka Porisu、DJ MATT、DJ SMASH、SUSPENDED 4TH [JP]、拍謝少年 Sorry Youth、陳珊妮 Sandee Chan、盧廣仲 Crowd Lu、DJ SMASH、DJ MATT、溫蒂漫步 Wendy Wander、傻子與白痴 Fool and Idiot、硝子羊 Verrisca、ALI [JP]、傷心欲絕 Wayne's So Sad、XIEXIE [JP] 未訂(演出日期未定,暫列活動首日)\n資訊來源:https://www.threads.com/share/FufhzFKwA/\n✴ 條通祭 2026 Tiaotong Festival ✴\n↪ 條音派對 Tiaotong Music Party\n日  期 ⌇ 2026.12.12 - 13\n地  點 ⌇ 林森公園(台北市中山區林森北路 & 南京東路交叉口)\n盧廣仲|陸續公布中...\n陣容共 16 組音樂人。\n來源：https://www.threads.com/share/FufhzFKwA/"
     },
     {
-      "id": "upcoming-row-638",
+      "id": "upcoming-row-632",
       "date": "20261213",
       "band": "ali",
       "time": "20:00-20:30",
@@ -31230,7 +31230,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Yuragi [JP]、Hello Nico、持修 Chih Siou、海豚刑警 Iruka Porisu、DJ MATT、DJ SMASH、SUSPENDED 4TH [JP]、拍謝少年 Sorry Youth、陳珊妮 Sandee Chan、盧廣仲 Crowd Lu、DJ SMASH、DJ MATT、溫蒂漫步 Wendy Wander、傻子與白痴 Fool and Idiot、硝子羊 Verrisca、ALI [JP]、傷心欲絕 Wayne's So Sad、XIEXIE [JP] 未訂(演出日期未定,暫列活動首日)\n資訊來源:https://www.threads.com/share/FufhzFKwA/\n✴ 條通祭 2026 Tiaotong Festival ✴\n↪ 條音派對 Tiaotong Music Party\n日  期 ⌇ 2026.12.12 - 13\n地  點 ⌇ 林森公園(台北市中山區林森北路 & 南京東路交叉口)\n盧廣仲|陸續公布中...\n陣容共 16 組音樂人。\n來源：https://www.threads.com/share/FufhzFKwA/"
     },
     {
-      "id": "upcoming-row-639",
+      "id": "upcoming-row-633",
       "date": "20261213",
       "band": "djmattdjsmas",
       "time": "14:00-14:30",
@@ -31240,7 +31240,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Yuragi [JP]、Hello Nico、持修 Chih Siou、海豚刑警 Iruka Porisu、DJ MATT、DJ SMASH、SUSPENDED 4TH [JP]、拍謝少年 Sorry Youth、陳珊妮 Sandee Chan、盧廣仲 Crowd Lu、DJ SMASH、DJ MATT、溫蒂漫步 Wendy Wander、傻子與白痴 Fool and Idiot、硝子羊 Verrisca、ALI [JP]、傷心欲絕 Wayne's So Sad、XIEXIE [JP] 未訂(演出日期未定,暫列活動首日)\n資訊來源:https://www.threads.com/share/FufhzFKwA/\n✴ 條通祭 2026 Tiaotong Festival ✴\n↪ 條音派對 Tiaotong Music Party\n日  期 ⌇ 2026.12.12 - 13\n地  點 ⌇ 林森公園(台北市中山區林森北路 & 南京東路交叉口)\n盧廣仲|陸續公布中...\n陣容共 16 組音樂人。\n來源：https://www.threads.com/share/FufhzFKwA/"
     },
     {
-      "id": "upcoming-row-665",
+      "id": "upcoming-row-659",
       "date": "20261213",
       "band": "band_maaxir_1",
       "time": "14:00-14:40",
@@ -31250,7 +31250,7 @@
       "note": "［免費］\n臺北大巨蛋拾光祭2026,包含DJ Jamie Q、上山、甜約翰、DJ Ryan、康士坦的變化球、DJ JOLIN等演出。"
     },
     {
-      "id": "upcoming-row-666",
+      "id": "upcoming-row-660",
       "date": "20261213",
       "band": "djjolin",
       "time": "16:30-17:10",
@@ -31260,7 +31260,7 @@
       "note": "［免費］\n臺北大巨蛋拾光祭2026,包含DJ Jamie Q、上山、甜約翰、DJ Ryan、康士坦的變化球、DJ JOLIN等演出。"
     },
     {
-      "id": "upcoming-row-685",
+      "id": "upcoming-row-679",
       "date": "20261213",
       "band": "gongguan",
       "time": "未公布",
@@ -31270,7 +31270,7 @@
       "note": "［售票］"
     },
     {
-      "id": "upcoming-row-714",
+      "id": "upcoming-row-708",
       "date": "20261213",
       "band": "band_drsiw0_258",
       "time": "18:00-22:00",
@@ -31280,7 +31280,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-715",
+      "id": "upcoming-row-709",
       "date": "20261213",
       "band": "SHOU",
       "time": "18:00-22:00",
@@ -31290,7 +31290,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-717",
+      "id": "upcoming-row-711",
       "date": "20261213",
       "band": "band_drsiw0_87",
       "time": "18:00-22:00",
@@ -31300,7 +31300,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-718",
+      "id": "upcoming-row-712",
       "date": "20261213",
       "band": "arkis",
       "time": "18:00-22:00",
@@ -31310,7 +31310,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-721",
+      "id": "upcoming-row-715",
       "date": "20261213",
       "band": "band_drsiw0_27",
       "time": "18:00-22:00",
@@ -31320,7 +31320,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-722",
+      "id": "upcoming-row-716",
       "date": "20261213",
       "band": "band_6gp8um_4",
       "time": "18:00-22:00",
@@ -31330,7 +31330,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-723",
+      "id": "upcoming-row-717",
       "date": "20261213",
       "band": "band_qqiyec_35",
       "time": "18:00-22:00",
@@ -31340,7 +31340,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-724",
+      "id": "upcoming-row-718",
       "date": "20261213",
       "band": "band_drsiw0_111",
       "time": "18:00-22:00",
@@ -31350,7 +31350,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-725",
+      "id": "upcoming-row-719",
       "date": "20261213",
       "band": "band_drsiw0_260",
       "time": "18:00-22:00",
@@ -31360,7 +31360,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-726",
+      "id": "upcoming-row-720",
       "date": "20261213",
       "band": "band_drsiw0_69",
       "time": "18:00-22:00",
@@ -31370,7 +31370,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-727",
+      "id": "upcoming-row-721",
       "date": "20261213",
       "band": "band_6gp8um_25",
       "time": "18:00-22:00",
@@ -31380,7 +31380,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-728",
+      "id": "upcoming-row-722",
       "date": "20261213",
       "band": "band_drsiw0_112",
       "time": "18:00-22:00",
@@ -31390,7 +31390,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-729",
+      "id": "upcoming-row-723",
       "date": "20261213",
       "band": "ozone",
       "time": "18:00-22:00",
@@ -31400,7 +31400,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-730",
+      "id": "upcoming-row-724",
       "date": "20261213",
       "band": "band_6u8lrj_49",
       "time": "18:00-22:00",
@@ -31410,7 +31410,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-731",
+      "id": "upcoming-row-725",
       "date": "20261213",
       "band": "band_drsiw0_18",
       "time": "18:00-22:00",
@@ -31420,7 +31420,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-732",
+      "id": "upcoming-row-726",
       "date": "20261213",
       "band": "fenixxtone",
       "time": "18:00-22:00",
@@ -31430,7 +31430,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-733",
+      "id": "upcoming-row-727",
       "date": "20261213",
       "band": "band_drsiw0_261",
       "time": "18:00-22:00",
@@ -31440,7 +31440,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-744",
+      "id": "upcoming-row-738",
       "date": "20261213",
       "band": "band_6gp8um_105",
       "time": "未公布",
@@ -31450,7 +31450,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-745",
+      "id": "upcoming-row-739",
       "date": "20261213",
       "band": "ken",
       "time": "未公布",
@@ -31460,7 +31460,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-746",
+      "id": "upcoming-row-740",
       "date": "20261213",
       "band": "band_drsiw0_264",
       "time": "未公布",
@@ -31470,7 +31470,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-754",
+      "id": "upcoming-row-748",
       "date": "20261213",
       "band": "band_drsiw0_266",
       "time": "18:00-22:00",
@@ -31480,7 +31480,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-779",
+      "id": "upcoming-row-773",
       "date": "20261213",
       "band": "band_drsiw0_85",
       "time": "18:00-21:00",
@@ -31490,7 +31490,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-780",
+      "id": "upcoming-row-774",
       "date": "20261213",
       "band": "fenix",
       "time": "18:00-21:00",
@@ -31500,7 +31500,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-781",
+      "id": "upcoming-row-775",
       "date": "20261213",
       "band": "howz",
       "time": "18:00-21:00",
@@ -31510,7 +31510,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-782",
+      "id": "upcoming-row-776",
       "date": "20261213",
       "band": "band_qqiyec_40",
       "time": "18:00-21:00",
@@ -31520,7 +31520,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-783",
+      "id": "upcoming-row-777",
       "date": "20261213",
       "band": "gary",
       "time": "18:00-21:00",
@@ -31530,7 +31530,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-784",
+      "id": "upcoming-row-778",
       "date": "20261213",
       "band": "haku",
       "time": "18:00-21:00",
@@ -31540,7 +31540,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-785",
+      "id": "upcoming-row-779",
       "date": "20261213",
       "band": "djkenlin",
       "time": "18:00-21:00",
@@ -31550,7 +31550,7 @@
       "note": "［免費］\n兩天音樂祭,第一天卡司包含王泰翔、幽靈水晶、鄭雙雙、C.Holly、閻奕格;第二天卡司包含HAKU、HowZ、洪紹欽、DJ Ken Lin、蕭景鴻、FEniX。"
     },
     {
-      "id": "upcoming-row-813",
+      "id": "upcoming-row-807",
       "date": "20261213",
       "band": "captainlu",
       "time": "18:00-22:00",
@@ -31560,7 +31560,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-814",
+      "id": "upcoming-row-808",
       "date": "20261213",
       "band": "band_drsiw0_152",
       "time": "18:00-22:00",
@@ -31570,7 +31570,7 @@
       "note": "［免費］\n2026新北歡樂耶誕城巨星耶誕演唱會,包含幻藍小熊、李東軒、婁峻碩、黃偉晉、魏嘉瑩、ARKis、FEniX、曾沛慈、盧廣仲、小男孩樂團、李杰明、周予天、陳勢安、陳華、陳忻玥、Ozone、品冠、玖壹壹等藝人演出。"
     },
     {
-      "id": "upcoming-row-873",
+      "id": "upcoming-row-867",
       "date": "20261213",
       "band": "band_drsiw0_180",
       "time": "14:00-14:30",
@@ -31580,7 +31580,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-874",
+      "id": "upcoming-row-868",
       "date": "20261213",
       "band": "band_n24zhm",
       "time": "15:00-15:40",
@@ -31590,7 +31590,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-875",
+      "id": "upcoming-row-869",
       "date": "20261213",
       "band": "band_n24zhm_1",
       "time": "16:30-17:10",
@@ -31600,7 +31600,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-876",
+      "id": "upcoming-row-870",
       "date": "20261213",
       "band": "band_drsiw0_64",
       "time": "18:30-19:00",
@@ -31610,7 +31610,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-879",
+      "id": "upcoming-row-873",
       "date": "20261213",
       "band": "band_xv2tlq",
       "time": "15:00-15:40",
@@ -31620,7 +31620,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-880",
+      "id": "upcoming-row-874",
       "date": "20261213",
       "band": "band_rtuene",
       "time": "16:30-17:10",
@@ -31630,7 +31630,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1036",
+      "id": "upcoming-row-1030",
       "date": "20261213",
       "band": "cliff",
       "time": "14:00-14:30",
@@ -31740,7 +31740,7 @@
       "note": "［售票］\n逢甲大學舉辦的校園聖誕演唱會,卡司包含怕胖團、李浩瑋、吳霏、艾薇、徐暐翔、欣菲、粗大Band、C.HoIly、BIDO 曾愷妤,主持人為聖恩。"
     },
     {
-      "id": "upcoming-row-755",
+      "id": "upcoming-row-749",
       "date": "20261216",
       "band": "band",
       "time": "17:00-21:00",
@@ -31750,7 +31750,7 @@
       "note": "［免費］\n聖誕主題活動,卡司包含粗大Band、班恩\n聖誕主題活動,可校外人士參加。"
     },
     {
-      "id": "upcoming-row-756",
+      "id": "upcoming-row-750",
       "date": "20261216",
       "band": "band_6gp8um_106",
       "time": "17:00-21:00",
@@ -31810,7 +31810,7 @@
       "note": "［免費］\n活動於12/17 18:30在正科大人文廣場舉辦,卡司包含王艷薇、洪佩瑜、香蕉哥哥、正修熱舞社。VIP區需發票兌換或會員資格,一般區免費開放校外人士自由入場。"
     },
     {
-      "id": "upcoming-row-833",
+      "id": "upcoming-row-827",
       "date": "20261217",
       "band": "band_6gp8um_52",
       "time": "未公布",
@@ -31820,7 +31820,7 @@
       "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
-      "id": "upcoming-row-834",
+      "id": "upcoming-row-828",
       "date": "20261217",
       "band": "gongguan",
       "time": "未公布",
@@ -31830,7 +31830,7 @@
       "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
-      "id": "upcoming-row-835",
+      "id": "upcoming-row-829",
       "date": "20261217",
       "band": "trash",
       "time": "未公布",
@@ -31840,7 +31840,7 @@
       "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
-      "id": "upcoming-row-836",
+      "id": "upcoming-row-830",
       "date": "20261217",
       "band": "band_6gp8um_27",
       "time": "未公布",
@@ -31850,7 +31850,7 @@
       "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
-      "id": "upcoming-row-837",
+      "id": "upcoming-row-831",
       "date": "20261217",
       "band": "band_drsiw0_173",
       "time": "未公布",
@@ -31860,7 +31860,7 @@
       "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
-      "id": "upcoming-row-838",
+      "id": "upcoming-row-832",
       "date": "20261217",
       "band": "band_drsiw0_269",
       "time": "未公布",
@@ -31870,7 +31870,7 @@
       "note": "［售票］\n包含郁欣、公館青少年、TRASH、潤少、徐晧程、馬念先等演出,由李宜柏主持。"
     },
     {
-      "id": "upcoming-row-861",
+      "id": "upcoming-row-855",
       "date": "20261217",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -31890,7 +31890,7 @@
       "note": "［售票］\n校外人士可請校內朋友購買或是12/18當天至現場購買\n壢中官方threads:https://www.threads.com/share/BAX2u_uHgc"
     },
     {
-      "id": "upcoming-row-686",
+      "id": "upcoming-row-680",
       "date": "20261218",
       "band": "gongguan",
       "time": "未公布",
@@ -32720,7 +32720,7 @@
       "note": "［售票］\n2026年12月19日(六)於鹿港體育場舉辦,演出時間 18:00-22:00。開場嘉賓 Luxy girls,480秒璀璨煙火秀。卡司包含林沐希、戴愛玲、楊淨宇、PALLAS帕拉斯、王識賢、沈文程、告五人、芒果醬Mango Jump。另含美食市集與摸彩活動。"
     },
     {
-      "id": "upcoming-row-690",
+      "id": "upcoming-row-684",
       "date": "20261219",
       "band": "band_uhxcnu_5",
       "time": "17:00-17:30",
@@ -32730,7 +32730,7 @@
       "note": "［免費］\n包含廖文強、卓文萱、雙人樂團、糖果星球對派對姊姊等演出。"
     },
     {
-      "id": "upcoming-row-691",
+      "id": "upcoming-row-685",
       "date": "20261219",
       "band": "band_6u8lrj_86",
       "time": "18:00-18:40",
@@ -32740,7 +32740,7 @@
       "note": "［免費］\n包含廖文強、卓文萱、雙人樂團、糖果星球對派對姊姊等演出。"
     },
     {
-      "id": "upcoming-row-692",
+      "id": "upcoming-row-686",
       "date": "20261219",
       "band": "band_drsiw0_255",
       "time": "18:40-19:05",
@@ -32750,7 +32750,7 @@
       "note": "［免費］\n包含廖文強、卓文萱、雙人樂團、糖果星球對派對姊姊等演出。"
     },
     {
-      "id": "upcoming-row-693",
+      "id": "upcoming-row-687",
       "date": "20261219",
       "band": "band_drsiw0_256",
       "time": "19:05-19:30",
@@ -32760,7 +32760,7 @@
       "note": "［免費］\n包含廖文強、卓文萱、雙人樂團、糖果星球對派對姊姊等演出。"
     },
     {
-      "id": "upcoming-row-694",
+      "id": "upcoming-row-688",
       "date": "20261219",
       "band": "band_xebf3p_2",
       "time": "17:00-17:30",
@@ -32770,7 +32770,7 @@
       "note": "［免費］\n包含廖文強、卓文萱、雙人樂團、糖果星球對派對姊姊等演出。"
     },
     {
-      "id": "upcoming-row-749",
+      "id": "upcoming-row-743",
       "date": "20261219",
       "band": "papunband",
       "time": "未公布",
@@ -32780,7 +32780,7 @@
       "note": "［免費］\n聖誕演唱會"
     },
     {
-      "id": "upcoming-row-864",
+      "id": "upcoming-row-858",
       "date": "20261219",
       "band": "haezee",
       "time": "未公布",
@@ -32790,7 +32790,7 @@
       "note": "［免費］\n活動於 2026/12/24 在台南市政府永華市政中心西側廣場舉辦,卡司包含玉澤演、周湯豪、彭佳慧、麋先生、THE BEAT GARDEN、胡恂舞、公館青少年、Martin Hurkens、張羽靚,主持人為徐凱希、籃籃、李多慧。\n本祭演出時間尚未公布"
     },
     {
-      "id": "upcoming-row-865",
+      "id": "upcoming-row-859",
       "date": "20261219",
       "band": "band_jnpjhs",
       "time": "未公布",
@@ -32800,7 +32800,7 @@
       "note": "［免費］\n活動於 2026/12/24 在台南市政府永華市政中心西側廣場舉辦,卡司包含玉澤演、周湯豪、彭佳慧、麋先生、THE BEAT GARDEN、胡恂舞、公館青少年、Martin Hurkens、張羽靚,主持人為徐凱希、籃籃、李多慧。\n本祭演出時間尚未公布"
     },
     {
-      "id": "upcoming-row-919",
+      "id": "upcoming-row-913",
       "date": "20261219",
       "band": "band_drsiw0_95",
       "time": "09:30-11:00",
@@ -32810,7 +32810,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-920",
+      "id": "upcoming-row-914",
       "date": "20261219",
       "band": "band_qqiyec_41",
       "time": "09:30-11:00",
@@ -32820,7 +32820,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-921",
+      "id": "upcoming-row-915",
       "date": "20261219",
       "band": "band_32tclr_11",
       "time": "09:30-11:00",
@@ -32830,7 +32830,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-922",
+      "id": "upcoming-row-916",
       "date": "20261219",
       "band": "band_6u8lrj_89",
       "time": "15:00-18:00",
@@ -32840,7 +32840,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-923",
+      "id": "upcoming-row-917",
       "date": "20261219",
       "band": "band_drsiw0_38",
       "time": "15:00-18:00",
@@ -32850,7 +32850,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-924",
+      "id": "upcoming-row-918",
       "date": "20261219",
       "band": "band_drsiw0_34",
       "time": "15:00-18:00",
@@ -32860,7 +32860,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-925",
+      "id": "upcoming-row-919",
       "date": "20261219",
       "band": "fenix",
       "time": "15:00-18:00",
@@ -32870,7 +32870,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-926",
+      "id": "upcoming-row-920",
       "date": "20261219",
       "band": "band_drsiw0_170",
       "time": "15:00-18:00",
@@ -32880,7 +32880,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-957",
+      "id": "upcoming-row-951",
       "date": "20261219",
       "band": "band_drsiw0_170",
       "time": "15:00-18:00",
@@ -32890,7 +32890,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-958",
+      "id": "upcoming-row-952",
       "date": "20261219",
       "band": "band_drsiw0_38",
       "time": "15:00-18:00",
@@ -32900,7 +32900,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-959",
+      "id": "upcoming-row-953",
       "date": "20261219",
       "band": "band_drsiw0_34",
       "time": "15:00-18:00",
@@ -32910,7 +32910,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-960",
+      "id": "upcoming-row-954",
       "date": "20261219",
       "band": "band_6u8lrj_89",
       "time": "15:00-18:00",
@@ -32920,7 +32920,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-961",
+      "id": "upcoming-row-955",
       "date": "20261219",
       "band": "fenix",
       "time": "15:00-18:00",
@@ -32930,7 +32930,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-968",
+      "id": "upcoming-row-962",
       "date": "20261219",
       "band": "band_w4v68l",
       "time": "11:00-12:00",
@@ -32940,7 +32940,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-977",
+      "id": "upcoming-row-971",
       "date": "20261219",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -32950,7 +32950,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-1025",
+      "id": "upcoming-row-1019",
       "date": "20261219",
       "band": "163braces",
       "time": "17:00-21:30",
@@ -32960,7 +32960,7 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
-      "id": "upcoming-row-1026",
+      "id": "upcoming-row-1020",
       "date": "20261219",
       "band": "ariel",
       "time": "17:00-21:30",
@@ -32970,7 +32970,7 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
-      "id": "upcoming-row-1027",
+      "id": "upcoming-row-1021",
       "date": "20261219",
       "band": "gongguan",
       "time": "17:00-21:30",
@@ -32980,7 +32980,7 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
-      "id": "upcoming-row-1028",
+      "id": "upcoming-row-1022",
       "date": "20261219",
       "band": "wilke",
       "time": "17:00-21:30",
@@ -32990,7 +32990,7 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
-      "id": "upcoming-row-1096",
+      "id": "upcoming-row-1090",
       "date": "20261219",
       "band": "band_drsiw0_25",
       "time": "未公布",
@@ -33000,7 +33000,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1097",
+      "id": "upcoming-row-1091",
       "date": "20261219",
       "band": "FireEX",
       "time": "未公布",
@@ -33010,7 +33010,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1098",
+      "id": "upcoming-row-1092",
       "date": "20261219",
       "band": "band_drsiw0_77",
       "time": "未公布",
@@ -33020,7 +33020,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1099",
+      "id": "upcoming-row-1093",
       "date": "20261219",
       "band": "AmazingShow",
       "time": "未公布",
@@ -33030,7 +33030,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1100",
+      "id": "upcoming-row-1094",
       "date": "20261219",
       "band": "abaoft",
       "time": "未公布",
@@ -33040,7 +33040,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1101",
+      "id": "upcoming-row-1095",
       "date": "20261219",
       "band": "tizzybac",
       "time": "未公布",
@@ -33050,7 +33050,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1102",
+      "id": "upcoming-row-1096",
       "date": "20261219",
       "band": "gummyb",
       "time": "未公布",
@@ -33060,7 +33060,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1103",
+      "id": "upcoming-row-1097",
       "date": "20261219",
       "band": "mango",
       "time": "未公布",
@@ -33070,7 +33070,7 @@
       "note": "［免費］\n2026 高雄聖誕生活節,卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
-      "id": "upcoming-row-1110",
+      "id": "upcoming-row-1104",
       "date": "20261219",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -33080,7 +33080,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1111",
+      "id": "upcoming-row-1105",
       "date": "20261219",
       "band": "gummyb",
       "time": "未公布",
@@ -33090,7 +33090,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1134",
+      "id": "upcoming-row-1128",
       "date": "20261219",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -33250,7 +33250,7 @@
       "note": "［免費］\n北一女中123週年校慶,活動時間14:25進場、15:00開始。卡司包含理想混蛋、婁峻碩、公館青少年(王謙、郁欣),主持為寶賤。\n校慶演唱會節目表,包含公館青少年、南西肯恩、TRASH等演出。"
     },
     {
-      "id": "upcoming-row-687",
+      "id": "upcoming-row-681",
       "date": "20261220",
       "band": "gongguan",
       "time": "未公布",
@@ -33260,7 +33260,7 @@
       "note": "［售票］\n可校外"
     },
     {
-      "id": "upcoming-row-927",
+      "id": "upcoming-row-921",
       "date": "20261220",
       "band": "band_maaxir_18",
       "time": "15:00-18:00",
@@ -33270,7 +33270,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-928",
+      "id": "upcoming-row-922",
       "date": "20261220",
       "band": "band_drsiw0_284",
       "time": "15:00-18:00",
@@ -33280,7 +33280,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-929",
+      "id": "upcoming-row-923",
       "date": "20261220",
       "band": "band_6u8lrj_90",
       "time": "15:00-18:00",
@@ -33290,7 +33290,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-930",
+      "id": "upcoming-row-924",
       "date": "20261220",
       "band": "zoomie",
       "time": "15:00-18:00",
@@ -33300,7 +33300,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-931",
+      "id": "upcoming-row-925",
       "date": "20261220",
       "band": "kts",
       "time": "15:00-18:00",
@@ -33310,7 +33310,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-932",
+      "id": "upcoming-row-926",
       "date": "20261220",
       "band": "ffo",
       "time": "15:00-18:00",
@@ -33320,7 +33320,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-933",
+      "id": "upcoming-row-927",
       "date": "20261220",
       "band": "band_6u8lrj_91",
       "time": "15:00-18:00",
@@ -33330,7 +33330,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-934",
+      "id": "upcoming-row-928",
       "date": "20261220",
       "band": "kts_1",
       "time": "15:00-18:00",
@@ -33340,7 +33340,7 @@
       "note": "［免費］\n包含開館儀式、街頭藝人、小客人闖關及玩客市集,音樂會卡司包含吉那罐子、吳汶芳、羅文裕、FEniX、江美琪、黃子軒與山平快、曾仲瑋、烏魚友人、柔米、KTS烤土司人聲樂團、F.F.O。"
     },
     {
-      "id": "upcoming-row-962",
+      "id": "upcoming-row-956",
       "date": "20261220",
       "band": "ffo",
       "time": "15:00-18:00",
@@ -33350,7 +33350,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-963",
+      "id": "upcoming-row-957",
       "date": "20261220",
       "band": "band_drsiw0_288",
       "time": "15:00-18:00",
@@ -33360,7 +33360,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-964",
+      "id": "upcoming-row-958",
       "date": "20261220",
       "band": "zoomie",
       "time": "15:00-18:00",
@@ -33370,7 +33370,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-965",
+      "id": "upcoming-row-959",
       "date": "20261220",
       "band": "band_6u8lrj_90",
       "time": "15:00-18:00",
@@ -33380,7 +33380,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-966",
+      "id": "upcoming-row-960",
       "date": "20261220",
       "band": "band_maaxir_18",
       "time": "15:00-18:00",
@@ -33390,7 +33390,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-967",
+      "id": "upcoming-row-961",
       "date": "20261220",
       "band": "kts",
       "time": "15:00-18:00",
@@ -33400,7 +33400,7 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-1112",
+      "id": "upcoming-row-1106",
       "date": "20261220",
       "band": "mango",
       "time": "未公布",
@@ -33410,7 +33410,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1113",
+      "id": "upcoming-row-1107",
       "date": "20261220",
       "band": "band_drsiw0_25",
       "time": "未公布",
@@ -33430,7 +33430,7 @@
       "note": "［售票］\n[售票] (限校內)\n官方:https://www.facebook.com/share/p/1Fz3dDBsTE/\n✦ ─── 📅 活動資訊 ─── ✦\n📅活動日期|2026.12.21(一)\n📍活動地點|淡江大學 學生活動中心\n🕕開放入場|18:00\n🎤活動時間|19:00-21:30\n🎫售票日期|12/2(三)\n⏰開放購票|中午 12:00\n🔗購票方式|線上售票網站(於學生會 IG 限時動態公布)\n👥購票資格|僅限淡江大學在校學生\n🎟️購票限制|每人最多購買 4 張票券\n詳細購票流程、繳費及領票方式、退票辦法等資訊請持續關注學生會 IG 👀✨"
     },
     {
-      "id": "upcoming-row-1114",
+      "id": "upcoming-row-1108",
       "date": "20261222",
       "band": "tizzybac",
       "time": "未公布",
@@ -33520,7 +33520,7 @@
       "note": "［售票］\n活動於12/23 18:00-21:30 舉辦,17:30-18:00 入場。卡司包含呂允、林可綸、U:NUS、PIZZALI、Lowkeycc、PPlin、Dory、Justin。"
     },
     {
-      "id": "upcoming-row-1115",
+      "id": "upcoming-row-1109",
       "date": "20261223",
       "band": "band_drsiw0_77",
       "time": "未公布",
@@ -33700,7 +33700,7 @@
       "note": "［免費］\n活動於 2026/12/24 在台南市政府永華市政中心西側廣場舉辦,卡司包含玉澤演、周湯豪、彭佳慧、麋先生、THE BEAT GARDEN、胡恂舞、公館青少年、Martin Hurkens、張羽靚,主持人為徐凱希、籃籃、李多慧。\n本祭演出時間尚未公布"
     },
     {
-      "id": "upcoming-row-1042",
+      "id": "upcoming-row-1036",
       "date": "20261224",
       "band": "band_drsiw0_33",
       "time": "未公布",
@@ -33710,7 +33710,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1043",
+      "id": "upcoming-row-1037",
       "date": "20261224",
       "band": "kire",
       "time": "未公布",
@@ -33720,7 +33720,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1044",
+      "id": "upcoming-row-1038",
       "date": "20261224",
       "band": "band_drsiw0_75",
       "time": "未公布",
@@ -33730,7 +33730,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1045",
+      "id": "upcoming-row-1039",
       "date": "20261224",
       "band": "juiceboy",
       "time": "未公布",
@@ -33740,7 +33740,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1046",
+      "id": "upcoming-row-1040",
       "date": "20261224",
       "band": "band_6gp8um_53",
       "time": "未公布",
@@ -33750,7 +33750,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1047",
+      "id": "upcoming-row-1041",
       "date": "20261224",
       "band": "band_drsiw0_33",
       "time": "未公布",
@@ -33760,7 +33760,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1048",
+      "id": "upcoming-row-1042",
       "date": "20261224",
       "band": "kire",
       "time": "未公布",
@@ -33770,7 +33770,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1049",
+      "id": "upcoming-row-1043",
       "date": "20261224",
       "band": "band_drsiw0_75",
       "time": "未公布",
@@ -33780,7 +33780,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1050",
+      "id": "upcoming-row-1044",
       "date": "20261224",
       "band": "juiceboy",
       "time": "未公布",
@@ -33790,7 +33790,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1051",
+      "id": "upcoming-row-1045",
       "date": "20261224",
       "band": "marz",
       "time": "未公布",
@@ -33800,7 +33800,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1069",
+      "id": "upcoming-row-1063",
       "date": "20261224",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -33810,7 +33810,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1070",
+      "id": "upcoming-row-1064",
       "date": "20261224",
       "band": "band_drsiw0_45",
       "time": "19:00-21:00",
@@ -33820,7 +33820,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1084",
+      "id": "upcoming-row-1078",
       "date": "20261224",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -33830,7 +33830,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1085",
+      "id": "upcoming-row-1079",
       "date": "20261224",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -33840,7 +33840,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1090",
+      "id": "upcoming-row-1084",
       "date": "20261224",
       "band": "band_6gp8um_110",
       "time": "未公布",
@@ -33850,7 +33850,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1091",
+      "id": "upcoming-row-1085",
       "date": "20261224",
       "band": "band_drsiw0_138",
       "time": "未公布",
@@ -33860,7 +33860,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1092",
+      "id": "upcoming-row-1086",
       "date": "20261224",
       "band": "papunband",
       "time": "未公布",
@@ -33870,7 +33870,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1093",
+      "id": "upcoming-row-1087",
       "date": "20261224",
       "band": "band_drsiw0_291",
       "time": "未公布",
@@ -33880,7 +33880,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1094",
+      "id": "upcoming-row-1088",
       "date": "20261224",
       "band": "band_drsiw0_301",
       "time": "未公布",
@@ -33890,7 +33890,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1095",
+      "id": "upcoming-row-1089",
       "date": "20261224",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -33900,7 +33900,7 @@
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
-      "id": "upcoming-row-1116",
+      "id": "upcoming-row-1110",
       "date": "20261224",
       "band": "FireEX",
       "time": "未公布",
@@ -34230,7 +34230,7 @@
       "note": "［免費］\n本祭演出時間尚未公布|*FunkyMo、麋先生 MIXER、someshiit 山姆、巴大雄、Juice Boy、小男孩樂團、babyMINT、洪佩瑜、Sabrina 胡恂舞、打倒三明治、鄒序 Hogan T.、西屯純愛組 (High Loc & Henry)、魏嘉瑩、鼓鼓 呂思緯、hue 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1052",
+      "id": "upcoming-row-1046",
       "date": "20261225",
       "band": "band_drsiw0_292",
       "time": "未公布",
@@ -34240,7 +34240,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1053",
+      "id": "upcoming-row-1047",
       "date": "20261225",
       "band": "band_drsiw0_87",
       "time": "未公布",
@@ -34250,7 +34250,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1054",
+      "id": "upcoming-row-1048",
       "date": "20261225",
       "band": "band_drsiw0_287",
       "time": "未公布",
@@ -34260,7 +34260,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1055",
+      "id": "upcoming-row-1049",
       "date": "20261225",
       "band": "band_6gp8um_53",
       "time": "未公布",
@@ -34270,7 +34270,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1056",
+      "id": "upcoming-row-1050",
       "date": "20261225",
       "band": "band_6gp8um_110",
       "time": "未公布",
@@ -34280,7 +34280,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1071",
+      "id": "upcoming-row-1065",
       "date": "20261225",
       "band": "band_drsiw0_296",
       "time": "15:00-21:00",
@@ -34290,7 +34290,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1072",
+      "id": "upcoming-row-1066",
       "date": "20261225",
       "band": "band_drsiw0_164",
       "time": "15:00-21:00",
@@ -34300,7 +34300,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1073",
+      "id": "upcoming-row-1067",
       "date": "20261225",
       "band": "band_6gp8um_111",
       "time": "15:00-21:00",
@@ -34310,7 +34310,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1074",
+      "id": "upcoming-row-1068",
       "date": "20261225",
       "band": "band_drsiw0_297",
       "time": "15:00-21:00",
@@ -34320,7 +34320,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1075",
+      "id": "upcoming-row-1069",
       "date": "20261225",
       "band": "band_6u8lrj_37",
       "time": "15:00-21:00",
@@ -34330,7 +34330,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1119",
+      "id": "upcoming-row-1113",
       "date": "20261225",
       "band": "band_drsiw0_58",
       "time": "未公布",
@@ -34340,7 +34340,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1120",
+      "id": "upcoming-row-1114",
       "date": "20261225",
       "band": "ftsomeshiit",
       "time": "未公布",
@@ -34350,7 +34350,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1121",
+      "id": "upcoming-row-1115",
       "date": "20261225",
       "band": "band_drsiw0_227",
       "time": "未公布",
@@ -34360,7 +34360,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1122",
+      "id": "upcoming-row-1116",
       "date": "20261225",
       "band": "funkymo",
       "time": "未公布",
@@ -34370,7 +34370,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1123",
+      "id": "upcoming-row-1117",
       "date": "20261225",
       "band": "juiceboy",
       "time": "未公布",
@@ -34560,7 +34560,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-736",
+      "id": "upcoming-row-730",
       "date": "20261226",
       "band": "band_drsiw0_48",
       "time": "14:00-22:00",
@@ -34570,7 +34570,7 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
-      "id": "upcoming-row-737",
+      "id": "upcoming-row-731",
       "date": "20261226",
       "band": "band_drsiw0_14",
       "time": "14:00-22:00",
@@ -34580,7 +34580,7 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
-      "id": "upcoming-row-738",
+      "id": "upcoming-row-732",
       "date": "20261226",
       "band": "gongguan",
       "time": "14:00-22:00",
@@ -34590,7 +34590,7 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
-      "id": "upcoming-row-739",
+      "id": "upcoming-row-733",
       "date": "20261226",
       "band": "band_drsiw0_243",
       "time": "14:00-22:00",
@@ -34600,7 +34600,7 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
-      "id": "upcoming-row-740",
+      "id": "upcoming-row-734",
       "date": "20261226",
       "band": "band_6u8lrj_36",
       "time": "14:00-22:00",
@@ -34610,7 +34610,7 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
-      "id": "upcoming-row-741",
+      "id": "upcoming-row-735",
       "date": "20261226",
       "band": "inhon",
       "time": "14:00-22:00",
@@ -34620,7 +34620,7 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
-      "id": "upcoming-row-1029",
+      "id": "upcoming-row-1023",
       "date": "20261226",
       "band": "papunband",
       "time": "未公布",
@@ -34630,7 +34630,7 @@
       "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
     },
     {
-      "id": "upcoming-row-1030",
+      "id": "upcoming-row-1024",
       "date": "20261226",
       "band": "5566",
       "time": "未公布",
@@ -34640,7 +34640,7 @@
       "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
     },
     {
-      "id": "upcoming-row-1031",
+      "id": "upcoming-row-1025",
       "date": "20261226",
       "band": "band_drsiw0_25",
       "time": "未公布",
@@ -34650,7 +34650,7 @@
       "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
     },
     {
-      "id": "upcoming-row-1032",
+      "id": "upcoming-row-1026",
       "date": "20261226",
       "band": "band_qqiyec_5",
       "time": "未公布",
@@ -34660,7 +34660,7 @@
       "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
     },
     {
-      "id": "upcoming-row-1033",
+      "id": "upcoming-row-1027",
       "date": "20261226",
       "band": "band_drsiw0_35",
       "time": "未公布",
@@ -34670,7 +34670,7 @@
       "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
     },
     {
-      "id": "upcoming-row-1057",
+      "id": "upcoming-row-1051",
       "date": "20261226",
       "band": "band_drsiw0_100",
       "time": "未公布",
@@ -34680,7 +34680,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1058",
+      "id": "upcoming-row-1052",
       "date": "20261226",
       "band": "band_drsiw0_293",
       "time": "未公布",
@@ -34690,7 +34690,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1059",
+      "id": "upcoming-row-1053",
       "date": "20261226",
       "band": "band_drsiw0_294",
       "time": "未公布",
@@ -34700,7 +34700,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1060",
+      "id": "upcoming-row-1054",
       "date": "20261226",
       "band": "band_drsiw0_226",
       "time": "未公布",
@@ -34710,7 +34710,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1061",
+      "id": "upcoming-row-1055",
       "date": "20261226",
       "band": "band_drsiw0_295",
       "time": "未公布",
@@ -34720,7 +34720,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1062",
+      "id": "upcoming-row-1056",
       "date": "20261226",
       "band": "band_drsiw0_138",
       "time": "未公布",
@@ -34730,7 +34730,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1076",
+      "id": "upcoming-row-1070",
       "date": "20261226",
       "band": "band_drsiw0_27",
       "time": "15:00-21:00",
@@ -34740,7 +34740,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1077",
+      "id": "upcoming-row-1071",
       "date": "20261226",
       "band": "band_drsiw0_298",
       "time": "15:00-21:00",
@@ -34750,7 +34750,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1078",
+      "id": "upcoming-row-1072",
       "date": "20261226",
       "band": "band_drsiw0_299",
       "time": "15:00-21:00",
@@ -34760,7 +34760,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1079",
+      "id": "upcoming-row-1073",
       "date": "20261226",
       "band": "band_drsiw0_271",
       "time": "15:00-21:00",
@@ -34770,7 +34770,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1080",
+      "id": "upcoming-row-1074",
       "date": "20261226",
       "band": "psco",
       "time": "15:00-21:00",
@@ -34780,7 +34780,7 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
-      "id": "upcoming-row-1117",
+      "id": "upcoming-row-1111",
       "date": "20261226",
       "band": "abaoft",
       "time": "未公布",
@@ -34790,7 +34790,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1124",
+      "id": "upcoming-row-1118",
       "date": "20261226",
       "band": "band_drsiw0_55",
       "time": "未公布",
@@ -34800,7 +34800,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1125",
+      "id": "upcoming-row-1119",
       "date": "20261226",
       "band": "sabrina",
       "time": "未公布",
@@ -34810,7 +34810,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1126",
+      "id": "upcoming-row-1120",
       "date": "20261226",
       "band": "band_qqiyec_35",
       "time": "未公布",
@@ -34820,7 +34820,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1127",
+      "id": "upcoming-row-1121",
       "date": "20261226",
       "band": "band_qqiyec_17",
       "time": "未公布",
@@ -34830,7 +34830,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1128",
+      "id": "upcoming-row-1122",
       "date": "20261226",
       "band": "babymint",
       "time": "未公布",
@@ -34890,7 +34890,7 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1063",
+      "id": "upcoming-row-1057",
       "date": "20261227",
       "band": "jhall",
       "time": "未公布",
@@ -34900,7 +34900,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1064",
+      "id": "upcoming-row-1058",
       "date": "20261227",
       "band": "SweetJohn",
       "time": "未公布",
@@ -34910,7 +34910,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1065",
+      "id": "upcoming-row-1059",
       "date": "20261227",
       "band": "band_drsiw0_291",
       "time": "未公布",
@@ -34920,7 +34920,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1066",
+      "id": "upcoming-row-1060",
       "date": "20261227",
       "band": "band_6u8lrj_35",
       "time": "未公布",
@@ -34930,7 +34930,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1067",
+      "id": "upcoming-row-1061",
       "date": "20261227",
       "band": "band_maaxir_14",
       "time": "未公布",
@@ -34940,7 +34940,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1068",
+      "id": "upcoming-row-1062",
       "date": "20261227",
       "band": "papunband",
       "time": "未公布",
@@ -34950,7 +34950,7 @@
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
     },
     {
-      "id": "upcoming-row-1118",
+      "id": "upcoming-row-1112",
       "date": "20261227",
       "band": "AmazingShow",
       "time": "未公布",
@@ -34960,7 +34960,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1129",
+      "id": "upcoming-row-1123",
       "date": "20261227",
       "band": "band_drsiw0_87",
       "time": "未公布",
@@ -34970,7 +34970,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1130",
+      "id": "upcoming-row-1124",
       "date": "20261227",
       "band": "band_nmq1yt",
       "time": "未公布",
@@ -34980,7 +34980,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1131",
+      "id": "upcoming-row-1125",
       "date": "20261227",
       "band": "band_6gp8um_16",
       "time": "未公布",
@@ -34990,7 +34990,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1132",
+      "id": "upcoming-row-1126",
       "date": "20261227",
       "band": "hue",
       "time": "未公布",
@@ -35000,7 +35000,7 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
-      "id": "upcoming-row-1133",
+      "id": "upcoming-row-1127",
       "date": "20261227",
       "band": "band_qqiyec_10",
       "time": "未公布",
@@ -35430,7 +35430,7 @@
       "note": "［免費］\n第二波卡司:告五人;已公佈卡司:徐佳瑩、蔡健雅、彭佳慧、韋禮安。地點為台東市國際地標。"
     },
     {
-      "id": "upcoming-row-598",
+      "id": "upcoming-row-595",
       "date": "20261231",
       "band": "WhoCares",
       "time": "未公布",
@@ -35440,7 +35440,7 @@
       "note": "［免費］\n跨年演唱會,第二波卡司包含胡凱兒、Traveller 旅人、固定客、紙鳶;已公佈卡司包含美秀集團、溫蒂漫步、公館青少年、IRIS MONDO。\n本祭演出時間尚未公布\n待公佈"
     },
     {
-      "id": "upcoming-row-599",
+      "id": "upcoming-row-596",
       "date": "20261231",
       "band": "band_6gp8um_38",
       "time": "未公布",
@@ -35450,7 +35450,7 @@
       "note": "［免費］\n跨年演唱會,第二波卡司包含胡凱兒、Traveller 旅人、固定客、紙鳶;已公佈卡司包含美秀集團、溫蒂漫步、公館青少年、IRIS MONDO。\n本祭演出時間尚未公布\n待公佈"
     },
     {
-      "id": "upcoming-row-600",
+      "id": "upcoming-row-597",
       "date": "20261231",
       "band": "band_drsiw0_59",
       "time": "未公布",
@@ -35460,7 +35460,7 @@
       "note": "［免費］\n跨年演唱會,第二波卡司包含胡凱兒、Traveller 旅人、固定客、紙鳶;已公佈卡司包含美秀集團、溫蒂漫步、公館青少年、IRIS MONDO。\n本祭演出時間尚未公布\n待公佈"
     },
     {
-      "id": "upcoming-row-601",
+      "id": "upcoming-row-598",
       "date": "20261231",
       "band": "band_6gp8um_28",
       "time": "未公布",
@@ -35470,7 +35470,7 @@
       "note": "［免費］\n跨年演唱會,第二波卡司包含胡凱兒、Traveller 旅人、固定客、紙鳶;已公佈卡司包含美秀集團、溫蒂漫步、公館青少年、IRIS MONDO。\n本祭演出時間尚未公布\n待公佈"
     },
     {
-      "id": "upcoming-row-614",
+      "id": "upcoming-row-608",
       "date": "20261231",
       "band": "Bestards",
       "time": "19:00-01:00",
@@ -35480,7 +35480,7 @@
       "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
     },
     {
-      "id": "upcoming-row-615",
+      "id": "upcoming-row-609",
       "date": "20261231",
       "band": "band_drsiw0_84",
       "time": "19:00-01:00",
@@ -35490,7 +35490,7 @@
       "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
     },
     {
-      "id": "upcoming-row-623",
+      "id": "upcoming-row-617",
       "date": "20261231",
       "band": "band_drsiw0_251",
       "time": "未公布",
@@ -35500,7 +35500,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-624",
+      "id": "upcoming-row-618",
       "date": "20261231",
       "band": "band_drsiw0_252",
       "time": "未公布",
@@ -35510,7 +35510,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-625",
+      "id": "upcoming-row-619",
       "date": "20261231",
       "band": "band_drsiw0_253",
       "time": "未公布",
@@ -35520,7 +35520,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-626",
+      "id": "upcoming-row-620",
       "date": "20261231",
       "band": "band_drsiw0_23",
       "time": "未公布",
@@ -35530,7 +35530,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-627",
+      "id": "upcoming-row-621",
       "date": "20261231",
       "band": "ntx",
       "time": "未公布",
@@ -35540,7 +35540,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-628",
+      "id": "upcoming-row-622",
       "date": "20261231",
       "band": "band_uowupz",
       "time": "未公布",
@@ -35550,7 +35550,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-629",
+      "id": "upcoming-row-623",
       "date": "20261231",
       "band": "band_6u8lrj_84",
       "time": "未公布",
@@ -35560,7 +35560,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-630",
+      "id": "upcoming-row-624",
       "date": "20261231",
       "band": "kdc",
       "time": "未公布",
@@ -35570,7 +35570,7 @@
       "note": "［免費］\n卡司包含王中平、田家達、魏如昀、李愛綺、NTX、崔誠允(Y)、缺席舞團、KDC金門流行舞團"
     },
     {
-      "id": "upcoming-row-633",
+      "id": "upcoming-row-627",
       "date": "20261231",
       "band": "Bestards",
       "time": "未公布",
@@ -35580,7 +35580,7 @@
       "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
     },
     {
-      "id": "upcoming-row-634",
+      "id": "upcoming-row-628",
       "date": "20261231",
       "band": "icyball",
       "time": "未公布",
@@ -35590,7 +35590,7 @@
       "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
     },
     {
-      "id": "upcoming-row-643",
+      "id": "upcoming-row-637",
       "date": "20261231",
       "band": "irismondojp",
       "time": "未公布",
@@ -35600,7 +35600,7 @@
       "note": "［免費］\n跨年演唱會,第二波卡司包含胡凱兒、Traveller 旅人、固定客、紙鳶;已公佈卡司包含美秀集團、溫蒂漫步、公館青少年、IRIS MONDO。\n本祭演出時間尚未公布\n待公佈"
     },
     {
-      "id": "upcoming-row-648",
+      "id": "upcoming-row-642",
       "date": "20261231",
       "band": "band_drsiw0_86",
       "time": "未公布",
@@ -35610,7 +35610,7 @@
       "note": "［免費］\n本祭演出時間尚未公布"
     },
     {
-      "id": "upcoming-row-656",
+      "id": "upcoming-row-650",
       "date": "20261231",
       "band": "band_drsiw0_153",
       "time": "未公布",
@@ -35620,7 +35620,7 @@
       "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
     },
     {
-      "id": "upcoming-row-657",
+      "id": "upcoming-row-651",
       "date": "20261231",
       "band": "band_drsiw0_160",
       "time": "未公布",
@@ -35630,7 +35630,7 @@
       "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
     },
     {
-      "id": "upcoming-row-658",
+      "id": "upcoming-row-652",
       "date": "20261231",
       "band": "band_drsiw0_88",
       "time": "未公布",
@@ -35640,7 +35640,7 @@
       "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
     },
     {
-      "id": "upcoming-row-660",
+      "id": "upcoming-row-654",
       "date": "20261231",
       "band": "band_drsiw0_138",
       "time": "未公布",
@@ -35650,7 +35650,7 @@
       "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
     },
     {
-      "id": "upcoming-row-674",
+      "id": "upcoming-row-668",
       "date": "20261231",
       "band": "band_drsiw0_153",
       "time": "未公布",
@@ -35660,7 +35660,7 @@
       "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+彭佳慧、畢書盡、閻奕格,主持人為林葦妮、黃偉晉"
     },
     {
-      "id": "upcoming-row-675",
+      "id": "upcoming-row-669",
       "date": "20261231",
       "band": "band_drsiw0_88",
       "time": "未公布",
@@ -35670,7 +35670,7 @@
       "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+彭佳慧、畢書盡、閻奕格,主持人為林葦妮、黃偉晉"
     },
     {
-      "id": "upcoming-row-676",
+      "id": "upcoming-row-670",
       "date": "20261231",
       "band": "band_drsiw0_160",
       "time": "未公布",
@@ -35680,7 +35680,7 @@
       "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+彭佳慧、畢書盡、閻奕格,主持人為林葦妮、黃偉晉"
     },
     {
-      "id": "upcoming-row-677",
+      "id": "upcoming-row-671",
       "date": "20261231",
       "band": "band_drsiw0_18",
       "time": "未公布",
@@ -35690,7 +35690,7 @@
       "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+彭佳慧、畢書盡、閻奕格,主持人為林葦妮、黃偉晉"
     },
     {
-      "id": "upcoming-row-688",
+      "id": "upcoming-row-682",
       "date": "20261231",
       "band": "gongguan",
       "time": "未公布",
@@ -35700,7 +35700,7 @@
       "note": "［售票］"
     },
     {
-      "id": "upcoming-row-689",
+      "id": "upcoming-row-683",
       "date": "20261231",
       "band": "band_drsiw0_254",
       "time": "00:05-00:30",
@@ -35710,9 +35710,69 @@
       "note": "［免費］\n2026/12/31 20:00-20:30 舉辦,卡司包含施文彬、朱海君、小宇宋念宇、莊振凱、吳俊宏、LCY呂植宇、馮偉傑、Willy簡嘉彣、FEniX,主持為美珊與珈安。\n2027跨年晚會暨珍愛水資源宣導活動"
     },
     {
-      "id": "upcoming-row-765",
+      "id": "upcoming-row-759",
       "date": "20261231",
       "band": "band_qqiyec_35",
+      "time": "未公布",
+      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
+      "location": "雲林縣斗六膨鼠森林公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
+    },
+    {
+      "id": "upcoming-row-760",
+      "date": "20261231",
+      "band": "band_drsiw0_57",
+      "time": "未公布",
+      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
+      "location": "雲林縣斗六膨鼠森林公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
+    },
+    {
+      "id": "upcoming-row-761",
+      "date": "20261231",
+      "band": "band_oxbj1m",
+      "time": "未公布",
+      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
+      "location": "雲林縣斗六膨鼠森林公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
+    },
+    {
+      "id": "upcoming-row-762",
+      "date": "20261231",
+      "band": "band_drsiw0_256",
+      "time": "未公布",
+      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
+      "location": "雲林縣斗六膨鼠森林公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
+    },
+    {
+      "id": "upcoming-row-763",
+      "date": "20261231",
+      "band": "band_drsiw0_51",
+      "time": "未公布",
+      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
+      "location": "雲林縣斗六膨鼠森林公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
+    },
+    {
+      "id": "upcoming-row-764",
+      "date": "20261231",
+      "band": "band_drsiw0_267",
+      "time": "未公布",
+      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
+      "location": "雲林縣斗六膨鼠森林公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
+    },
+    {
+      "id": "upcoming-row-765",
+      "date": "20261231",
+      "band": "band_drsiw0_69",
       "time": "未公布",
       "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
       "location": "雲林縣斗六膨鼠森林公園",
@@ -35722,7 +35782,7 @@
     {
       "id": "upcoming-row-766",
       "date": "20261231",
-      "band": "band_drsiw0_57",
+      "band": "Bestards",
       "time": "未公布",
       "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
       "location": "雲林縣斗六膨鼠森林公園",
@@ -35732,66 +35792,6 @@
     {
       "id": "upcoming-row-767",
       "date": "20261231",
-      "band": "band_oxbj1m",
-      "time": "未公布",
-      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
-      "location": "雲林縣斗六膨鼠森林公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
-    },
-    {
-      "id": "upcoming-row-768",
-      "date": "20261231",
-      "band": "band_drsiw0_256",
-      "time": "未公布",
-      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
-      "location": "雲林縣斗六膨鼠森林公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
-    },
-    {
-      "id": "upcoming-row-769",
-      "date": "20261231",
-      "band": "band_drsiw0_51",
-      "time": "未公布",
-      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
-      "location": "雲林縣斗六膨鼠森林公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
-    },
-    {
-      "id": "upcoming-row-770",
-      "date": "20261231",
-      "band": "band_drsiw0_267",
-      "time": "未公布",
-      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
-      "location": "雲林縣斗六膨鼠森林公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
-    },
-    {
-      "id": "upcoming-row-771",
-      "date": "20261231",
-      "band": "band_drsiw0_69",
-      "time": "未公布",
-      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
-      "location": "雲林縣斗六膨鼠森林公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
-    },
-    {
-      "id": "upcoming-row-772",
-      "date": "20261231",
-      "band": "Bestards",
-      "time": "未公布",
-      "name": "雲林 2027 雲林HolyHigh・音浪全開跨年夜",
-      "location": "雲林縣斗六膨鼠森林公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%96%97%E5%85%AD%E8%86%A8%E9%BC%A0%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
-    },
-    {
-      "id": "upcoming-row-773",
-      "date": "20261231",
       "band": "band_6gp8um_61",
       "time": "未公布",
       "name": "台中 2027 台中最強跨年夜",
@@ -35800,7 +35800,7 @@
       "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
     },
     {
-      "id": "upcoming-row-793",
+      "id": "upcoming-row-787",
       "date": "20261231",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -35810,7 +35810,7 @@
       "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
     },
     {
-      "id": "upcoming-row-804",
+      "id": "upcoming-row-798",
       "date": "20261231",
       "band": "band_drsiw0_138",
       "time": "未公布",
@@ -35820,7 +35820,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-805",
+      "id": "upcoming-row-799",
       "date": "20261231",
       "band": "band_qqiyec_35",
       "time": "未公布",
@@ -35830,7 +35830,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-806",
+      "id": "upcoming-row-800",
       "date": "20261231",
       "band": "band_drsiw0_57",
       "time": "未公布",
@@ -35840,7 +35840,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-807",
+      "id": "upcoming-row-801",
       "date": "20261231",
       "band": "band_oxbj1m",
       "time": "未公布",
@@ -35850,7 +35850,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-808",
+      "id": "upcoming-row-802",
       "date": "20261231",
       "band": "band_drsiw0_256",
       "time": "未公布",
@@ -35860,7 +35860,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-809",
+      "id": "upcoming-row-803",
       "date": "20261231",
       "band": "band_drsiw0_51",
       "time": "未公布",
@@ -35870,7 +35870,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-810",
+      "id": "upcoming-row-804",
       "date": "20261231",
       "band": "band_drsiw0_267",
       "time": "未公布",
@@ -35880,7 +35880,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-811",
+      "id": "upcoming-row-805",
       "date": "20261231",
       "band": "band_drsiw0_69",
       "time": "未公布",
@@ -35890,7 +35890,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-812",
+      "id": "upcoming-row-806",
       "date": "20261231",
       "band": "Bestards",
       "time": "未公布",
@@ -35900,7 +35900,7 @@
       "note": "［免費］\n..."
     },
     {
-      "id": "upcoming-row-816",
+      "id": "upcoming-row-810",
       "date": "20261231",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -35910,7 +35910,7 @@
       "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
     },
     {
-      "id": "upcoming-row-839",
+      "id": "upcoming-row-833",
       "date": "20261231",
       "band": "band_drsiw0_48",
       "time": "19:00-00:30",
@@ -35920,7 +35920,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-840",
+      "id": "upcoming-row-834",
       "date": "20261231",
       "band": "band_drsiw0_73",
       "time": "未公布",
@@ -35930,7 +35930,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-841",
+      "id": "upcoming-row-835",
       "date": "20261231",
       "band": "band_drsiw0_92",
       "time": "19:00-00:30",
@@ -35940,7 +35940,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-842",
+      "id": "upcoming-row-836",
       "date": "20261231",
       "band": "fenix",
       "time": "19:00-00:30",
@@ -35950,9 +35950,69 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-843",
+      "id": "upcoming-row-837",
       "date": "20261231",
       "band": "band_drsiw0_34",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-838",
+      "date": "20261231",
+      "band": "band_drsiw0_270",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-839",
+      "date": "20261231",
+      "band": "band_drsiw0_160",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-840",
+      "date": "20261231",
+      "band": "pizzali",
+      "time": "19:00-00:30",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-841",
+      "date": "20261231",
+      "band": "band_6u8lrj_79",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-842",
+      "date": "20261231",
+      "band": "band_drsiw0_21",
+      "time": "未公布",
+      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
+      "location": "屏東縣立體育館前草皮",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
+      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
+    },
+    {
+      "id": "upcoming-row-843",
+      "date": "20261231",
+      "band": "band_drsiw0_271",
       "time": "未公布",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
@@ -35962,8 +36022,8 @@
     {
       "id": "upcoming-row-844",
       "date": "20261231",
-      "band": "band_drsiw0_270",
-      "time": "未公布",
+      "band": "juiceboy",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
@@ -35972,8 +36032,8 @@
     {
       "id": "upcoming-row-845",
       "date": "20261231",
-      "band": "band_drsiw0_160",
-      "time": "未公布",
+      "band": "band_drsiw0_157",
+      "time": "19:00-00:30",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
@@ -35982,8 +36042,8 @@
     {
       "id": "upcoming-row-846",
       "date": "20261231",
-      "band": "pizzali",
-      "time": "19:00-00:30",
+      "band": "band_drsiw0_156",
+      "time": "未公布",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
@@ -35992,7 +36052,7 @@
     {
       "id": "upcoming-row-847",
       "date": "20261231",
-      "band": "band_6u8lrj_79",
+      "band": "band_drsiw0_272",
       "time": "未公布",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
@@ -36002,7 +36062,7 @@
     {
       "id": "upcoming-row-848",
       "date": "20261231",
-      "band": "band_drsiw0_21",
+      "band": "band_drsiw0_273",
       "time": "未公布",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
       "location": "屏東縣立體育館前草皮",
@@ -36012,66 +36072,6 @@
     {
       "id": "upcoming-row-849",
       "date": "20261231",
-      "band": "band_drsiw0_271",
-      "time": "未公布",
-      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
-      "location": "屏東縣立體育館前草皮",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
-    },
-    {
-      "id": "upcoming-row-850",
-      "date": "20261231",
-      "band": "juiceboy",
-      "time": "19:00-00:30",
-      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
-      "location": "屏東縣立體育館前草皮",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
-    },
-    {
-      "id": "upcoming-row-851",
-      "date": "20261231",
-      "band": "band_drsiw0_157",
-      "time": "19:00-00:30",
-      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
-      "location": "屏東縣立體育館前草皮",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
-    },
-    {
-      "id": "upcoming-row-852",
-      "date": "20261231",
-      "band": "band_drsiw0_156",
-      "time": "未公布",
-      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
-      "location": "屏東縣立體育館前草皮",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
-    },
-    {
-      "id": "upcoming-row-853",
-      "date": "20261231",
-      "band": "band_drsiw0_272",
-      "time": "未公布",
-      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
-      "location": "屏東縣立體育館前草皮",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
-    },
-    {
-      "id": "upcoming-row-854",
-      "date": "20261231",
-      "band": "band_drsiw0_273",
-      "time": "未公布",
-      "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
-      "location": "屏東縣立體育館前草皮",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8F%E6%9D%B1%E7%B8%A3%E7%AB%8B%E9%AB%94%E8%82%B2%E9%A4%A8%E5%89%8D%E8%8D%89%E7%9A%AE",
-      "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
-    },
-    {
-      "id": "upcoming-row-855",
-      "date": "20261231",
       "band": "band_6gp8um_61",
       "time": "未公布",
       "name": "屏東 2027 屏東跨年晚會:HIGH歌之夜",
@@ -36080,7 +36080,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-866",
+      "id": "upcoming-row-860",
       "date": "20261231",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -36090,7 +36090,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-867",
+      "id": "upcoming-row-861",
       "date": "20261231",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -36100,7 +36100,7 @@
       "note": "［免費］\n2027跨年活動,第一波卡司包含蕭秉治\n卡司包含蕭秉治(開場)等藝人\n2027跨年夜活動,卡司包含蕭秉治、李千娜、阿跨面、陳勢安、李子森、卓文萱、理想混蛋、小男孩樂團、BK等。\n卡司包含理想混蛋(倒數後壓軸)"
     },
     {
-      "id": "upcoming-row-883",
+      "id": "upcoming-row-877",
       "date": "20261231",
       "band": "band_drsiw0_48",
       "time": "19:00-00:30",
@@ -36110,7 +36110,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-884",
+      "id": "upcoming-row-878",
       "date": "20261231",
       "band": "band_drsiw0_73",
       "time": "19:00-00:30",
@@ -36120,7 +36120,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-885",
+      "id": "upcoming-row-879",
       "date": "20261231",
       "band": "band_drsiw0_92",
       "time": "19:00-00:30",
@@ -36130,7 +36130,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-886",
+      "id": "upcoming-row-880",
       "date": "20261231",
       "band": "band_drsiw0_160",
       "time": "19:00-00:30",
@@ -36140,7 +36140,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-887",
+      "id": "upcoming-row-881",
       "date": "20261231",
       "band": "band_drsiw0_34",
       "time": "19:00-00:30",
@@ -36150,7 +36150,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-888",
+      "id": "upcoming-row-882",
       "date": "20261231",
       "band": "band_drsiw0_270",
       "time": "19:00-00:30",
@@ -36160,7 +36160,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-889",
+      "id": "upcoming-row-883",
       "date": "20261231",
       "band": "band_drsiw0_272",
       "time": "19:00-00:30",
@@ -36170,7 +36170,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-890",
+      "id": "upcoming-row-884",
       "date": "20261231",
       "band": "band_drsiw0_157",
       "time": "19:00-00:30",
@@ -36180,7 +36180,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-891",
+      "id": "upcoming-row-885",
       "date": "20261231",
       "band": "band_drsiw0_21",
       "time": "19:00-00:30",
@@ -36190,7 +36190,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-892",
+      "id": "upcoming-row-886",
       "date": "20261231",
       "band": "band_drsiw0_271",
       "time": "19:00-00:30",
@@ -36200,7 +36200,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-893",
+      "id": "upcoming-row-887",
       "date": "20261231",
       "band": "band_drsiw0_156",
       "time": "19:00-00:30",
@@ -36210,7 +36210,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-894",
+      "id": "upcoming-row-888",
       "date": "20261231",
       "band": "band_drsiw0_273",
       "time": "19:00-00:30",
@@ -36220,7 +36220,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-895",
+      "id": "upcoming-row-889",
       "date": "20261231",
       "band": "band_6u8lrj_79",
       "time": "19:00-00:30",
@@ -36230,7 +36230,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-896",
+      "id": "upcoming-row-890",
       "date": "20261231",
       "band": "pizzali",
       "time": "19:00-00:30",
@@ -36240,7 +36240,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-897",
+      "id": "upcoming-row-891",
       "date": "20261231",
       "band": "fenix",
       "time": "19:00-00:30",
@@ -36250,7 +36250,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-898",
+      "id": "upcoming-row-892",
       "date": "20261231",
       "band": "juiceboy",
       "time": "19:00-00:30",
@@ -36260,7 +36260,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-899",
+      "id": "upcoming-row-893",
       "date": "20261231",
       "band": "band_drsiw0_90",
       "time": "15:00-00:30",
@@ -36270,7 +36270,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-900",
+      "id": "upcoming-row-894",
       "date": "20261231",
       "band": "band_drsiw0_274",
       "time": "15:00-00:30",
@@ -36280,7 +36280,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-901",
+      "id": "upcoming-row-895",
       "date": "20261231",
       "band": "band_drsiw0_93",
       "time": "15:00-00:30",
@@ -36290,7 +36290,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-902",
+      "id": "upcoming-row-896",
       "date": "20261231",
       "band": "band_drsiw0_275",
       "time": "15:00-00:30",
@@ -36300,7 +36300,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-903",
+      "id": "upcoming-row-897",
       "date": "20261231",
       "band": "band_drsiw0_276",
       "time": "15:00-00:30",
@@ -36310,7 +36310,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-904",
+      "id": "upcoming-row-898",
       "date": "20261231",
       "band": "band_6gp8um_108",
       "time": "15:00-00:30",
@@ -36320,7 +36320,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-905",
+      "id": "upcoming-row-899",
       "date": "20261231",
       "band": "band_6gp8um_39",
       "time": "15:00-00:30",
@@ -36330,7 +36330,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-906",
+      "id": "upcoming-row-900",
       "date": "20261231",
       "band": "kiris",
       "time": "15:00-00:30",
@@ -36340,7 +36340,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-907",
+      "id": "upcoming-row-901",
       "date": "20261231",
       "band": "momo",
       "time": "15:00-00:30",
@@ -36350,7 +36350,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-908",
+      "id": "upcoming-row-902",
       "date": "20261231",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -36360,7 +36360,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-909",
+      "id": "upcoming-row-903",
       "date": "20261231",
       "band": "janice",
       "time": "19:00-00:30",
@@ -36370,7 +36370,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-910",
+      "id": "upcoming-row-904",
       "date": "20261231",
       "band": "band_drsiw0_277",
       "time": "19:00-00:30",
@@ -36380,7 +36380,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-911",
+      "id": "upcoming-row-905",
       "date": "20261231",
       "band": "band_drsiw0_278",
       "time": "19:00-00:30",
@@ -36390,7 +36390,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-912",
+      "id": "upcoming-row-906",
       "date": "20261231",
       "band": "osn",
       "time": "19:00-00:30",
@@ -36400,7 +36400,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-913",
+      "id": "upcoming-row-907",
       "date": "20261231",
       "band": "band_drsiw0_279",
       "time": "19:00-00:30",
@@ -36410,7 +36410,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-914",
+      "id": "upcoming-row-908",
       "date": "20261231",
       "band": "band_drsiw0_280",
       "time": "19:00-00:30",
@@ -36420,7 +36420,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-915",
+      "id": "upcoming-row-909",
       "date": "20261231",
       "band": "band_drsiw0_281",
       "time": "19:00-00:30",
@@ -36430,7 +36430,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-916",
+      "id": "upcoming-row-910",
       "date": "20261231",
       "band": "band_drsiw0_282",
       "time": "19:00-00:30",
@@ -36440,7 +36440,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-917",
+      "id": "upcoming-row-911",
       "date": "20261231",
       "band": "band_drsiw0_283",
       "time": "19:00-00:30",
@@ -36450,7 +36450,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-918",
+      "id": "upcoming-row-912",
       "date": "20261231",
       "band": "band_6gp8um_109",
       "time": "19:00-00:30",
@@ -36460,7 +36460,7 @@
       "note": "［免費］\n2027屏東跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、FEniX、羅文裕、吳思賢、閻奕格、PIZZALI、黃祝賢儒、林可綸、洪暐哲、Juice boy、戴曉君、林亭翰、舞炯恩。\n2027屏東跨年活動,包含多位歌手演出。"
     },
     {
-      "id": "upcoming-row-935",
+      "id": "upcoming-row-929",
       "date": "20261231",
       "band": "band_drsiw0_94",
       "time": "18:30-00:30",
@@ -36470,7 +36470,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-936",
+      "id": "upcoming-row-930",
       "date": "20261231",
       "band": "band_drsiw0_81",
       "time": "18:30-00:30",
@@ -36480,7 +36480,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-937",
+      "id": "upcoming-row-931",
       "date": "20261231",
       "band": "band_drsiw0_285",
       "time": "18:30-00:30",
@@ -36490,7 +36490,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-938",
+      "id": "upcoming-row-932",
       "date": "20261231",
       "band": "band_drsiw0_14",
       "time": "18:30-00:30",
@@ -36500,7 +36500,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-939",
+      "id": "upcoming-row-933",
       "date": "20261231",
       "band": "band_drsiw0_35",
       "time": "18:30-00:30",
@@ -36510,7 +36510,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-940",
+      "id": "upcoming-row-934",
       "date": "20261231",
       "band": "band_drsiw0_57",
       "time": "18:30-00:30",
@@ -36520,7 +36520,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-941",
+      "id": "upcoming-row-935",
       "date": "20261231",
       "band": "band_drsiw0_286",
       "time": "18:30-00:30",
@@ -36530,7 +36530,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-942",
+      "id": "upcoming-row-936",
       "date": "20261231",
       "band": "band_drsiw0_287",
       "time": "18:30-00:30",
@@ -36540,7 +36540,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-943",
+      "id": "upcoming-row-937",
       "date": "20261231",
       "band": "joyce",
       "time": "18:30-00:30",
@@ -36550,7 +36550,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-944",
+      "id": "upcoming-row-938",
       "date": "20261231",
       "band": "buy",
       "time": "18:30-00:30",
@@ -36560,7 +36560,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-945",
+      "id": "upcoming-row-939",
       "date": "20261231",
       "band": "momo",
       "time": "18:30-00:30",
@@ -36570,7 +36570,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-946",
+      "id": "upcoming-row-940",
       "date": "20261231",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -36580,7 +36580,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-969",
+      "id": "upcoming-row-963",
       "date": "20261231",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -36590,7 +36590,7 @@
       "note": "［免費］\n2027屏東縣跨年晚會,卡司包含李聖傑、高爾宣、曹雅雯、閻奕格、羅文裕、吳思賢、舞炯恩、戴曉君、林可綸、洪暐哲、林亭翰、莊馨蒂、黃祝賢儒、PIZZALI、FEniX、Juice boy。"
     },
     {
-      "id": "upcoming-row-978",
+      "id": "upcoming-row-972",
       "date": "20261231",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -36600,7 +36600,7 @@
       "note": "［免費］\n2027 鹽埔鄉跨年晚會,卡司包含沈文程、葉璦菱、戴梅君、翁鈺鈞、黑旋風、阿跨面、魏嘉榆、邱振哲、就以斯、BU$Y、MOMO家族等。"
     },
     {
-      "id": "upcoming-row-979",
+      "id": "upcoming-row-973",
       "date": "20261231",
       "band": "band_drsiw0_27",
       "time": "19:00-00:30",
@@ -36610,7 +36610,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-980",
+      "id": "upcoming-row-974",
       "date": "20261231",
       "band": "band_drsiw0_82",
       "time": "19:00-00:30",
@@ -36620,7 +36620,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-981",
+      "id": "upcoming-row-975",
       "date": "20261231",
       "band": "band_drsiw0_289",
       "time": "19:00-00:30",
@@ -36630,7 +36630,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-982",
+      "id": "upcoming-row-976",
       "date": "20261231",
       "band": "band_drsiw0_290",
       "time": "19:00-00:30",
@@ -36640,7 +36640,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-983",
+      "id": "upcoming-row-977",
       "date": "20261231",
       "band": "band_drsiw0_130",
       "time": "19:00-00:30",
@@ -36650,7 +36650,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-984",
+      "id": "upcoming-row-978",
       "date": "20261231",
       "band": "band_drsiw0_85",
       "time": "19:00-00:30",
@@ -36660,7 +36660,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-985",
+      "id": "upcoming-row-979",
       "date": "20261231",
       "band": "band_drsiw0_114",
       "time": "19:00-00:30",
@@ -36670,7 +36670,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-986",
+      "id": "upcoming-row-980",
       "date": "20261231",
       "band": "band_drsiw0_73",
       "time": "19:00-00:30",
@@ -36680,7 +36680,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-987",
+      "id": "upcoming-row-981",
       "date": "20261231",
       "band": "band_drsiw0_291",
       "time": "19:00-00:30",
@@ -36690,7 +36690,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-988",
+      "id": "upcoming-row-982",
       "date": "20261231",
       "band": "band_nmq1yt",
       "time": "19:00-00:30",
@@ -36700,7 +36700,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-989",
+      "id": "upcoming-row-983",
       "date": "20261231",
       "band": "band_drsiw0_138",
       "time": "19:00-00:30",
@@ -36710,7 +36710,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-990",
+      "id": "upcoming-row-984",
       "date": "20261231",
       "band": "unus",
       "time": "19:00-00:30",
@@ -36720,7 +36720,7 @@
       "note": "［免費］\n2027跨年晚會,卡司包含玖壹壹、八三夭、楊乃文、蘇慧倫、蕭煌奇、蕭景鴻、安心亞、高爾宣、鳳小岳、鼓鼓 呂思緯、蕭秉治、U:NUS。"
     },
     {
-      "id": "upcoming-row-991",
+      "id": "upcoming-row-985",
       "date": "20261231",
       "band": "captainlu",
       "time": "19:00-01:00",
@@ -36730,7 +36730,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-992",
+      "id": "upcoming-row-986",
       "date": "20261231",
       "band": "band_drsiw0_82",
       "time": "19:00-01:00",
@@ -36740,7 +36740,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-993",
+      "id": "upcoming-row-987",
       "date": "20261231",
       "band": "alin",
       "time": "19:00-01:00",
@@ -36750,7 +36750,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-994",
+      "id": "upcoming-row-988",
       "date": "20261231",
       "band": "band_drsiw0_58",
       "time": "19:00-01:00",
@@ -36760,7 +36760,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-995",
+      "id": "upcoming-row-989",
       "date": "20261231",
       "band": "band_drsiw0_174",
       "time": "19:00-01:00",
@@ -36770,7 +36770,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-996",
+      "id": "upcoming-row-990",
       "date": "20261231",
       "band": "band_drsiw0_49",
       "time": "19:00-01:00",
@@ -36780,7 +36780,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-997",
+      "id": "upcoming-row-991",
       "date": "20261231",
       "band": "5566",
       "time": "19:00-01:00",
@@ -36790,7 +36790,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-998",
+      "id": "upcoming-row-992",
       "date": "20261231",
       "band": "gummyb",
       "time": "19:00-01:00",
@@ -36800,7 +36800,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-999",
+      "id": "upcoming-row-993",
       "date": "20261231",
       "band": "yena",
       "time": "19:00-01:00",
@@ -36810,7 +36810,7 @@
       "note": "［免費］\n第一波卡司包含盧廣仲、八三夭、A-Lin、麋先生、戴愛玲、孫盛希、5566、Gummy B、YENA。"
     },
     {
-      "id": "upcoming-row-1003",
+      "id": "upcoming-row-997",
       "date": "20261231",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -36820,7 +36820,7 @@
       "note": "［免費］\n2027雲林跨年晚會,卡司包含郭書瑤、荒山亮、陳孟賢、林姍、吳美琳、琳娜、KIRIS、王茉聿、MOMO家族及主持人陳昭偉、江沐錡。"
     },
     {
-      "id": "upcoming-row-1016",
+      "id": "upcoming-row-1010",
       "date": "20261231",
       "band": "unus",
       "time": "未公布",
@@ -36830,7 +36830,7 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
-      "id": "upcoming-row-1017",
+      "id": "upcoming-row-1011",
       "date": "20261231",
       "band": "band_6u8lrj_46",
       "time": "未公布",
@@ -36840,7 +36840,7 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
-      "id": "upcoming-row-1018",
+      "id": "upcoming-row-1012",
       "date": "20261231",
       "band": "band_drsiw0_16",
       "time": "未公布",
@@ -36850,7 +36850,7 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
-      "id": "upcoming-row-1019",
+      "id": "upcoming-row-1013",
       "date": "20261231",
       "band": "kimi",
       "time": "未公布",
@@ -36860,7 +36860,7 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
-      "id": "upcoming-row-1020",
+      "id": "upcoming-row-1014",
       "date": "20261231",
       "band": "bkvigoz92441",
       "time": "未公布",
@@ -36870,7 +36870,7 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
-      "id": "upcoming-row-1034",
+      "id": "upcoming-row-1028",
       "date": "20261231",
       "band": "bkvigoz92843",
       "time": "未公布",
@@ -36880,7 +36880,7 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
-      "id": "upcoming-row-1104",
+      "id": "upcoming-row-1098",
       "date": "20261231",
       "band": "papunband",
       "time": "未公布",
@@ -36890,7 +36890,7 @@
       "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
     },
     {
-      "id": "upcoming-row-1105",
+      "id": "upcoming-row-1099",
       "date": "20261231",
       "band": "karencici",
       "time": "未公布",
@@ -36900,7 +36900,7 @@
       "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
     },
     {
-      "id": "upcoming-row-1106",
+      "id": "upcoming-row-1100",
       "date": "20261231",
       "band": "gongguan",
       "time": "未公布",
@@ -36910,7 +36910,7 @@
       "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
     },
     {
-      "id": "upcoming-row-1107",
+      "id": "upcoming-row-1101",
       "date": "20261231",
       "band": "pallas_1",
       "time": "未公布",
@@ -36920,7 +36920,7 @@
       "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
     },
     {
-      "id": "upcoming-row-1108",
+      "id": "upcoming-row-1102",
       "date": "20261231",
       "band": "ffo",
       "time": "未公布",
@@ -37080,7 +37080,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-750",
+      "id": "upcoming-row-744",
       "date": "20270116",
       "band": "papunband",
       "time": "未公布",
@@ -37090,7 +37090,7 @@
       "note": "［售票］\n音樂會演出"
     },
     {
-      "id": "upcoming-row-757",
+      "id": "upcoming-row-751",
       "date": "20270116",
       "band": "papunband",
       "time": "10:00-22:00",
@@ -37100,7 +37100,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-758",
+      "id": "upcoming-row-752",
       "date": "20270116",
       "band": "mango",
       "time": "未公布",
@@ -37110,7 +37110,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-759",
+      "id": "upcoming-row-753",
       "date": "20270116",
       "band": "NeciKen",
       "time": "10:00-22:00",
@@ -37120,7 +37120,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-760",
+      "id": "upcoming-row-754",
       "date": "20270116",
       "band": "band_6u8lrj_45",
       "time": "10:00-22:00",
@@ -37130,7 +37130,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-761",
+      "id": "upcoming-row-755",
       "date": "20270116",
       "band": "band_6gp8um_35",
       "time": "10:00-22:00",
@@ -37140,7 +37140,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-762",
+      "id": "upcoming-row-756",
       "date": "20270116",
       "band": "sonnie",
       "time": "10:00-22:00",
@@ -37150,7 +37150,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-763",
+      "id": "upcoming-row-757",
       "date": "20270116",
       "band": "band_6u8lrj_16",
       "time": "10:00-22:00",
@@ -37160,7 +37160,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-764",
+      "id": "upcoming-row-758",
       "date": "20270116",
       "band": "spaceoutcome",
       "time": "10:00-22:00",
@@ -37170,7 +37170,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
-      "id": "upcoming-row-1109",
+      "id": "upcoming-row-1103",
       "date": "20270117",
       "band": "papunband",
       "time": "未公布",
@@ -37510,7 +37510,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-649",
+      "id": "upcoming-row-643",
       "date": "20270220",
       "band": "band_6u8lrj_13",
       "time": "未公布",
@@ -37520,7 +37520,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-650",
+      "id": "upcoming-row-644",
       "date": "20270220",
       "band": "pompadollsjp",
       "time": "未公布",
@@ -37530,7 +37530,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-651",
+      "id": "upcoming-row-645",
       "date": "20270220",
       "band": "psco",
       "time": "未公布",
@@ -37540,7 +37540,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-652",
+      "id": "upcoming-row-646",
       "date": "20270220",
       "band": "arootfeat",
       "time": "未公布",
@@ -37550,7 +37550,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-653",
+      "id": "upcoming-row-647",
       "date": "20270220",
       "band": "sabrina",
       "time": "未公布",
@@ -37560,7 +37560,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-654",
+      "id": "upcoming-row-648",
       "date": "20270220",
       "band": "bluemashjp",
       "time": "未公布",
@@ -37570,7 +37570,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-655",
+      "id": "upcoming-row-649",
       "date": "20270220",
       "band": "SweetJohn",
       "time": "未公布",
@@ -37580,7 +37580,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-695",
+      "id": "upcoming-row-689",
       "date": "20270220",
       "band": "fructose",
       "time": "未公布",
@@ -37590,7 +37590,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-696",
+      "id": "upcoming-row-690",
       "date": "20270220",
       "band": "akirakurth",
       "time": "未公布",
@@ -37600,7 +37600,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-697",
+      "id": "upcoming-row-691",
       "date": "20270220",
       "band": "puremaker",
       "time": "未公布",
@@ -37610,7 +37610,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-698",
+      "id": "upcoming-row-692",
       "date": "20270220",
       "band": "quubiwithban",
       "time": "未公布",
@@ -37620,7 +37620,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-699",
+      "id": "upcoming-row-693",
       "date": "20270220",
       "band": "hibanajp",
       "time": "未公布",
@@ -37630,7 +37630,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-700",
+      "id": "upcoming-row-694",
       "date": "20270220",
       "band": "band_feibnk_1",
       "time": "未公布",
@@ -37640,7 +37640,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-701",
+      "id": "upcoming-row-695",
       "date": "20270220",
       "band": "primulav",
       "time": "未公布",
@@ -37650,7 +37650,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-702",
+      "id": "upcoming-row-696",
       "date": "20270220",
       "band": "rukabanana",
       "time": "未公布",
@@ -37660,7 +37660,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-703",
+      "id": "upcoming-row-697",
       "date": "20270220",
       "band": "band_6gp8um_104",
       "time": "未公布",
@@ -37670,7 +37670,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-704",
+      "id": "upcoming-row-698",
       "date": "20270220",
       "band": "immerse",
       "time": "未公布",
@@ -37680,7 +37680,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-705",
+      "id": "upcoming-row-699",
       "date": "20270220",
       "band": "happyholiday",
       "time": "未公布",
@@ -37690,7 +37690,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-706",
+      "id": "upcoming-row-700",
       "date": "20270220",
       "band": "yosugalaband",
       "time": "未公布",
@@ -37700,7 +37700,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-707",
+      "id": "upcoming-row-701",
       "date": "20270220",
       "band": "band_6u8lrj_87",
       "time": "未公布",
@@ -37710,7 +37710,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-708",
+      "id": "upcoming-row-702",
       "date": "20270220",
       "band": "band_xebf3p_3",
       "time": "未公布",
@@ -37720,7 +37720,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-709",
+      "id": "upcoming-row-703",
       "date": "20270220",
       "band": "therarez",
       "time": "未公布",
@@ -37730,7 +37730,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-710",
+      "id": "upcoming-row-704",
       "date": "20270220",
       "band": "maruzhk",
       "time": "未公布",
@@ -37740,7 +37740,7 @@
       "note": "［售票］\n本祭演出時間尚未公布|*Tele [JP]、康士坦的變化球 KST、다다다 DADADA [KR]、ねぎ塩豚丼 [JP]、luv [JP]、TRASH、イルカポリス 海豚刑警、溫蒂漫步 Wendy Wander、Crispy脆樂團、NEK! [JP]、Who Cares 胡凱兒、FCO. [JP]、淺堤 Shallow Levée、我是機車少女 I'mdifficult、上山、美秀集團、梁河懸、回聲樂團 Echo of Your Soul、薄暮 EVENFALL、血肉果汁機 Flesh Juicer、까치산 KACHISAN [KR]、ひとひら [JP]、SONG NING [MY]、ハンブレッダーズ [JP]、Alien Avenge 異族亡魂、PompadollS [JP]、P!SCO、A_Root 同根生、Sabrina 胡恂舞、Blue Mash [JP]、甜約翰 Sweet John、木苺FRUCTOSE、AKIRA KURØ [TH]、Pure makeR、Quubi with 九尾Band [JP]、HIBANA [JP]、衛星とカラテア [JP]、Primulav、Ruka Banana、幻獣、Immerse、Happy Holiday!!、yosugala (Band Set) [JP]、天国地獄、月宵◇クレシェンテ、THEΔRAREz、Maru Z [HK] 未訂(演出日期未定,暫列活動首日)\n活動日期:2027 年 2 月 20 日(五)至 2 月 21 日(六)"
     },
     {
-      "id": "upcoming-row-751",
+      "id": "upcoming-row-745",
       "date": "20270306",
       "band": "mindbodysoul",
       "time": "未公布",
@@ -37750,7 +37750,7 @@
       "note": "［售票］\n本祭演出時間尚未公布"
     },
     {
-      "id": "upcoming-row-752",
+      "id": "upcoming-row-746",
       "date": "20270306",
       "band": "band_32tclr_9",
       "time": "未公布",
@@ -37760,7 +37760,7 @@
       "note": "［售票］\n本祭演出時間尚未公布"
     },
     {
-      "id": "upcoming-row-1081",
+      "id": "upcoming-row-1075",
       "date": "20270320",
       "band": "band_6gp8um_25",
       "time": "15:00-17:30",
@@ -37770,7 +37770,7 @@
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
     },
     {
-      "id": "upcoming-row-1082",
+      "id": "upcoming-row-1076",
       "date": "20270320",
       "band": "band_6gp8um_112",
       "time": "15:00-17:30",
@@ -37780,7 +37780,7 @@
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
     },
     {
-      "id": "upcoming-row-1083",
+      "id": "upcoming-row-1077",
       "date": "20270320",
       "band": "yoyo",
       "time": "15:00-17:30",
@@ -37790,7 +37790,7 @@
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
     },
     {
-      "id": "upcoming-row-1088",
+      "id": "upcoming-row-1082",
       "date": "20270320",
       "band": "band_l0o0l9",
       "time": "未公布",
@@ -37800,7 +37800,7 @@
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
     },
     {
-      "id": "upcoming-row-1089",
+      "id": "upcoming-row-1083",
       "date": "20270320",
       "band": "band_6gp8um_61",
       "time": "未公布",
@@ -38045,6 +38045,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "194ec29b-38cd-458d-9a93-18d7d0ea2cae",
-  "updatedAt": "2026-12-03T13:31:25.062Z"
+  "revision": "f5676160-b926-4aeb-b4a4-bfd00e20e938",
+  "updatedAt": "2026-12-03T16:01:54.794Z"
 }
