@@ -266,6 +266,14 @@
       "eventCount": 9
     },
     {
+      "id": "band_drsiw0_73",
+      "name": "高爾宣",
+      "short": "高爾宣",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 9
+    },
+    {
       "id": "FireEX",
       "name": "滅火器",
       "short": "滅火器",
@@ -286,6 +294,14 @@
       "name": "呂允",
       "short": "呂允",
       "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 8
+    },
+    {
+      "id": "PatrickBrasca",
+      "name": "派偉俊",
+      "short": "派偉俊",
+      "color": "#06d6a0",
       "category": "個人",
       "eventCount": 8
     },
@@ -362,14 +378,6 @@
       "eventCount": 8
     },
     {
-      "id": "band_drsiw0_73",
-      "name": "高爾宣",
-      "short": "高爾宣",
-      "color": "#ef476f",
-      "category": "個人",
-      "eventCount": 8
-    },
-    {
       "id": "sinby",
       "name": "欣菲 Sinby",
       "short": "欣菲",
@@ -418,14 +426,6 @@
       "eventCount": 7
     },
     {
-      "id": "PatrickBrasca",
-      "name": "派偉俊",
-      "short": "派偉俊",
-      "color": "#06d6a0",
-      "category": "個人",
-      "eventCount": 7
-    },
-    {
       "id": "band_6gp8um_3",
       "name": "白安",
       "short": "白安",
@@ -469,6 +469,14 @@
       "id": "band_drsiw0_84",
       "name": "周湯豪",
       "short": "周湯豪",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 7
+    },
+    {
+      "id": "band_drsiw0_88",
+      "name": "畢書盡",
+      "short": "畢書盡",
       "color": "#8338ec",
       "category": "個人",
       "eventCount": 7
@@ -598,14 +606,6 @@
       "name": "Gummy B × 陳嫺靜",
       "short": "Gummy B × 陳嫺靜",
       "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 6
-    },
-    {
-      "id": "band_drsiw0_88",
-      "name": "畢書盡",
-      "short": "畢書盡",
-      "color": "#8338ec",
       "category": "個人",
       "eventCount": 6
     },
@@ -810,6 +810,14 @@
       "eventCount": 5
     },
     {
+      "id": "band_drsiw0_82",
+      "name": "八三夭",
+      "short": "八三夭",
+      "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 5
+    },
+    {
       "id": "band_6gp8um_28",
       "name": "紙鳶",
       "short": "紙鳶",
@@ -943,14 +951,6 @@
       "short": "呂士軒",
       "color": "#8338ec",
       "category": "個人",
-      "eventCount": 4
-    },
-    {
-      "id": "band_drsiw0_82",
-      "name": "八三夭",
-      "short": "八三夭",
-      "color": "#06d6a0",
-      "category": "樂團",
       "eventCount": 4
     },
     {
@@ -1150,6 +1150,14 @@
       "name": "蔡承祐",
       "short": "蔡承祐",
       "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
+      "id": "band_6u8lrj_79",
+      "name": "黃祝賢儒",
+      "short": "黃祝賢儒",
+      "color": "#fb5607",
       "category": "個人",
       "eventCount": 4
     },
@@ -1783,14 +1791,6 @@
       "short": "NO FACE NO REaLiTY",
       "color": "#118ab2",
       "category": "樂團",
-      "eventCount": 3
-    },
-    {
-      "id": "band_6u8lrj_79",
-      "name": "黃祝賢儒",
-      "short": "黃祝賢儒",
-      "color": "#fb5607",
-      "category": "個人",
       "eventCount": 3
     },
     {
@@ -2522,6 +2522,14 @@
       "eventCount": 2
     },
     {
+      "id": "djsam3pay",
+      "name": "DJ SAM3PAY",
+      "short": "DJ SAM3PAY",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 2
+    },
+    {
       "id": "band_6u8lrj_51",
       "name": "多重宇宙",
       "short": "多重宇宙",
@@ -2606,6 +2614,14 @@
       "name": "徐皓程",
       "short": "徐皓程",
       "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_198",
+      "name": "席子淇",
+      "short": "席子淇",
+      "color": "#8338ec",
       "category": "個人",
       "eventCount": 2
     },
@@ -5794,14 +5810,6 @@
       "eventCount": 1
     },
     {
-      "id": "djsam3pay",
-      "name": "DJ SAM3PAY",
-      "short": "DJ SAM3PAY",
-      "color": "#00b4d8",
-      "category": "樂團",
-      "eventCount": 1
-    },
-    {
       "id": "band_ont6fn",
       "name": "吳霏 x 艾薇",
       "short": "吳霏 x 艾薇",
@@ -7127,14 +7135,6 @@
       "short": "Howard Lee",
       "color": "#118ab2",
       "category": "樂團",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_198",
-      "name": "席子淇",
-      "short": "席子淇",
-      "color": "#8338ec",
-      "category": "個人",
       "eventCount": 1
     },
     {
@@ -9734,6 +9734,30 @@
       "name": "Karencici",
       "short": "Ka",
       "color": "#2ec4b6",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_302",
+      "name": "林芯儀",
+      "short": "林芯",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_au7htu",
+      "name": "大芭比 安苡葳",
+      "short": "大芭",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "e1and",
+      "name": "E1and",
+      "short": "E1",
+      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 1
     },
@@ -30900,6 +30924,106 @@
       "note": "［免費］\n包含12/12市集活動與12/19晚會活動"
     },
     {
+      "id": "upcoming-row-1129",
+      "date": "20261212",
+      "band": "band_drsiw0_82",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1130",
+      "date": "20261212",
+      "band": "band_drsiw0_73",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1131",
+      "date": "20261212",
+      "band": "band_drsiw0_198",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1132",
+      "date": "20261212",
+      "band": "band_drsiw0_88",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1133",
+      "date": "20261212",
+      "band": "band_drsiw0_302",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1134",
+      "date": "20261212",
+      "band": "PatrickBrasca",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1135",
+      "date": "20261212",
+      "band": "band_6u8lrj_79",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1136",
+      "date": "20261212",
+      "band": "band_au7htu",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1137",
+      "date": "20261212",
+      "band": "e1and",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
+      "id": "upcoming-row-1138",
+      "date": "20261212",
+      "band": "djsam3pay",
+      "time": "18:30-22:00",
+      "name": "台中 靜宜大學70週年校慶演唱會《森野祭》",
+      "location": "靜宜大學任垣四樓平台",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%9D%9C%E5%AE%9C%E5%A4%A7%E5%AD%B8%E4%BB%BB%E5%9E%A3%E5%9B%9B%E6%A8%93%E5%B9%B3%E5%8F%B0",
+      "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
+    },
+    {
       "id": "upcoming-row-82",
       "date": "20261213",
       "band": "band_drsiw0_58",
@@ -38045,6 +38169,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "f5676160-b926-4aeb-b4a4-bfd00e20e938",
-  "updatedAt": "2026-12-03T16:01:54.794Z"
+  "revision": "f38fa198-bea7-45d3-8205-3a9329b0f6f4",
+  "updatedAt": "2026-12-03T16:12:58.669Z"
 }
