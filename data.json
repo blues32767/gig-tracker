@@ -27533,31 +27533,31 @@
       "id": "upcoming-row-498",
       "date": "20261205",
       "band": "band_6u8lrj_10",
-      "time": "19:15-19:35",
+      "time": "17:30-21:30",
       "name": "苗栗 Fun 樂時光 璀璨苗票",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
-      "note": "［免費］\n活動名稱:Fun客時光・璀璨苗栗,地點為苗栗巨蛋體育館。卡司包含幽靈水晶、FEniX、即將成真火舞團。"
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
     },
     {
       "id": "upcoming-row-499",
       "date": "20261205",
       "band": "fenix",
-      "time": "20:45-21:15",
+      "time": "17:30-21:30",
       "name": "苗栗 Fun 樂時光 璀璨苗票",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
-      "note": "［免費］\n活動名稱:Fun客時光・璀璨苗栗,地點為苗栗巨蛋體育館。卡司包含幽靈水晶、FEniX、即將成真火舞團。"
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
     },
     {
       "id": "upcoming-row-500",
       "date": "20261205",
       "band": "band_maaxir_3",
-      "time": "18:00-18:35",
+      "time": "17:30-21:30",
       "name": "苗栗 Fun 樂時光 璀璨苗票",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
-      "note": "［免費］\n活動名稱:Fun客時光・璀璨苗栗,地點為苗栗巨蛋體育館。卡司包含幽靈水晶、FEniX、即將成真火舞團。"
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
     },
     {
       "id": "upcoming-row-501",
@@ -37795,6 +37795,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "c726c687-bfc5-46de-80f3-fada4a3733fb",
-  "updatedAt": "2026-12-03T10:15:18.974Z"
+  "revision": "faf4b178-fa1a-4357-8a37-401570e34c1b",
+  "updatedAt": "2026-12-03T10:19:00.595Z"
 }
