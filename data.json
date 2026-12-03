@@ -27533,7 +27533,7 @@
       "id": "upcoming-row-498",
       "date": "20261205",
       "band": "band_6u8lrj_10",
-      "time": "17:30-21:30",
+      "time": "19:15-19:35",
       "name": "苗栗 Fun 樂時光 璀璨苗票",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27543,7 +27543,7 @@
       "id": "upcoming-row-499",
       "date": "20261205",
       "band": "fenix",
-      "time": "17:30-21:30",
+      "time": "20:45-21:15",
       "name": "苗栗 Fun 樂時光 璀璨苗票",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27553,7 +27553,7 @@
       "id": "upcoming-row-500",
       "date": "20261205",
       "band": "band_maaxir_3",
-      "time": "17:30-21:30",
+      "time": "18:00-18:35",
       "name": "苗栗 Fun 樂時光 璀璨苗票",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -37795,6 +37795,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "d4cd79d6-9b5d-45d6-87f0-079d654eacf3",
-  "updatedAt": "2026-12-03T13:13:30.177Z"
+  "revision": "25fc58de-cf64-421a-9cd8-faf2295f8e72",
+  "updatedAt": "2026-12-03T13:15:44.337Z"
 }
