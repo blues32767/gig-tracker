@@ -15,7 +15,7 @@
       "short": "公館青少年",
       "color": "#2a9d8f",
       "category": "樂團",
-      "eventCount": 37
+      "eventCount": 38
     },
     {
       "id": "papunband",
@@ -23,7 +23,7 @@
       "short": "怕胖團",
       "color": "#1d3557",
       "category": "樂團",
-      "eventCount": 27
+      "eventCount": 28
     },
     {
       "id": "band_qqiyec_5",
@@ -274,6 +274,14 @@
       "eventCount": 8
     },
     {
+      "id": "ffo",
+      "name": "F.F.O",
+      "short": "F.F.O",
+      "color": "#00b4d8",
+      "category": "團體",
+      "eventCount": 8
+    },
+    {
       "id": "NeciKen",
       "name": "南西肯恩",
       "short": "南西肯恩",
@@ -418,14 +426,6 @@
       "eventCount": 7
     },
     {
-      "id": "ffo",
-      "name": "F.F.O",
-      "short": "F.F.O",
-      "color": "#00b4d8",
-      "category": "團體",
-      "eventCount": 7
-    },
-    {
       "id": "band_6gp8um_3",
       "name": "白安",
       "short": "白安",
@@ -463,6 +463,14 @@
       "short": "周湯豪",
       "color": "#8338ec",
       "category": "個人",
+      "eventCount": 7
+    },
+    {
+      "id": "pallas_1",
+      "name": "PALLAS 帕拉斯",
+      "short": "PALLAS 帕拉斯",
+      "color": "#00b4d8",
+      "category": "樂團",
       "eventCount": 7
     },
     {
@@ -591,14 +599,6 @@
       "short": "陳忻玥",
       "color": "#06d6a0",
       "category": "個人",
-      "eventCount": 6
-    },
-    {
-      "id": "pallas_1",
-      "name": "PALLAS 帕拉斯",
-      "short": "PALLAS 帕拉斯",
-      "color": "#00b4d8",
-      "category": "樂團",
       "eventCount": 6
     },
     {
@@ -9726,6 +9726,14 @@
       "name": "Tizzy Bac",
       "short": "Ti",
       "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "karencici",
+      "name": "Karencici",
+      "short": "Ka",
+      "color": "#2ec4b6",
       "category": "樂團",
       "eventCount": 1
     },
@@ -35319,7 +35327,7 @@
       "name": "台中 2027 麗寶跨年演唱會",
       "location": "臺中麗寶樂園度假區",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n卡司包含理想混蛋、冰球樂團等。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n麗寶跨年晚會2027,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-634",
@@ -35329,7 +35337,7 @@
       "name": "台中 2027 麗寶跨年演唱會",
       "location": "臺中麗寶樂園度假區",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n卡司包含理想混蛋、冰球樂團等。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n麗寶跨年晚會2027,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-643",
@@ -36622,6 +36630,56 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
+      "id": "upcoming-row-1104",
+      "date": "20261231",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園度假區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n麗寶跨年晚會2027,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O\n理想混蛋擔任中段演出"
+    },
+    {
+      "id": "upcoming-row-1105",
+      "date": "20261231",
+      "band": "karencici",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園度假區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n麗寶跨年晚會2027,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O\n理想混蛋擔任中段演出"
+    },
+    {
+      "id": "upcoming-row-1106",
+      "date": "20261231",
+      "band": "gongguan",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園度假區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n麗寶跨年晚會2027,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O\n理想混蛋擔任中段演出"
+    },
+    {
+      "id": "upcoming-row-1107",
+      "date": "20261231",
+      "band": "pallas_1",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園度假區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n麗寶跨年晚會2027,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O\n理想混蛋擔任中段演出"
+    },
+    {
+      "id": "upcoming-row-1108",
+      "date": "20261231",
+      "band": "ffo",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園度假區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n麗寶跨年晚會2027,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O\n理想混蛋擔任中段演出"
+    },
+    {
       "id": "upcoming-row-438",
       "date": "20270102",
       "band": "awkward",
@@ -37727,6 +37785,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "24a9a5f4-959b-434a-853a-e91992716fc9",
-  "updatedAt": "2026-12-03T07:13:36.826Z"
+  "revision": "d0957e17-c566-49a3-a5ca-f50be9955f6f",
+  "updatedAt": "2026-12-03T07:23:55.857Z"
 }
