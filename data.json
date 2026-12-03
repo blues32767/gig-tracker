@@ -27525,7 +27525,7 @@
       "id": "upcoming-row-498",
       "date": "20261205",
       "band": "band_6u8lrj_10",
-      "time": "未公布",
+      "time": "19:15-19:35",
       "name": "苗栗 Fun客時光・璀璨苗栗",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27535,7 +27535,7 @@
       "id": "upcoming-row-499",
       "date": "20261205",
       "band": "fenix",
-      "time": "未公布",
+      "time": "20:45-21:15",
       "name": "苗栗 Fun客時光・璀璨苗栗",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27545,7 +27545,7 @@
       "id": "upcoming-row-500",
       "date": "20261205",
       "band": "band_maaxir_3",
-      "time": "未公布",
+      "time": "18:00-18:35",
       "name": "苗栗 Fun客時光・璀璨苗栗",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -37727,6 +37727,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "021ca7eb-fe13-4324-afa1-58997cc99cfe",
-  "updatedAt": "2026-12-03T04:31:34.669Z"
+  "revision": "e80c50f4-771f-4fba-a072-c91bc96557c9",
+  "updatedAt": "2026-12-03T07:11:28.623Z"
 }
