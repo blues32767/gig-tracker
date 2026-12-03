@@ -31,7 +31,7 @@
       "short": "團名",
       "color": "#118ab2",
       "category": "樂團",
-      "eventCount": 23
+      "eventCount": 24
     },
     {
       "id": "AmazingShow",
@@ -58,19 +58,19 @@
       "eventCount": 21
     },
     {
-      "id": "sabrina",
-      "name": "Sabrina 胡恂舞",
-      "short": "Sabrina 胡恂舞",
-      "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 19
-    },
-    {
       "id": "band_l0o0l9",
       "name": "...",
       "short": "...",
       "color": "#ffd166",
       "category": "樂團",
+      "eventCount": 20
+    },
+    {
+      "id": "sabrina",
+      "name": "Sabrina 胡恂舞",
+      "short": "Sabrina 胡恂舞",
+      "color": "#8338ec",
+      "category": "個人",
       "eventCount": 19
     },
     {
@@ -9758,6 +9758,14 @@
       "name": "E1and",
       "short": "E1",
       "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "breakingbadc",
+      "name": "Breaking Bad Crew",
+      "short": "Br",
+      "color": "#118ab2",
       "category": "樂團",
       "eventCount": 1
     },
@@ -35699,9 +35707,9 @@
       "band": "Bestards",
       "time": "未公布",
       "name": "台中 2027 麗寶跨年演唱會",
-      "location": "台中市麗寶樂園度假區",
+      "location": "臺中麗寶樂園渡假區第二停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-628",
@@ -35709,9 +35717,9 @@
       "band": "icyball",
       "time": "未公布",
       "name": "台中 2027 麗寶跨年演唱會",
-      "location": "台中市麗寶樂園度假區",
+      "location": "臺中麗寶樂園渡假區第二停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-637",
@@ -37009,9 +37017,9 @@
       "band": "papunband",
       "time": "未公布",
       "name": "台中 2027 麗寶跨年演唱會",
-      "location": "台中市麗寶樂園度假區",
+      "location": "臺中麗寶樂園渡假區第二停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-1099",
@@ -37019,9 +37027,9 @@
       "band": "karencici",
       "time": "未公布",
       "name": "台中 2027 麗寶跨年演唱會",
-      "location": "台中市麗寶樂園度假區",
+      "location": "臺中麗寶樂園渡假區第二停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-1100",
@@ -37029,9 +37037,9 @@
       "band": "gongguan",
       "time": "未公布",
       "name": "台中 2027 麗寶跨年演唱會",
-      "location": "台中市麗寶樂園度假區",
+      "location": "臺中麗寶樂園渡假區第二停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-1101",
@@ -37039,9 +37047,9 @@
       "band": "pallas_1",
       "time": "未公布",
       "name": "台中 2027 麗寶跨年演唱會",
-      "location": "台中市麗寶樂園度假區",
+      "location": "臺中麗寶樂園渡假區第二停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-1102",
@@ -37049,9 +37057,39 @@
       "band": "ffo",
       "time": "未公布",
       "name": "台中 2027 麗寶跨年演唱會",
-      "location": "台中市麗寶樂園度假區",
+      "location": "臺中麗寶樂園渡假區第二停車場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
-      "note": "［免費］\n2027跨年演唱會卡司包含怕胖團、理想混蛋、公館青少年、icyball 冰球樂團、PALLAS 帕拉斯、F.F.O、Karencici。\n理想混蛋擔任中段演出"
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
+    },
+    {
+      "id": "upcoming-row-1139",
+      "date": "20261231",
+      "band": "breakingbadc",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園渡假區第二停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
+    },
+    {
+      "id": "upcoming-row-1140",
+      "date": "20261231",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園渡假區第二停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
+    },
+    {
+      "id": "upcoming-row-1141",
+      "date": "20261231",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "台中 2027 麗寶跨年演唱會",
+      "location": "臺中麗寶樂園渡假區第二停車場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E4%B8%AD%E9%BA%97%E5%AF%B6%E6%A8%82%E5%9C%92%E5%BA%A6%E5%81%87%E5%8D%80",
+      "note": "［免費］\n卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew,主持人為小龜。\n理想混蛋擔任中段演出"
     },
     {
       "id": "upcoming-row-438",
@@ -38169,6 +38207,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "c246a286-7771-4e14-a383-a852db3c65b3",
-  "updatedAt": "2026-12-03T16:21:09.321Z"
+  "revision": "c450e9de-af1c-44cb-bc9c-7d89e5c5b201",
+  "updatedAt": "2026-12-03T16:37:24.142Z"
 }
