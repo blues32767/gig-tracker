@@ -23,7 +23,7 @@
       "short": "怕胖團",
       "color": "#1d3557",
       "category": "樂團",
-      "eventCount": 26
+      "eventCount": 27
     },
     {
       "id": "band_qqiyec_5",
@@ -47,7 +47,7 @@
       "short": "團名",
       "color": "#118ab2",
       "category": "樂團",
-      "eventCount": 20
+      "eventCount": 21
     },
     {
       "id": "AmazingShow",
@@ -162,6 +162,14 @@
       "eventCount": 11
     },
     {
+      "id": "band_drsiw0_138",
+      "name": "蕭秉治",
+      "short": "蕭秉治",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 11
+    },
+    {
       "id": "captainlu",
       "name": "盧廣仲",
       "short": "盧廣仲",
@@ -222,14 +230,6 @@
       "name": "魏嘉瑩",
       "short": "魏嘉瑩",
       "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 10
-    },
-    {
-      "id": "band_drsiw0_138",
-      "name": "蕭秉治",
-      "short": "蕭秉治",
-      "color": "#fb5607",
       "category": "個人",
       "eventCount": 10
     },
@@ -1794,6 +1794,14 @@
       "eventCount": 3
     },
     {
+      "id": "band_drsiw0_291",
+      "name": "鳳小岳",
+      "short": "鳳小岳",
+      "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "band_drsiw0_10",
       "name": "邵大倫",
       "short": "邵大倫",
@@ -2946,14 +2954,6 @@
       "eventCount": 2
     },
     {
-      "id": "band_drsiw0_291",
-      "name": "鳳小岳",
-      "short": "鳳小岳",
-      "color": "#00b4d8",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "5566",
       "name": "5566",
       "short": "5566",
@@ -2974,6 +2974,14 @@
       "name": "Wilke 無稽",
       "short": "Wilke 無稽",
       "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_6gp8um_110",
+      "name": "林凡",
+      "short": "林凡",
+      "color": "#ff006e",
       "category": "個人",
       "eventCount": 2
     },
@@ -9618,14 +9626,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_6gp8um_110",
-      "name": "林凡",
-      "short": "林凡",
-      "color": "#ff006e",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
       "id": "band_drsiw0_293",
       "name": "芓芷婷",
       "short": "芓芷",
@@ -9710,6 +9710,14 @@
       "name": "點燈儀式",
       "short": "點燈",
       "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_301",
+      "name": "卓義峰",
+      "short": "卓義",
+      "color": "#3a86ff",
       "category": "個人",
       "eventCount": 1
     },
@@ -33533,7 +33541,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
       "id": "upcoming-row-1043",
@@ -33543,7 +33551,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
       "id": "upcoming-row-1044",
@@ -33553,7 +33561,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
       "id": "upcoming-row-1045",
@@ -33563,7 +33571,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
       "id": "upcoming-row-1046",
@@ -33573,7 +33581,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
       "id": "upcoming-row-1047",
@@ -33664,6 +33672,66 @@
       "location": "南投縣草屯鎮演藝中心天幕",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E7%B8%A3%E8%8D%89%E5%B1%AF%E9%8E%AE%E6%BC%94%E8%97%9D%E4%B8%AD%E5%BF%83%E5%A4%A9%E5%B9%95",
       "note": "［免費］\n12/24 點燈祈禱之夜,卡司梁文音。\n包含梁文音演出"
+    },
+    {
+      "id": "upcoming-row-1090",
+      "date": "20261224",
+      "band": "band_6gp8um_110",
+      "time": "未公布",
+      "name": "苗栗 苗栗耶誕城2026",
+      "location": "李科永紀念圖書館後方大草地",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+    },
+    {
+      "id": "upcoming-row-1091",
+      "date": "20261224",
+      "band": "band_drsiw0_138",
+      "time": "未公布",
+      "name": "苗栗 苗栗耶誕城2026",
+      "location": "李科永紀念圖書館後方大草地",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+    },
+    {
+      "id": "upcoming-row-1092",
+      "date": "20261224",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "苗栗 苗栗耶誕城2026",
+      "location": "李科永紀念圖書館後方大草地",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+    },
+    {
+      "id": "upcoming-row-1093",
+      "date": "20261224",
+      "band": "band_drsiw0_291",
+      "time": "未公布",
+      "name": "苗栗 苗栗耶誕城2026",
+      "location": "李科永紀念圖書館後方大草地",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+    },
+    {
+      "id": "upcoming-row-1094",
+      "date": "20261224",
+      "band": "band_drsiw0_301",
+      "time": "未公布",
+      "name": "苗栗 苗栗耶誕城2026",
+      "location": "李科永紀念圖書館後方大草地",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+    },
+    {
+      "id": "upcoming-row-1095",
+      "date": "20261224",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "苗栗 苗栗耶誕城2026",
+      "location": "李科永紀念圖書館後方大草地",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
     },
     {
       "id": "upcoming-row-363",
@@ -37571,6 +37639,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "f7a56577-a17e-48bd-a139-efc3c8707a7c",
-  "updatedAt": "2026-12-03T01:36:06.748Z"
+  "revision": "4dc58289-756d-4f12-a716-e85caf4d7dcb",
+  "updatedAt": "2026-12-03T01:47:37.103Z"
 }
