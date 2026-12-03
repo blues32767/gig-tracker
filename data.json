@@ -7,7 +7,7 @@
       "short": "芒果醬",
       "color": "#ff6600",
       "category": "樂團",
-      "eventCount": 66
+      "eventCount": 67
     },
     {
       "id": "gongguan",
@@ -26,6 +26,22 @@
       "eventCount": 29
     },
     {
+      "id": "band_6gp8um_61",
+      "name": "團名",
+      "short": "團名",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 22
+    },
+    {
+      "id": "AmazingShow",
+      "name": "美秀集團",
+      "short": "美秀集團",
+      "color": "#e63946",
+      "category": "樂團",
+      "eventCount": 21
+    },
+    {
       "id": "band_qqiyec_5",
       "name": "艾薇",
       "short": "艾薇",
@@ -42,20 +58,12 @@
       "eventCount": 21
     },
     {
-      "id": "band_6gp8um_61",
-      "name": "團名",
-      "short": "團名",
-      "color": "#118ab2",
-      "category": "樂團",
-      "eventCount": 21
-    },
-    {
-      "id": "AmazingShow",
-      "name": "美秀集團",
-      "short": "美秀集團",
-      "color": "#e63946",
-      "category": "樂團",
-      "eventCount": 20
+      "id": "sabrina",
+      "name": "Sabrina 胡恂舞",
+      "short": "Sabrina 胡恂舞",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 19
     },
     {
       "id": "band_l0o0l9",
@@ -66,20 +74,12 @@
       "eventCount": 19
     },
     {
-      "id": "sabrina",
-      "name": "Sabrina 胡恂舞",
-      "short": "Sabrina 胡恂舞",
-      "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 18
-    },
-    {
       "id": "band_nmq1yt",
       "name": "鼓鼓 呂思緯",
       "short": "鼓鼓 呂思緯",
       "color": "#2ec4b6",
       "category": "個人",
-      "eventCount": 17
+      "eventCount": 18
     },
     {
       "id": "pizzali",
@@ -95,7 +95,7 @@
       "short": "許富凱",
       "color": "#ef476f",
       "category": "個人",
-      "eventCount": 16
+      "eventCount": 17
     },
     {
       "id": "band_drsiw0_27",
@@ -159,6 +159,14 @@
       "short": "甜約翰",
       "color": "#ffd166",
       "category": "樂團",
+      "eventCount": 11
+    },
+    {
+      "id": "band_drsiw0_87",
+      "name": "魏嘉瑩",
+      "short": "魏嘉瑩",
+      "color": "#118ab2",
+      "category": "個人",
       "eventCount": 11
     },
     {
@@ -226,12 +234,12 @@
       "eventCount": 10
     },
     {
-      "id": "band_drsiw0_87",
-      "name": "魏嘉瑩",
-      "short": "魏嘉瑩",
-      "color": "#118ab2",
+      "id": "juiceboy",
+      "name": "Juice Boy",
+      "short": "Juice Boy",
+      "color": "#2ec4b6",
       "category": "個人",
-      "eventCount": 10
+      "eventCount": 9
     },
     {
       "id": "WendyWander",
@@ -250,18 +258,34 @@
       "eventCount": 9
     },
     {
+      "id": "band_drsiw0_58",
+      "name": "麋先生",
+      "short": "麋先生",
+      "color": "#2ec4b6",
+      "category": "樂團",
+      "eventCount": 9
+    },
+    {
+      "id": "FireEX",
+      "name": "滅火器",
+      "short": "滅火器",
+      "color": "#C8102E",
+      "category": "樂團",
+      "eventCount": 9
+    },
+    {
+      "id": "babymint",
+      "name": "babyMINT",
+      "short": "babyMINT",
+      "color": "#fb5607",
+      "category": "團體",
+      "eventCount": 9
+    },
+    {
       "id": "LuYun",
       "name": "呂允",
       "short": "呂允",
       "color": "#00b4d8",
-      "category": "個人",
-      "eventCount": 8
-    },
-    {
-      "id": "juiceboy",
-      "name": "Juice Boy",
-      "short": "Juice Boy",
-      "color": "#2ec4b6",
       "category": "個人",
       "eventCount": 8
     },
@@ -311,14 +335,6 @@
       "short": "C.HOLLY",
       "color": "#3a86ff",
       "category": "個人",
-      "eventCount": 8
-    },
-    {
-      "id": "band_drsiw0_58",
-      "name": "麋先生",
-      "short": "麋先生",
-      "color": "#2ec4b6",
-      "category": "樂團",
       "eventCount": 8
     },
     {
@@ -386,27 +402,11 @@
       "eventCount": 8
     },
     {
-      "id": "FireEX",
-      "name": "滅火器",
-      "short": "滅火器",
-      "color": "#C8102E",
-      "category": "樂團",
-      "eventCount": 8
-    },
-    {
       "id": "band_6gp8um_35",
       "name": "上山",
       "short": "上山",
       "color": "#ef476f",
       "category": "樂團",
-      "eventCount": 8
-    },
-    {
-      "id": "babymint",
-      "name": "babyMINT",
-      "short": "babyMINT",
-      "color": "#fb5607",
-      "category": "團體",
       "eventCount": 8
     },
     {
@@ -458,6 +458,14 @@
       "eventCount": 7
     },
     {
+      "id": "band_drsiw0_77",
+      "name": "宇宙人",
+      "short": "宇宙人",
+      "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 7
+    },
+    {
       "id": "band_drsiw0_84",
       "name": "周湯豪",
       "short": "周湯豪",
@@ -487,6 +495,14 @@
       "short": "徐暐翔",
       "color": "#ef476f",
       "category": "個人",
+      "eventCount": 7
+    },
+    {
+      "id": "band_qqiyec_35",
+      "name": "小男孩樂團",
+      "short": "小男孩樂團",
+      "color": "#2ec4b6",
+      "category": "樂團",
       "eventCount": 7
     },
     {
@@ -578,11 +594,11 @@
       "eventCount": 6
     },
     {
-      "id": "band_drsiw0_77",
-      "name": "宇宙人",
-      "short": "宇宙人",
-      "color": "#06d6a0",
-      "category": "樂團",
+      "id": "gummyb",
+      "name": "Gummy B × 陳嫺靜",
+      "short": "Gummy B × 陳嫺靜",
+      "color": "#fb5607",
+      "category": "個人",
       "eventCount": 6
     },
     {
@@ -606,6 +622,14 @@
       "name": "DSPS",
       "short": "DSPS",
       "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 6
+    },
+    {
+      "id": "ftsomeshiit",
+      "name": "大象體操 ft. someshiit 山姆",
+      "short": "大象體操 ft. someshiit 山姆",
+      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 6
     },
@@ -634,14 +658,6 @@
       "eventCount": 6
     },
     {
-      "id": "band_qqiyec_35",
-      "name": "小男孩樂團",
-      "short": "小男孩樂團",
-      "color": "#2ec4b6",
-      "category": "樂團",
-      "eventCount": 6
-    },
-    {
       "id": "band_drsiw0_14",
       "name": "翁鈺鈞",
       "short": "翁鈺鈞",
@@ -662,6 +678,14 @@
       "name": "持修",
       "short": "持修",
       "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 5
+    },
+    {
+      "id": "band_drsiw0_55",
+      "name": "洪佩瑜",
+      "short": "洪佩瑜",
+      "color": "#8338ec",
       "category": "個人",
       "eventCount": 5
     },
@@ -778,11 +802,11 @@
       "eventCount": 5
     },
     {
-      "id": "gummyb",
-      "name": "Gummy B × 陳嫺靜",
-      "short": "Gummy B × 陳嫺靜",
-      "color": "#fb5607",
-      "category": "個人",
+      "id": "band_qqiyec_10",
+      "name": "西屯純愛組",
+      "short": "西屯純愛組",
+      "color": "#ffd166",
+      "category": "團體",
       "eventCount": 5
     },
     {
@@ -798,14 +822,6 @@
       "name": "淺堤 Shallow Levée ft. 鄭宜農 Enno Cheng",
       "short": "淺堤 Shallow Levée ft. 鄭宜農 Enno Cheng",
       "color": "#118ab2",
-      "category": "樂團",
-      "eventCount": 5
-    },
-    {
-      "id": "ftsomeshiit",
-      "name": "大象體操 ft. someshiit 山姆",
-      "short": "大象體操 ft. someshiit 山姆",
-      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 5
     },
@@ -898,14 +914,6 @@
       "eventCount": 4
     },
     {
-      "id": "band_drsiw0_55",
-      "name": "洪佩瑜",
-      "short": "洪佩瑜",
-      "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 4
-    },
-    {
       "id": "band_drsiw0_60",
       "name": "羊米人",
       "short": "羊米人",
@@ -927,14 +935,6 @@
       "short": "芒果街老爸",
       "color": "#ef476f",
       "category": "樂團",
-      "eventCount": 4
-    },
-    {
-      "id": "band_qqiyec_10",
-      "name": "西屯純愛組",
-      "short": "西屯純愛組",
-      "color": "#ffd166",
-      "category": "團體",
       "eventCount": 4
     },
     {
@@ -1053,6 +1053,14 @@
       "id": "band_6u8lrj_35",
       "name": "旺福樂團",
       "short": "旺福樂團",
+      "color": "#3a86ff",
+      "category": "樂團",
+      "eventCount": 4
+    },
+    {
+      "id": "band_qqiyec_17",
+      "name": "打倒三明治",
+      "short": "打倒三明治",
       "color": "#3a86ff",
       "category": "樂團",
       "eventCount": 4
@@ -1234,6 +1242,14 @@
       "eventCount": 3
     },
     {
+      "id": "band_6gp8um_16",
+      "name": "鄒序",
+      "short": "鄒序",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "band_qqiyec_2",
       "name": "東部壞男孩",
       "short": "東部壞男孩",
@@ -1286,6 +1302,14 @@
       "name": "碎紙花",
       "short": "碎紙花",
       "color": "#3a86ff",
+      "category": "樂團",
+      "eventCount": 3
+    },
+    {
+      "id": "hue",
+      "name": "hue",
+      "short": "hue",
+      "color": "#ffd166",
       "category": "樂團",
       "eventCount": 3
     },
@@ -1351,6 +1375,14 @@
       "short": "葛西瓦",
       "color": "#3a86ff",
       "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "abaoft",
+      "name": "ABAO阿爆 ft. 那屋瓦少女隊",
+      "short": "ABAO阿爆 ft. 那屋瓦少女隊",
+      "color": "#ef476f",
+      "category": "團體",
       "eventCount": 3
     },
     {
@@ -1527,14 +1559,6 @@
       "short": "蕭煌奇",
       "color": "#ffd166",
       "category": "個人",
-      "eventCount": 3
-    },
-    {
-      "id": "band_qqiyec_17",
-      "name": "打倒三明治",
-      "short": "打倒三明治",
-      "color": "#3a86ff",
-      "category": "樂團",
       "eventCount": 3
     },
     {
@@ -1914,14 +1938,6 @@
       "eventCount": 2
     },
     {
-      "id": "band_6gp8um_16",
-      "name": "鄒序",
-      "short": "鄒序",
-      "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
       "id": "band_drsiw0_49",
       "name": "孫盛希",
       "short": "孫盛希",
@@ -1954,14 +1970,6 @@
       "eventCount": 2
     },
     {
-      "id": "hue",
-      "name": "hue",
-      "short": "hue",
-      "color": "#ffd166",
-      "category": "樂團",
-      "eventCount": 2
-    },
-    {
       "id": "borome",
       "name": "波羅密 ボロメ Borome",
       "short": "波羅密",
@@ -1983,14 +1991,6 @@
       "short": "翁祥",
       "color": "#3a86ff",
       "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "abaoft",
-      "name": "ABAO阿爆 ft. 那屋瓦少女隊",
-      "short": "ABAO阿爆 ft. 那屋瓦少女隊",
-      "color": "#ef476f",
-      "category": "團體",
       "eventCount": 2
     },
     {
@@ -2746,6 +2746,22 @@
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_227",
+      "name": "巴大雄",
+      "short": "巴大雄",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "funkymo",
+      "name": "FunkyMo",
+      "short": "FunkyMo",
+      "color": "#ef476f",
+      "category": "樂團",
+      "eventCount": 2
+    },
+    {
       "id": "punkshxt",
       "name": "龐蟹 Punkshxt!",
       "short": "龐蟹 Punkshxt!",
@@ -2991,6 +3007,14 @@
       "short": "林凡",
       "color": "#ff006e",
       "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "tizzybac",
+      "name": "Tizzy Bac",
+      "short": "Ti",
+      "color": "#00b4d8",
+      "category": "樂團",
       "eventCount": 2
     },
     {
@@ -7994,22 +8018,6 @@
       "eventCount": 1
     },
     {
-      "id": "band_drsiw0_227",
-      "name": "巴大雄",
-      "short": "巴大雄",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "funkymo",
-      "name": "FunkyMo",
-      "short": "FunkyMo",
-      "color": "#ef476f",
-      "category": "樂團",
-      "eventCount": 1
-    },
-    {
       "id": "band_drsiw0_233",
       "name": "方泂鑌",
       "short": "方泂鑌",
@@ -9719,14 +9727,6 @@
       "short": "卓義",
       "color": "#3a86ff",
       "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "tizzybac",
-      "name": "Tizzy Bac",
-      "short": "Ti",
-      "color": "#00b4d8",
-      "category": "樂團",
       "eventCount": 1
     },
     {
@@ -30187,7 +30187,7 @@
       "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
       "location": "金門縣金沙鎮沙美市區",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
-      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。"
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-247",
@@ -30197,7 +30197,7 @@
       "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
       "location": "金門縣金沙鎮沙美市區",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
-      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。"
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-248",
@@ -30207,7 +30207,7 @@
       "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
       "location": "金門縣金沙鎮沙美市區",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
-      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。"
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-249",
@@ -30217,7 +30217,7 @@
       "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
       "location": "金門縣金沙鎮沙美市區",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
-      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。"
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-250",
@@ -33070,6 +33070,26 @@
       "note": "［免費］\n2026 高雄聖誕生活節卡司包含許富凱、滅火器、宇宙人、美秀集團、ABAO 阿爆、Tizzy Bac、Gummy B、芒果醬。"
     },
     {
+      "id": "upcoming-row-1110",
+      "date": "20261219",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1111",
+      "date": "20261219",
+      "band": "gummyb",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
       "id": "upcoming-row-347",
       "date": "20261220",
       "band": "AmazingShow",
@@ -33370,6 +33390,26 @@
       "note": "［免費］\n兩天音樂會,包含江美琪、F.F.O、FEniX等卡司。\n聚星唱客音樂會,包含多位歌手演出。"
     },
     {
+      "id": "upcoming-row-1112",
+      "date": "20261220",
+      "band": "mango",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1113",
+      "date": "20261220",
+      "band": "band_drsiw0_25",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
       "id": "upcoming-row-357",
       "date": "20261221",
       "band": "mango",
@@ -33378,6 +33418,16 @@
       "location": "淡江大學 學生活動中心",
       "mapLink": "https://maps.app.goo.gl/a94uZDcWzhorA1Gc8?g_st=ac",
       "note": "［售票］\n[售票] (限校內)\n官方:https://www.facebook.com/share/p/1Fz3dDBsTE/\n✦ ─── 📅 活動資訊 ─── ✦\n📅活動日期|2026.12.21(一)\n📍活動地點|淡江大學 學生活動中心\n🕕開放入場|18:00\n🎤活動時間|19:00-21:30\n🎫售票日期|12/2(三)\n⏰開放購票|中午 12:00\n🔗購票方式|線上售票網站(於學生會 IG 限時動態公布)\n👥購票資格|僅限淡江大學在校學生\n🎟️購票限制|每人最多購買 4 張票券\n詳細購票流程、繳費及領票方式、退票辦法等資訊請持續關注學生會 IG 👀✨"
+    },
+    {
+      "id": "upcoming-row-1114",
+      "date": "20261222",
+      "band": "tizzybac",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-587",
@@ -33458,6 +33508,16 @@
       "location": "國立臺中科技大學三民校區體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E8%87%BA%E4%B8%AD%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%E4%B8%89%E6%B0%91%E6%A0%A1%E5%8D%80%E9%AB%94%E8%82%B2%E9%A4%A8",
       "note": "［售票］\n活動於12/23 18:00-21:30 舉辦,17:30-18:00 入場。卡司包含呂允、林可綸、U:NUS、PIZZALI、Lowkeycc、PPlin、Dory、Justin。"
+    },
+    {
+      "id": "upcoming-row-1115",
+      "date": "20261223",
+      "band": "band_drsiw0_77",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-358",
@@ -33828,6 +33888,16 @@
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
       "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+    },
+    {
+      "id": "upcoming-row-1116",
+      "date": "20261224",
+      "band": "FireEX",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-363",
@@ -34250,6 +34320,56 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
+      "id": "upcoming-row-1119",
+      "date": "20261225",
+      "band": "band_drsiw0_58",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1120",
+      "date": "20261225",
+      "band": "ftsomeshiit",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1121",
+      "date": "20261225",
+      "band": "band_drsiw0_227",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1122",
+      "date": "20261225",
+      "band": "funkymo",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1123",
+      "date": "20261225",
+      "band": "juiceboy",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
       "id": "upcoming-row-395",
       "date": "20261226",
       "band": "kenshiyonezu",
@@ -34650,6 +34770,66 @@
       "note": "［免費］\n包含點燈祈禱之夜、臺語風華之夜及歲末狂歡之夜,卡司包含梁文音、秀蘭瑪雅、江志豐、陳思安、康康、黃西田、玖壹壹、P!SCO、洪暐哲、林育澤、白吉勝。\n包含梁文音演出"
     },
     {
+      "id": "upcoming-row-1117",
+      "date": "20261226",
+      "band": "abaoft",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1124",
+      "date": "20261226",
+      "band": "band_drsiw0_55",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1125",
+      "date": "20261226",
+      "band": "sabrina",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1126",
+      "date": "20261226",
+      "band": "band_qqiyec_35",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1127",
+      "date": "20261226",
+      "band": "band_qqiyec_17",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1128",
+      "date": "20261226",
+      "band": "babymint",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
       "id": "upcoming-row-411",
       "date": "20261227",
       "band": "kenshiyonezu",
@@ -34758,6 +34938,66 @@
       "location": "未公布",
       "mapLink": "",
       "note": "［免費］\n包含韋禮安、Juice Boy、甜約翰、怕胖團等藝人演出。"
+    },
+    {
+      "id": "upcoming-row-1118",
+      "date": "20261227",
+      "band": "AmazingShow",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1129",
+      "date": "20261227",
+      "band": "band_drsiw0_87",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1130",
+      "date": "20261227",
+      "band": "band_nmq1yt",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1131",
+      "date": "20261227",
+      "band": "band_6gp8um_16",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1132",
+      "date": "20261227",
+      "band": "hue",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
+    },
+    {
+      "id": "upcoming-row-1133",
+      "date": "20261227",
+      "band": "band_qqiyec_10",
+      "time": "未公布",
+      "name": "金門 金沙歡樂聖誕×時光繁星假日市集",
+      "location": "金門縣金沙鎮沙美市區",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E9%96%80%E7%B8%A3%E9%87%91%E6%B2%99%E9%8E%AE%E6%B2%99%E7%BE%8E%E5%B8%82%E5%8D%80",
+      "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
       "id": "upcoming-row-420",
@@ -37795,6 +38035,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "684d4fa8-8108-473f-bf70-059c06b22286",
-  "updatedAt": "2026-12-03T13:18:31.493Z"
+  "revision": "1f6ff289-4edf-4e92-be4d-fb2819aed1e3",
+  "updatedAt": "2026-12-03T13:22:04.335Z"
 }
