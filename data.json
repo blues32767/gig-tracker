@@ -23,7 +23,7 @@
       "short": "怕胖團",
       "color": "#1d3557",
       "category": "樂團",
-      "eventCount": 29
+      "eventCount": 31
     },
     {
       "id": "band_6gp8um_61",
@@ -32,6 +32,14 @@
       "color": "#118ab2",
       "category": "樂團",
       "eventCount": 24
+    },
+    {
+      "id": "band_l0o0l9",
+      "name": "...",
+      "short": "...",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 22
     },
     {
       "id": "AmazingShow",
@@ -56,14 +64,6 @@
       "color": "#3a86ff",
       "category": "樂團",
       "eventCount": 21
-    },
-    {
-      "id": "band_l0o0l9",
-      "name": "...",
-      "short": "...",
-      "color": "#ffd166",
-      "category": "樂團",
-      "eventCount": 20
     },
     {
       "id": "sabrina",
@@ -27565,7 +27565,7 @@
       "id": "upcoming-row-498",
       "date": "20261205",
       "band": "band_6u8lrj_10",
-      "time": "17:30-21:30",
+      "time": "19:15-19:35",
       "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27575,7 +27575,7 @@
       "id": "upcoming-row-499",
       "date": "20261205",
       "band": "fenix",
-      "time": "17:30-21:30",
+      "time": "20:45-21:15",
       "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27585,7 +27585,7 @@
       "id": "upcoming-row-500",
       "date": "20261205",
       "band": "band_maaxir_3",
-      "time": "17:30-21:30",
+      "time": "18:00-18:35",
       "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -28292,6 +28292,16 @@
       "note": "［免費］\n活動日期為 2026/12/05 (六) – 12/06 (日),共 8 組演出。卡司包含芒果醬Mango Jump、DJ KEN LIN、米非 Mify、icyball 冰球樂團、高爾宣 OSN、范逸臣等。\n12/5來源:https://www.facebook.com/share/v/19wRa948Uz/\n來源：https://www.facebook.com/share/v/19wRa948Uz/\n來源：https://www.facebook.com/share/v/191enQ8A8N/"
     },
     {
+      "id": "upcoming-row-1145",
+      "date": "20261205",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
+      "location": "苗栗巨蛋體育館",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
+    },
+    {
       "id": "upcoming-row-61",
       "date": "20261206",
       "band": "band_6u8lrj_5",
@@ -28760,6 +28770,16 @@
       "location": "國立台灣藝術大學",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E5%8F%B0%E7%81%A3%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8",
       "note": "［免費］\nCR校園新聲造星計畫臺藝大賽區,可校外人士參加。"
+    },
+    {
+      "id": "upcoming-row-1144",
+      "date": "20261209",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "台中 東海大學16系聯合耶誕晚會",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［售票］\n怕胖團演出"
     },
     {
       "id": "upcoming-row-93",
@@ -35142,6 +35162,16 @@
       "note": "［免費］\n活動日期為 12/12-12/13,卡司包含陳勢安、安心亞、旺福、方泂鑌,主持人瑪莉。\n高雄聖誕生活節活動內容"
     },
     {
+      "id": "upcoming-row-1142",
+      "date": "20261227",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "台中 東海大學16系聯合耶誕晚會",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［售票］\n怕胖團演出"
+    },
+    {
       "id": "upcoming-row-420",
       "date": "20261229",
       "band": "jud",
@@ -37332,6 +37362,16 @@
       "note": "［售票］\n本祭演出時間尚未公布|*沈默紳士、芒果醬、海豚刑警 / イルカポリス、桑尼、Spaceoutcomet、上山、南西肯恩、怕胖團、Soul Sorry、芒果街老爸 Mango Street Papa、老大不小、荒鳴 Wild Cry、Lane 140.、後站人 Made In Back Station、擊沈女孩 DESTROYERS、普通隊長 Captain Ordinary、滅火器 Fire EX.、伯爵白 Earl Blanc、溫室雜草 Easy Weeds、你阿伯 NeaR Band、無妄合作社 No-nonsense Collective、當代電影大師 Modern Cinema Master 未訂(演出日期未定,暫列活動首日)"
     },
     {
+      "id": "upcoming-row-1143",
+      "date": "20270116",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "台中 東海大學16系聯合耶誕晚會",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［售票］\n怕胖團演出"
+    },
+    {
       "id": "upcoming-row-1103",
       "date": "20270117",
       "band": "papunband",
@@ -38207,6 +38247,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "c450e9de-af1c-44cb-bc9c-7d89e5c5b201",
-  "updatedAt": "2026-12-03T16:37:24.142Z"
+  "revision": "5b93eeef-1966-4b14-8ff6-2a57fe0d899f",
+  "updatedAt": "2026-12-03T19:20:03.574Z"
 }
