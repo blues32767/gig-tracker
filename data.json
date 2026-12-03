@@ -42,6 +42,14 @@
       "eventCount": 21
     },
     {
+      "id": "band_6gp8um_61",
+      "name": "團名",
+      "short": "團名",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 20
+    },
+    {
       "id": "AmazingShow",
       "name": "美秀集團",
       "short": "美秀集團",
@@ -50,10 +58,10 @@
       "eventCount": 19
     },
     {
-      "id": "band_6gp8um_61",
-      "name": "團名",
-      "short": "團名",
-      "color": "#118ab2",
+      "id": "band_l0o0l9",
+      "name": "...",
+      "short": "...",
+      "color": "#ffd166",
       "category": "樂團",
       "eventCount": 19
     },
@@ -63,14 +71,6 @@
       "short": "Sabrina 胡恂舞",
       "color": "#8338ec",
       "category": "個人",
-      "eventCount": 18
-    },
-    {
-      "id": "band_l0o0l9",
-      "name": "...",
-      "short": "...",
-      "color": "#ffd166",
-      "category": "樂團",
       "eventCount": 18
     },
     {
@@ -37314,6 +37314,26 @@
       "location": "台北市美堤河濱公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
       "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
+    },
+    {
+      "id": "upcoming-row-1088",
+      "date": "20270320",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "台北市 國泰金控健康走賽後表演",
+      "location": "台北市美堤河濱公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
+    },
+    {
+      "id": "upcoming-row-1089",
+      "date": "20270320",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "台北市 國泰金控健康走賽後表演",
+      "location": "台北市美堤河濱公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E7%BE%8E%E5%A0%A4%E6%B2%B3%E6%BF%B1%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n國泰金控健康走賽後表演,卡司包含陳華、小鐘、YOYO家族。"
     }
   ],
   "songsMap": {
@@ -37551,6 +37571,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "d1efa2f6-d51e-4875-aacc-f051c177d0c5",
-  "updatedAt": "2026-12-02T19:46:47.780Z"
+  "revision": "5dae3b21-4793-4b82-b3e0-cd877e67f6ae",
+  "updatedAt": "2026-12-03T01:15:06.313Z"
 }
