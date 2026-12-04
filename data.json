@@ -15,7 +15,7 @@
       "short": "公館青少年",
       "color": "#2a9d8f",
       "category": "樂團",
-      "eventCount": 38
+      "eventCount": 39
     },
     {
       "id": "papunband",
@@ -34,20 +34,20 @@
       "eventCount": 24
     },
     {
+      "id": "AmazingShow",
+      "name": "美秀集團",
+      "short": "美秀集團",
+      "color": "#e63946",
+      "category": "樂團",
+      "eventCount": 22
+    },
+    {
       "id": "band_l0o0l9",
       "name": "...",
       "short": "...",
       "color": "#ffd166",
       "category": "樂團",
       "eventCount": 22
-    },
-    {
-      "id": "AmazingShow",
-      "name": "美秀集團",
-      "short": "美秀集團",
-      "color": "#e63946",
-      "category": "樂團",
-      "eventCount": 21
     },
     {
       "id": "band_qqiyec_5",
@@ -127,7 +127,7 @@
       "short": "冰球樂團",
       "color": "#00b4d8",
       "category": "樂團",
-      "eventCount": 12
+      "eventCount": 13
     },
     {
       "id": "fenix",
@@ -158,6 +158,14 @@
       "name": "甜約翰",
       "short": "甜約翰",
       "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 11
+    },
+    {
+      "id": "band",
+      "name": "粗大Band",
+      "short": "粗大Band",
+      "color": "#ef476f",
       "category": "樂團",
       "eventCount": 11
     },
@@ -199,14 +207,6 @@
       "short": "U:NUS",
       "color": "#2ec4b6",
       "category": "團體",
-      "eventCount": 10
-    },
-    {
-      "id": "band",
-      "name": "粗大Band",
-      "short": "粗大Band",
-      "color": "#ef476f",
-      "category": "樂團",
       "eventCount": 10
     },
     {
@@ -354,6 +354,14 @@
       "eventCount": 8
     },
     {
+      "id": "arkis",
+      "name": "ARKis",
+      "short": "ARKis",
+      "color": "#8338ec",
+      "category": "團體",
+      "eventCount": 8
+    },
+    {
       "id": "band_drsiw0_20",
       "name": "梁河懸",
       "short": "梁河懸",
@@ -442,14 +450,6 @@
       "eventCount": 7
     },
     {
-      "id": "arkis",
-      "name": "ARKis",
-      "short": "ARKis",
-      "color": "#8338ec",
-      "category": "團體",
-      "eventCount": 7
-    },
-    {
       "id": "band_drsiw0_21",
       "name": "林可綸",
       "short": "林可綸",
@@ -478,6 +478,14 @@
       "name": "畢書盡",
       "short": "畢書盡",
       "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 7
+    },
+    {
+      "id": "band_drsiw0_112",
+      "name": "陳忻玥",
+      "short": "陳忻玥",
+      "color": "#06d6a0",
       "category": "個人",
       "eventCount": 7
     },
@@ -622,14 +630,6 @@
       "name": "Gummy B × 陳嫺靜",
       "short": "Gummy B × 陳嫺靜",
       "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 6
-    },
-    {
-      "id": "band_drsiw0_112",
-      "name": "陳忻玥",
-      "short": "陳忻玥",
-      "color": "#06d6a0",
       "category": "個人",
       "eventCount": 6
     },
@@ -2090,6 +2090,14 @@
       "eventCount": 2
     },
     {
+      "id": "band_drsiw0_103",
+      "name": "蔡亞露",
+      "short": "蔡亞露",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
       "id": "band_6gp8um_32",
       "name": "樂樂",
       "short": "樂樂",
@@ -3038,6 +3046,14 @@
       "name": "Tizzy Bac",
       "short": "Ti",
       "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 2
+    },
+    {
+      "id": "breakingbadc",
+      "name": "Breaking Bad Crew",
+      "short": "Br",
+      "color": "#118ab2",
       "category": "樂團",
       "eventCount": 2
     },
@@ -4110,14 +4126,6 @@
       "name": "陳思瑋",
       "short": "陳思瑋",
       "color": "#06d6a0",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_103",
-      "name": "蔡亞露",
-      "short": "蔡亞露",
-      "color": "#118ab2",
       "category": "個人",
       "eventCount": 1
     },
@@ -9778,14 +9786,6 @@
       "eventCount": 1
     },
     {
-      "id": "breakingbadc",
-      "name": "Breaking Bad Crew",
-      "short": "Br",
-      "color": "#118ab2",
-      "category": "樂團",
-      "eventCount": 1
-    },
-    {
       "id": "djdindin",
       "name": "DJ DIN DIN",
       "short": "DJ",
@@ -9846,6 +9846,14 @@
       "name": "康士坦變化球",
       "short": "康士",
       "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "djdoublek",
+      "name": "DJ Double K",
+      "short": "DJ",
+      "color": "#118ab2",
       "category": "樂團",
       "eventCount": 1
     },
@@ -35831,7 +35839,7 @@
       "name": "台中 2027 台中最強跨年夜",
       "location": "台中水湳中央公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
     },
     {
       "id": "upcoming-row-570",
@@ -35841,7 +35849,7 @@
       "name": "台中 2027 台中最強跨年夜",
       "location": "台中水湳中央公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
     },
     {
       "id": "upcoming-row-572",
@@ -36151,7 +36159,7 @@
       "name": "台中 2027 台中最強跨年夜",
       "location": "台中水湳中央公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
     },
     {
       "id": "upcoming-row-729",
@@ -36261,7 +36269,7 @@
       "name": "台中 2027 台中最強跨年夜",
       "location": "台中水湳中央公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n跨年活動,卡司包含理想混蛋、周湯豪\n理想混蛋擔任開場演出"
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
     },
     {
       "id": "upcoming-row-774",
@@ -37504,6 +37512,96 @@
       "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
+      "id": "upcoming-row-1118",
+      "date": "20261231",
+      "band": "AmazingShow",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1119",
+      "date": "20261231",
+      "band": "icyball",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1120",
+      "date": "20261231",
+      "band": "gongguan",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1121",
+      "date": "20261231",
+      "band": "band",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1122",
+      "date": "20261231",
+      "band": "band_drsiw0_112",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1123",
+      "date": "20261231",
+      "band": "arkis",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1124",
+      "date": "20261231",
+      "band": "band_drsiw0_103",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1125",
+      "date": "20261231",
+      "band": "djdoublek",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1126",
+      "date": "20261231",
+      "band": "breakingbadc",
+      "time": "未公布",
+      "name": "台中 2027 台中最強跨年夜",
+      "location": "台中水湳中央公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
       "id": "upcoming-row-408",
       "date": "20270102",
       "band": "awkward",
@@ -38629,6 +38727,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "fb4c1ab7-faeb-490a-a101-784b41ff610a",
-  "updatedAt": "2026-12-04T17:46:34.530Z"
+  "revision": "7697b0fc-01a3-455a-8680-8e129f7929f9",
+  "updatedAt": "2026-12-04T17:48:34.387Z"
 }
