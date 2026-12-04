@@ -122,20 +122,20 @@
       "eventCount": 14
     },
     {
+      "id": "icyball",
+      "name": "冰球樂團",
+      "short": "冰球樂團",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 12
+    },
+    {
       "id": "fenix",
       "name": "FEniX",
       "short": "FEniX",
       "color": "#8338ec",
       "category": "團體",
       "eventCount": 12
-    },
-    {
-      "id": "icyball",
-      "name": "冰球樂團",
-      "short": "冰球樂團",
-      "color": "#00b4d8",
-      "category": "樂團",
-      "eventCount": 11
     },
     {
       "id": "SHOU",
@@ -266,6 +266,14 @@
       "eventCount": 9
     },
     {
+      "id": "Bestards",
+      "name": "理想混蛋",
+      "short": "理想混蛋",
+      "color": "#FF7F00",
+      "category": "樂團",
+      "eventCount": 9
+    },
+    {
       "id": "band_drsiw0_73",
       "name": "高爾宣",
       "short": "高爾宣",
@@ -366,14 +374,6 @@
       "name": "P!SCO",
       "short": "P!SCO",
       "color": "#fb5607",
-      "category": "樂團",
-      "eventCount": 8
-    },
-    {
-      "id": "Bestards",
-      "name": "理想混蛋",
-      "short": "理想混蛋",
-      "color": "#FF7F00",
       "category": "樂團",
       "eventCount": 8
     },
@@ -922,6 +922,14 @@
       "eventCount": 4
     },
     {
+      "id": "band_drsiw0_54",
+      "name": "王艷薇",
+      "short": "王艷薇",
+      "color": "#118ab2",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
       "id": "band_drsiw0_60",
       "name": "羊米人",
       "short": "羊米人",
@@ -1279,14 +1287,6 @@
       "short": "帕崎拉",
       "color": "#00b4d8",
       "category": "樂團",
-      "eventCount": 3
-    },
-    {
-      "id": "band_drsiw0_54",
-      "name": "王艷薇",
-      "short": "王艷薇",
-      "color": "#118ab2",
-      "category": "個人",
       "eventCount": 3
     },
     {
@@ -1718,6 +1718,14 @@
       "name": "幻藍小熊",
       "short": "幻藍小熊",
       "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_170",
+      "name": "江美琪",
+      "short": "江美琪",
+      "color": "#8338ec",
       "category": "個人",
       "eventCount": 3
     },
@@ -2510,14 +2518,6 @@
       "name": "徐佳瑩",
       "short": "徐佳瑩",
       "color": "#06d6a0",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_170",
-      "name": "江美琪",
-      "short": "江美琪",
-      "color": "#8338ec",
       "category": "個人",
       "eventCount": 2
     },
@@ -5807,6 +5807,14 @@
       "short": "luv",
       "color": "#06d6a0",
       "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_171",
+      "name": "陳佩賢",
+      "short": "陳佩賢",
+      "color": "#ff006e",
+      "category": "個人",
       "eventCount": 1
     },
     {
@@ -9854,14 +9862,6 @@
       "name": "單先生&Varsam",
       "short": "單先生&Varsam",
       "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "band_drsiw0_171",
-      "name": "陳佩賢",
-      "short": "陳佩賢",
-      "color": "#ff006e",
       "category": "個人",
       "eventCount": 0
     },
@@ -31052,6 +31052,56 @@
       "note": "［免費］\n靜宜大學70週年校慶演唱會,包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
     },
     {
+      "id": "upcoming-row-1146",
+      "date": "20261212",
+      "band": "icyball",
+      "time": "未公布",
+      "name": "苗栗 冬聚戀歌歲末演唱會",
+      "location": "苗栗頭份運動公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含冰球樂團、理想混蛋、江美琪、王艷薇、陳佩賢"
+    },
+    {
+      "id": "upcoming-row-1147",
+      "date": "20261212",
+      "band": "Bestards",
+      "time": "未公布",
+      "name": "苗栗 冬聚戀歌歲末演唱會",
+      "location": "苗栗頭份運動公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含冰球樂團、理想混蛋、江美琪、王艷薇、陳佩賢"
+    },
+    {
+      "id": "upcoming-row-1148",
+      "date": "20261212",
+      "band": "band_drsiw0_170",
+      "time": "未公布",
+      "name": "苗栗 冬聚戀歌歲末演唱會",
+      "location": "苗栗頭份運動公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含冰球樂團、理想混蛋、江美琪、王艷薇、陳佩賢"
+    },
+    {
+      "id": "upcoming-row-1149",
+      "date": "20261212",
+      "band": "band_drsiw0_54",
+      "time": "未公布",
+      "name": "苗栗 冬聚戀歌歲末演唱會",
+      "location": "苗栗頭份運動公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含冰球樂團、理想混蛋、江美琪、王艷薇、陳佩賢"
+    },
+    {
+      "id": "upcoming-row-1150",
+      "date": "20261212",
+      "band": "band_drsiw0_171",
+      "time": "未公布",
+      "name": "苗栗 冬聚戀歌歲末演唱會",
+      "location": "苗栗頭份運動公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E9%A0%AD%E4%BB%BD%E9%81%8B%E5%8B%95%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含冰球樂團、理想混蛋、江美琪、王艷薇、陳佩賢"
+    },
+    {
       "id": "upcoming-row-82",
       "date": "20261213",
       "band": "band_drsiw0_58",
@@ -38247,6 +38297,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "21c9b665-9c90-4d02-a040-383ab2f5fe22",
-  "updatedAt": "2026-12-04T01:19:24.106Z"
+  "revision": "6b390cf6-38d3-454d-94b8-a2d28596bbbd",
+  "updatedAt": "2026-12-04T02:39:57.464Z"
 }
