@@ -27565,8 +27565,8 @@
       "id": "upcoming-row-498",
       "date": "20261205",
       "band": "band_6u8lrj_10",
-      "time": "19:15-19:35",
-      "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
+      "time": "17:30-21:30",
+      "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
       "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
@@ -27575,8 +27575,8 @@
       "id": "upcoming-row-499",
       "date": "20261205",
       "band": "fenix",
-      "time": "20:45-21:15",
-      "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
+      "time": "17:30-21:30",
+      "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
       "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
@@ -27585,8 +27585,8 @@
       "id": "upcoming-row-500",
       "date": "20261205",
       "band": "band_maaxir_3",
-      "time": "18:00-18:35",
-      "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
+      "time": "17:30-21:30",
+      "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
       "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
@@ -28296,7 +28296,7 @@
       "date": "20261205",
       "band": "band_l0o0l9",
       "time": "未公布",
-      "name": "苗栗 2026迎瑞歲末藝文嘉年華 Fun 夯時光",
+      "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
       "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
@@ -38247,6 +38247,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "db0e5313-9250-49f8-a6f3-869fa1cd9346",
-  "updatedAt": "2026-12-03T19:27:34.245Z"
+  "revision": "21c9b665-9c90-4d02-a040-383ab2f5fe22",
+  "updatedAt": "2026-12-04T01:19:24.106Z"
 }
