@@ -27565,31 +27565,31 @@
       "id": "upcoming-row-498",
       "date": "20261205",
       "band": "band_6u8lrj_10",
-      "time": "17:30-21:30",
+      "time": "19:15-19:35",
       "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
-      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。\n包含即將成真火舞團、幽靈水晶、FEniX演出"
     },
     {
       "id": "upcoming-row-499",
       "date": "20261205",
       "band": "fenix",
-      "time": "17:30-21:30",
+      "time": "20:45-21:15",
       "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
-      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。\n包含即將成真火舞團、幽靈水晶、FEniX演出"
     },
     {
       "id": "upcoming-row-500",
       "date": "20261205",
       "band": "band_maaxir_3",
-      "time": "17:30-21:30",
+      "time": "18:00-18:35",
       "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
-      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。\n包含即將成真火舞團、幽靈水晶、FEniX演出"
     },
     {
       "id": "upcoming-row-501",
@@ -28299,7 +28299,7 @@
       "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
-      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
+      "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。\n包含即將成真火舞團、幽靈水晶、FEniX演出"
     },
     {
       "id": "upcoming-row-1154",
@@ -38337,6 +38337,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "41464f2c-21f8-483e-ac91-0e1e70e2f3fe",
-  "updatedAt": "2026-12-04T05:46:08.833Z"
+  "revision": "279926e2-daee-49e7-aa16-b27cbe0e201f",
+  "updatedAt": "2026-12-04T05:47:15.599Z"
 }
