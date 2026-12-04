@@ -34954,6 +34954,16 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
+      "id": "upcoming-row-964",
+      "date": "20261226",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "南投 水里浪潮2026",
+      "location": "南投水里入口公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2\n怕胖團演出"
+    },
+    {
       "id": "upcoming-row-965",
       "date": "20261226",
       "band": "5566",
@@ -35222,16 +35232,6 @@
       "location": "台北市華山 1914 文創園區中 4A 館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%8F%AF%E5%B1%B1%201914%20%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80%E4%B8%AD%204A%20%E9%A4%A8",
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
-    },
-    {
-      "id": "upcoming-row-964",
-      "date": "20261227",
-      "band": "papunband",
-      "time": "未公布",
-      "name": "南投 水里浪潮2026",
-      "location": "南投水里入口公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2\n怕胖團演出"
     },
     {
       "id": "upcoming-row-998",
@@ -38599,6 +38599,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "f5e0a8dc-96ca-461b-924f-5bf4a2b12712",
-  "updatedAt": "2026-12-04T16:02:21.402Z"
+  "revision": "aa902c58-66db-4600-ad24-a028e26fb15a",
+  "updatedAt": "2026-12-04T17:43:48.536Z"
 }
