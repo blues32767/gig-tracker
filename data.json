@@ -9842,6 +9842,14 @@
       "eventCount": 1
     },
     {
+      "id": "band_32tclr_13",
+      "name": "康士坦變化球",
+      "short": "康士",
+      "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
       "id": "laniyaro",
       "name": "馬太鞍部落青年 Laniyaro’",
       "short": "馬太鞍部落青年 Laniyaro’",
@@ -37456,6 +37464,16 @@
       "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
     },
     {
+      "id": "upcoming-row-1173",
+      "date": "20261231",
+      "band": "band_32tclr_13",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
       "id": "upcoming-row-438",
       "date": "20270102",
       "band": "awkward",
@@ -38581,6 +38599,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "a9e9c9c6-9c2b-4264-b0ea-305502d0a38b",
-  "updatedAt": "2026-12-04T11:49:16.034Z"
+  "revision": "a16c504a-1f99-42e1-a46b-2e141095afc2",
+  "updatedAt": "2026-12-04T11:52:26.619Z"
 }
