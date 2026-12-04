@@ -111,7 +111,7 @@
       "short": "TRASH",
       "color": "#06d6a0",
       "category": "樂團",
-      "eventCount": 15
+      "eventCount": 16
     },
     {
       "id": "fei",
@@ -282,6 +282,14 @@
       "eventCount": 9
     },
     {
+      "id": "band_drsiw0_77",
+      "name": "宇宙人",
+      "short": "宇宙人",
+      "color": "#06d6a0",
+      "category": "樂團",
+      "eventCount": 9
+    },
+    {
       "id": "FireEX",
       "name": "滅火器",
       "short": "滅火器",
@@ -391,14 +399,6 @@
       "short": "陳華",
       "color": "#118ab2",
       "category": "個人",
-      "eventCount": 8
-    },
-    {
-      "id": "band_drsiw0_77",
-      "name": "宇宙人",
-      "short": "宇宙人",
-      "color": "#06d6a0",
-      "category": "樂團",
       "eventCount": 8
     },
     {
@@ -3038,6 +3038,14 @@
       "name": "Tizzy Bac",
       "short": "Ti",
       "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 2
+    },
+    {
+      "id": "flow",
+      "name": "FLOW",
+      "short": "FL",
+      "color": "#ffd166",
       "category": "樂團",
       "eventCount": 2
     },
@@ -9830,14 +9838,6 @@
       "name": "BARDI",
       "short": "BA",
       "color": "#ef476f",
-      "category": "樂團",
-      "eventCount": 1
-    },
-    {
-      "id": "flow",
-      "name": "FLOW",
-      "short": "FL",
-      "color": "#ffd166",
       "category": "樂團",
       "eventCount": 1
     },
@@ -35547,41 +35547,41 @@
       "id": "upcoming-row-464",
       "date": "20261231",
       "band": "band_drsiw0_145",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 2027 雄嗨趴跨年演唱會",
       "location": "高雄市夢時代廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-465",
       "date": "20261231",
       "band": "band_drsiw0_25",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 2027 雄嗨趴跨年演唱會",
       "location": "高雄市夢時代廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-466",
       "date": "20261231",
       "band": "ozone",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 2027 雄嗨趴跨年演唱會",
       "location": "高雄市夢時代廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-467",
       "date": "20261231",
       "band": "hur",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 2027 雄嗨趴跨年演唱會",
       "location": "高雄市夢時代廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-485",
@@ -35967,31 +35967,31 @@
       "id": "upcoming-row-603",
       "date": "20261231",
       "band": "band_drsiw0_153",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 2027 雄嗨趴跨年演唱會",
       "location": "高雄市夢時代廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-604",
       "date": "20261231",
       "band": "band_drsiw0_160",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 2027 雄嗨趴跨年演唱會",
       "location": "高雄市夢時代廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-605",
       "date": "20261231",
       "band": "band_drsiw0_88",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 2027 雄嗨趴跨年演唱會",
       "location": "高雄市夢時代廣場",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
-      "note": "［免費］\n2026/12/31 舉辦,卡司包含孫淑媚、許富凱、Ozone、HUR+and more...,主持黃偉晉、木木林葦妮。"
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-606",
@@ -37474,6 +37474,36 @@
       "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
     },
     {
+      "id": "upcoming-row-1115",
+      "date": "20261231",
+      "band": "band_drsiw0_77",
+      "time": "19:00-01:00",
+      "name": "高雄 2027 雄嗨趴跨年演唱會",
+      "location": "高雄市夢時代廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
+    },
+    {
+      "id": "upcoming-row-1116",
+      "date": "20261231",
+      "band": "trash",
+      "time": "19:00-01:00",
+      "name": "高雄 2027 雄嗨趴跨年演唱會",
+      "location": "高雄市夢時代廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
+    },
+    {
+      "id": "upcoming-row-1117",
+      "date": "20261231",
+      "band": "flow",
+      "time": "19:00-01:00",
+      "name": "高雄 2027 雄嗨趴跨年演唱會",
+      "location": "高雄市夢時代廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A2%E6%99%82%E4%BB%A3%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n高雄跨年晚會,卡司包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+,主持人為黃偉晉、木木林葦妮。"
+    },
+    {
       "id": "upcoming-row-408",
       "date": "20270102",
       "band": "awkward",
@@ -38599,6 +38629,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "aa902c58-66db-4600-ad24-a028e26fb15a",
-  "updatedAt": "2026-12-04T17:43:48.536Z"
+  "revision": "ade24e15-ea46-4310-ba0d-82a9151db371",
+  "updatedAt": "2026-12-04T17:45:12.350Z"
 }
