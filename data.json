@@ -23,7 +23,7 @@
       "short": "怕胖團",
       "color": "#1d3557",
       "category": "樂團",
-      "eventCount": 31
+      "eventCount": 35
     },
     {
       "id": "band_6gp8um_61",
@@ -28302,6 +28302,16 @@
       "note": "［免費］\n2026年迎瑞璨歲末藝文嘉年華,包含主題活動、創意走秀及星光晚會。卡司包含FEniX、即將成真、幽靈水晶。"
     },
     {
+      "id": "upcoming-row-1154",
+      "date": "20261205",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "台北 CHOSEN FESTIVAL",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n怕胖團演出"
+    },
+    {
       "id": "upcoming-row-61",
       "date": "20261206",
       "band": "band_6u8lrj_5",
@@ -28772,13 +28782,23 @@
       "note": "［免費］\nCR校園新聲造星計畫臺藝大賽區,可校外人士參加。"
     },
     {
+      "id": "upcoming-row-1103",
+      "date": "20261209",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "ATT FUN 肆音樂節",
+      "location": "臺北市・ATT 4 FUN 東側戶外廣場",
+      "mapLink": "https://maps.app.goo.gl/VSNYMbhU1eYuppJM9",
+      "note": "［售票］\n活動原定10/24,因颱風延期至2026/12/5舉辦,原班人馬\n活動因颱風/天候/故延期,但新日期未定。\n活動於 2026/12/05 下午 14:00 至 23:00 舉辦,卡司包含 Saturnday、LCY 呂植宇、ARKis、F.F.O、禾羽 Kimi、How Z、DJ BBOMI、AMOW、梁河懸、無妄合作社、怕胖團、慶記 KTV 羅曼迪克,主持為聖恩。\n音樂祭頁面資訊,活動於 2026/12/05 (六) 舉辦,陣容共 13 組演出。\n2026 FUN肆音樂節,共 13 組演出陣容。\n可校外參加\n怕胖團演出行程\n來源：https://www.threads.com/share/QAPYySrr3/"
+    },
+    {
       "id": "upcoming-row-1144",
       "date": "20261209",
       "band": "band_l0o0l9",
       "time": "未公布",
       "name": "台中 東海大學16系聯合耶誕晚會",
-      "location": "未公布",
-      "mapLink": "",
+      "location": "東海大學",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8",
       "note": "［售票］\n怕胖團演出"
     },
     {
@@ -31102,6 +31122,16 @@
       "note": "［免費］\n卡司包含冰球樂團、理想混蛋、江美琪、王艷薇、陳佩賢"
     },
     {
+      "id": "upcoming-row-1151",
+      "date": "20261212",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "台中 東海大學16系聯合耶誕晚會",
+      "location": "東海大學",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8",
+      "note": "［售票］\n怕胖團演出"
+    },
+    {
       "id": "upcoming-row-82",
       "date": "20261213",
       "band": "band_drsiw0_58",
@@ -32977,9 +33007,9 @@
       "band": "papunband",
       "time": "未公布",
       "name": "台中 逢甲大學校園聖誕演唱會",
-      "location": "未公布",
-      "mapLink": "",
-      "note": "［免費］\n聖誕演唱會"
+      "location": "逢甲大學",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%80%A2%E7%94%B2%E5%A4%A7%E5%AD%B8",
+      "note": "［免費］\n聖誕演唱會\n怕胖團演出"
     },
     {
       "id": "upcoming-row-858",
@@ -33909,7 +33939,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1037",
@@ -33919,7 +33949,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1038",
@@ -33929,7 +33959,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1039",
@@ -33939,7 +33969,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1040",
@@ -33949,7 +33979,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1041",
@@ -34049,7 +34079,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1085",
@@ -34059,17 +34089,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
-    },
-    {
-      "id": "upcoming-row-1086",
-      "date": "20261224",
-      "band": "papunband",
-      "time": "未公布",
-      "name": "苗栗 苗栗耶誕城2026",
-      "location": "李科永紀念圖書館後方大草地",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1087",
@@ -34079,7 +34099,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1088",
@@ -34089,7 +34109,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1089",
@@ -34099,7 +34119,7 @@
       "name": "苗栗 苗栗耶誕城2026",
       "location": "李科永紀念圖書館後方大草地",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
-      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。"
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1110",
@@ -34822,16 +34842,6 @@
       "note": "［免費］\n卡司包含李聖傑、翁鈺鈞、公館青少年、吳俊宏、草屯囝仔、胤宏"
     },
     {
-      "id": "upcoming-row-1023",
-      "date": "20261226",
-      "band": "papunband",
-      "time": "未公布",
-      "name": "南投 水里浪潮2026",
-      "location": "南投水里入口公園",
-      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
-    },
-    {
       "id": "upcoming-row-1024",
       "date": "20261226",
       "band": "5566",
@@ -34839,7 +34849,7 @@
       "name": "南投 水里浪潮2026",
       "location": "南投水里入口公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
+      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1025",
@@ -34849,7 +34859,7 @@
       "name": "南投 水里浪潮2026",
       "location": "南投水里入口公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
+      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1026",
@@ -34859,7 +34869,7 @@
       "name": "南投 水里浪潮2026",
       "location": "南投水里入口公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
+      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1027",
@@ -34869,7 +34879,7 @@
       "name": "南投 水里浪潮2026",
       "location": "南投水里入口公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
-      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2"
+      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1051",
@@ -35042,6 +35052,16 @@
       "note": "［免費］\n包含芒果醬、許富凱、Tizzy Bac、宇宙人、滅火器、ABAO 阿爆、美秀集團等演出。\n高雄聖誕生活節活動內容"
     },
     {
+      "id": "upcoming-row-1152",
+      "date": "20261226",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "台南 南瀛草地音樂會",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［免費］\n怕胖團演出"
+    },
+    {
       "id": "upcoming-row-411",
       "date": "20261227",
       "band": "kenshiyonezu",
@@ -35090,6 +35110,16 @@
       "location": "台北市華山 1914 文創園區中 4A 館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E5%B8%82%E8%8F%AF%E5%B1%B1%201914%20%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80%E4%B8%AD%204A%20%E9%A4%A8",
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
+    },
+    {
+      "id": "upcoming-row-1023",
+      "date": "20261227",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "南投 水里浪潮2026",
+      "location": "南投水里入口公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%8A%95%E6%B0%B4%E9%87%8C%E5%85%A5%E5%8F%A3%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n卡司包含怕胖團、5566、許富凱、艾薇、黑旋風2\n怕胖團演出"
     },
     {
       "id": "upcoming-row-1057",
@@ -37092,6 +37122,16 @@
       "note": "［免費］\n嘉義市跨年晚會第一波卡司。"
     },
     {
+      "id": "upcoming-row-1086",
+      "date": "20261231",
+      "band": "papunband",
+      "time": "未公布",
+      "name": "苗栗 苗栗耶誕城2026",
+      "location": "李科永紀念圖書館後方大草地",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E7%A7%91%E6%B0%B8%E7%B4%80%E5%BF%B5%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%BE%8C%E6%96%B9%E5%A4%A7%E8%8D%89%E5%9C%B0",
+      "note": "［免費］\n卡司包含韋禮安、KIRE、呂士軒、Juice Boy、丁噹、林凡、蕭秉治、怕胖團、鳳小岳、卓義峰等20組藝人。\n怕胖團演出"
+    },
+    {
       "id": "upcoming-row-1098",
       "date": "20261231",
       "band": "papunband",
@@ -37422,14 +37462,14 @@
       "note": "［售票］\n怕胖團演出"
     },
     {
-      "id": "upcoming-row-1103",
-      "date": "20270117",
+      "id": "upcoming-row-1153",
+      "date": "20270116",
       "band": "papunband",
       "time": "未公布",
-      "name": "ATT FUN 肆音樂節",
-      "location": "臺北市・ATT 4 FUN 東側戶外廣場",
-      "mapLink": "https://maps.app.goo.gl/VSNYMbhU1eYuppJM9",
-      "note": "［售票］\n活動原定10/24,因颱風延期至2026/12/5舉辦,原班人馬\n活動因颱風/天候/故延期,但新日期未定。\n活動於 2026/12/05 下午 14:00 至 23:00 舉辦,卡司包含 Saturnday、LCY 呂植宇、ARKis、F.F.O、禾羽 Kimi、How Z、DJ BBOMI、AMOW、梁河懸、無妄合作社、怕胖團、慶記 KTV 羅曼迪克,主持為聖恩。\n音樂祭頁面資訊,活動於 2026/12/05 (六) 舉辦,陣容共 13 組演出。\n2026 FUN肆音樂節,共 13 組演出陣容。\n可校外參加\n怕胖團演出行程\n來源：https://www.threads.com/share/QAPYySrr3/"
+      "name": "台中 2027 包你發・麗寶跨年演唱會",
+      "location": "未公布",
+      "mapLink": "",
+      "note": "［售票］\n怕胖團演出"
     },
     {
       "id": "upcoming-row-524",
@@ -38297,6 +38337,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "8b39e885-7ec1-4fc5-914f-1044e16cdd55",
-  "updatedAt": "2026-12-04T02:43:06.810Z"
+  "revision": "41464f2c-21f8-483e-ac91-0e1e70e2f3fe",
+  "updatedAt": "2026-12-04T05:46:08.833Z"
 }
