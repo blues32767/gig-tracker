@@ -27565,7 +27565,7 @@
       "id": "upcoming-row-498",
       "date": "20261205",
       "band": "band_6u8lrj_10",
-      "time": "19:15-19:35",
+      "time": "17:30-21:30",
       "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27575,7 +27575,7 @@
       "id": "upcoming-row-499",
       "date": "20261205",
       "band": "fenix",
-      "time": "20:45-21:15",
+      "time": "17:30-21:30",
       "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -27585,7 +27585,7 @@
       "id": "upcoming-row-500",
       "date": "20261205",
       "band": "band_maaxir_3",
-      "time": "18:00-18:35",
+      "time": "17:30-21:30",
       "name": "苗栗 2026迎瑞璨歲末藝文嘉年華 Fun 夯時光",
       "location": "苗栗巨蛋體育館",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E5%B7%A8%E8%9B%8B%E9%AB%94%E8%82%B2%E9%A4%A8",
@@ -38337,6 +38337,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "279926e2-daee-49e7-aa16-b27cbe0e201f",
-  "updatedAt": "2026-12-04T05:47:15.599Z"
+  "revision": "6d1d6ac9-43f8-431d-a87f-2f97d19eee83",
+  "updatedAt": "2026-12-04T05:49:10.868Z"
 }
