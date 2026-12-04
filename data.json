@@ -586,6 +586,22 @@
       "eventCount": 6
     },
     {
+      "id": "band_drsiw0_55",
+      "name": "洪佩瑜",
+      "short": "洪佩瑜",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 6
+    },
+    {
+      "id": "band_maaxir_1",
+      "name": "康士坦的變化球",
+      "short": "康士坦",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 6
+    },
+    {
       "id": "band_drsiw0_57",
       "name": "阿跨面",
       "short": "阿跨面",
@@ -679,22 +695,6 @@
       "short": "持修",
       "color": "#ffd166",
       "category": "個人",
-      "eventCount": 5
-    },
-    {
-      "id": "band_drsiw0_55",
-      "name": "洪佩瑜",
-      "short": "洪佩瑜",
-      "color": "#8338ec",
-      "category": "個人",
-      "eventCount": 5
-    },
-    {
-      "id": "band_maaxir_1",
-      "name": "康士坦的變化球",
-      "short": "康士坦",
-      "color": "#00b4d8",
-      "category": "樂團",
       "eventCount": 5
     },
     {
@@ -1055,6 +1055,14 @@
       "short": "腦體馬戲團",
       "color": "#2ec4b6",
       "category": "團體",
+      "eventCount": 4
+    },
+    {
+      "id": "band_drsiw0_125",
+      "name": "阿布絲",
+      "short": "阿布絲",
+      "color": "#06d6a0",
+      "category": "個人",
       "eventCount": 4
     },
     {
@@ -1466,6 +1474,14 @@
       "eventCount": 3
     },
     {
+      "id": "yappy",
+      "name": "Yappy",
+      "short": "Yappy",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
       "id": "band_6u8lrj_28",
       "name": "老大不小",
       "short": "老大不小",
@@ -1559,14 +1575,6 @@
       "short": "步行者",
       "color": "#00b4d8",
       "category": "樂團",
-      "eventCount": 3
-    },
-    {
-      "id": "band_drsiw0_125",
-      "name": "阿布絲",
-      "short": "阿布絲",
-      "color": "#06d6a0",
-      "category": "個人",
       "eventCount": 3
     },
     {
@@ -1834,6 +1842,14 @@
       "eventCount": 3
     },
     {
+      "id": "5566",
+      "name": "5566",
+      "short": "5566",
+      "color": "#ef476f",
+      "category": "樂團",
+      "eventCount": 3
+    },
+    {
       "id": "band_drsiw0_10",
       "name": "邵大倫",
       "short": "邵大倫",
@@ -2078,14 +2094,6 @@
       "name": "樂樂",
       "short": "樂樂",
       "color": "#3a86ff",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "yappy",
-      "name": "Yappy",
-      "short": "Yappy",
-      "color": "#ffd166",
       "category": "個人",
       "eventCount": 2
     },
@@ -2998,14 +3006,6 @@
       "name": "Vulgar Savior",
       "short": "Vulgar Savior",
       "color": "#06d6a0",
-      "category": "樂團",
-      "eventCount": 2
-    },
-    {
-      "id": "5566",
-      "name": "5566",
-      "short": "5566",
-      "color": "#ef476f",
       "category": "樂團",
       "eventCount": 2
     },
@@ -9782,6 +9782,54 @@
       "name": "DJ DIN DIN",
       "short": "DJ",
       "color": "#8338ec",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_303",
+      "name": "巫啟賢",
+      "short": "巫啟",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_304",
+      "name": "馬傑森",
+      "short": "馬傑",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6u8lrj_94",
+      "name": "沒有才能",
+      "short": "沒有",
+      "color": "#3a86ff",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_32tclr_12",
+      "name": "阿卡西檔案局",
+      "short": "阿卡",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "ells",
+      "name": "ELL&s",
+      "short": "EL",
+      "color": "#2ec4b6",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "bardi",
+      "name": "BARDI",
+      "short": "BA",
+      "color": "#ef476f",
       "category": "樂團",
       "eventCount": 1
     },
@@ -37260,6 +37308,116 @@
       "note": "［免費］\n2027跨年晚會,卡司包含理想混蛋、冰球樂團、怕胖團、Karencici、公館青少年、帕拉斯、F.F.O、Breaking Bad Crew等。\n理想混蛋擔任中段演出"
     },
     {
+      "id": "upcoming-row-1159",
+      "date": "20261231",
+      "band": "band_drsiw0_303",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1160",
+      "date": "20261231",
+      "band": "band_drsiw0_125",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1161",
+      "date": "20261231",
+      "band": "5566",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1162",
+      "date": "20261231",
+      "band": "band_drsiw0_55",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1163",
+      "date": "20261231",
+      "band": "band_drsiw0_304",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1164",
+      "date": "20261231",
+      "band": "band_6u8lrj_94",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1165",
+      "date": "20261231",
+      "band": "band_maaxir_1",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1166",
+      "date": "20261231",
+      "band": "band_32tclr_12",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1167",
+      "date": "20261231",
+      "band": "ells",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1168",
+      "date": "20261231",
+      "band": "yappy",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
+      "id": "upcoming-row-1169",
+      "date": "20261231",
+      "band": "bardi",
+      "time": "20:00-00:30",
+      "name": "花蓮 2027 花蓮太平洋觀光節跨年演唱會",
+      "location": "花蓮市東大門廣場",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%93%AE%E5%B8%82%E6%9D%B1%E5%A4%A7%E9%96%80%E5%BB%A3%E5%A0%B4",
+      "note": "［免費］\n跨年演唱會卡司包含巫啟賢、阿布絲、5566、洪佩瑜、馬傑森、沒有才能、康士坦的變化球 KST、阿卡西檔案局、ELL&s、YAPPY、BARDI"
+    },
+    {
       "id": "upcoming-row-438",
       "date": "20270102",
       "band": "awkward",
@@ -38385,6 +38543,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "18264a87-0b34-49ad-89d5-f993c246a85a",
-  "updatedAt": "2026-12-04T08:48:43.290Z"
+  "revision": "2cf8152e-4010-4597-977f-83e5ca89a956",
+  "updatedAt": "2026-12-04T11:42:41.157Z"
 }
