@@ -810,6 +810,14 @@
       "eventCount": 5
     },
     {
+      "id": "band_drsiw0_75",
+      "name": "呂士軒",
+      "short": "呂士軒",
+      "color": "#8338ec",
+      "category": "個人",
+      "eventCount": 5
+    },
+    {
       "id": "band_drsiw0_82",
       "name": "八三夭",
       "short": "八三夭",
@@ -951,14 +959,6 @@
       "short": "芒果街老爸",
       "color": "#ef476f",
       "category": "樂團",
-      "eventCount": 4
-    },
-    {
-      "id": "band_drsiw0_75",
-      "name": "呂士軒",
-      "short": "呂士軒",
-      "color": "#8338ec",
-      "category": "個人",
       "eventCount": 4
     },
     {
@@ -1166,6 +1166,14 @@
       "name": "黃祝賢儒",
       "short": "黃祝賢儒",
       "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 4
+    },
+    {
+      "id": "kire",
+      "name": "KIRE 凱爾",
+      "short": "KIRE 凱爾",
+      "color": "#118ab2",
       "category": "個人",
       "eventCount": 4
     },
@@ -1802,14 +1810,6 @@
       "eventCount": 3
     },
     {
-      "id": "kire",
-      "name": "KIRE 凱爾",
-      "short": "KIRE 凱爾",
-      "color": "#118ab2",
-      "category": "個人",
-      "eventCount": 3
-    },
-    {
       "id": "band_drsiw0_256",
       "name": "卓文萱",
       "short": "卓文萱",
@@ -1910,6 +1910,14 @@
       "name": "李愛綺",
       "short": "李愛綺",
       "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 2
+    },
+    {
+      "id": "band_drsiw0_26",
+      "name": "陳芳語",
+      "short": "陳芳語",
+      "color": "#ffd166",
       "category": "個人",
       "eventCount": 2
     },
@@ -3150,14 +3158,6 @@
       "name": "李炳輝",
       "short": "李炳輝",
       "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 1
-    },
-    {
-      "id": "band_drsiw0_26",
-      "name": "陳芳語",
-      "short": "陳芳語",
-      "color": "#ffd166",
       "category": "個人",
       "eventCount": 1
     },
@@ -9774,6 +9774,14 @@
       "name": "Breaking Bad Crew",
       "short": "Br",
       "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "djdindin",
+      "name": "DJ DIN DIN",
+      "short": "DJ",
+      "color": "#8338ec",
       "category": "樂團",
       "eventCount": 1
     },
@@ -31872,6 +31880,46 @@
       "note": "［免費］\n包含 someshiit 山姆、Lizi 栗子、克里夫 Cliff、凹與山 Our Shame 等演出。|*babyMINT、babyMINT、團名 未訂(演出日期未定,暫列活動首日)"
     },
     {
+      "id": "upcoming-row-1155",
+      "date": "20261213",
+      "band": "djdindin",
+      "time": "15:50-16:50",
+      "name": "臺南 自然運動派對戶外音樂祭",
+      "location": "佳里體育公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
+    },
+    {
+      "id": "upcoming-row-1156",
+      "date": "20261213",
+      "band": "band_drsiw0_75",
+      "time": "17:00-18:10",
+      "name": "臺南 自然運動派對戶外音樂祭",
+      "location": "佳里體育公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
+    },
+    {
+      "id": "upcoming-row-1157",
+      "date": "20261213",
+      "band": "band_drsiw0_26",
+      "time": "17:00-18:10",
+      "name": "臺南 自然運動派對戶外音樂祭",
+      "location": "佳里體育公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
+    },
+    {
+      "id": "upcoming-row-1158",
+      "date": "20261213",
+      "band": "kire",
+      "time": "17:00-18:10",
+      "name": "臺南 自然運動派對戶外音樂祭",
+      "location": "佳里體育公園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
+      "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
+    },
+    {
       "id": "upcoming-row-85",
       "date": "20261215",
       "band": "papunband",
@@ -38337,6 +38385,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "6d1d6ac9-43f8-431d-a87f-2f97d19eee83",
-  "updatedAt": "2026-12-04T05:49:10.868Z"
+  "revision": "bed186d0-abfb-4051-94bf-7c7c9795aaa2",
+  "updatedAt": "2026-12-04T08:43:07.693Z"
 }
