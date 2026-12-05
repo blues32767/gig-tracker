@@ -2395,7 +2395,11 @@
         // ★ 開發者更新 index.html 時，只需修改此處的維護日期即可自動反映於頁尾 ★
         const MAINTAINED_DATE = '20261021';
         const GAS_URL = 'https://script.google.com/macros/s/AKfycbwR49SJXjZM55RzbhpQyDv39sVM2J91U8BSs7gKlATQihm_QC60HOHH6FQtiA4CvLJexg/exec';
-        const DATA_URL = './data.json';
+        const DATA_UPCOMING_URL = './data_upcoming.json';
+        const DATA_HISTORY_URL = './data_history.json';
+        const DATA_FALLBACK_URL = './data.json';
+        let historyLoaded = false;
+        let historyLoadingPromise = null;
         const TOP_PINNED_LIMIT = 6;
         const DEFAULT_GIG_MINUTES = 30;
 
@@ -3469,18 +3473,54 @@
             return enriched;
         }
 
+        async function ensureHistoryLoaded() {
+            if (historyLoaded) return;
+            if (historyLoadingPromise) return historyLoadingPromise;
+            historyLoadingPromise = (async () => {
+                try {
+                    const prevStatus = $('#status').innerText;
+                    $('#status').innerText = "載入歷史場次中...";
+                    const res = await fetch(`${DATA_HISTORY_URL}?v=${Date.now()}`, { cache: 'no-store' });
+                    if (!res.ok) throw Error('HTTP ' + res.status);
+                    const h = await res.json();
+                    data.events = h.events || [];
+                    data.songsMap = h.songsMap || {};
+                    historyLoaded = true;
+                    rawBands = enrichAndSortBands(data.bands || [], data.upcoming || [], data.events || []);
+                    renderFilters();
+                    $('#status').innerText = prevStatus;
+                } catch (err) {
+                    console.warn('載入歷史檔失敗:', err);
+                } finally {
+                    historyLoadingPromise = null;
+                }
+            })();
+            return historyLoadingPromise;
+        }
+
         async function load() {
             $('#status').innerText = "讀取中...";
             try {
-                const cacheBusterUrl = `${DATA_URL}?v=${new Date().getTime()}`;
-                const response = await fetch(cacheBusterUrl, { cache: 'no-store' });
-
+                let response = await fetch(`${DATA_UPCOMING_URL}?v=${Date.now()}`, { cache: 'no-store' });
+                let isLegacySingleFile = false;
+                if (!response.ok) {
+                    response = await fetch(`${DATA_FALLBACK_URL}?v=${Date.now()}`, { cache: 'no-store' });
+                    isLegacySingleFile = true;
+                }
                 if (!response.ok) throw Error('HTTP ' + response.status);
                 const d = await response.json();
-                data = d; storage.set('ting-data-v2', d);
+                data = {
+                    ...d,
+                    events: d.events || [],
+                    songsMap: d.songsMap || {}
+                };
+                if (isLegacySingleFile || (Array.isArray(d.events) && d.events.length > 0)) {
+                    historyLoaded = true;
+                }
+                storage.set('ting-data-v2', data);
                 $('#status').innerText = `已同步 (更新於 ${new Date(d.updatedAt || Date.now()).toLocaleTimeString()})`;
 
-                rawBands = enrichAndSortBands(d.bands || [], d.upcoming || [], d.events || []);
+                rawBands = enrichAndSortBands(data.bands || [], data.upcoming || [], data.events || []);
                 renderFilters();
                 render();
 
@@ -3750,7 +3790,7 @@
         }
 
         document.querySelectorAll('.nav-item').forEach(el => {
-            el.addEventListener('click', e => {
+            el.addEventListener('click', async e => {
                 document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active')); e.target.classList.add('active');
                 tab = e.target.dataset.tab; limit = 24;
 
@@ -3761,6 +3801,13 @@
                 const titles = { upcoming: '預告列表', calendar: '行事曆', events: '歷史場次（點「＋足跡」自動記錄雲端）', map: '台灣現場足跡版圖', footprints: '我的現場足跡與聽團時數' };
                 $('#tab-title').innerText = titles[tab];
                 $('#section-title-wrap').style.display = tab === 'calendar' ? 'none' : 'flex';
+
+                if ((tab === 'events' || tab === 'map' || tab === 'footprints') && !historyLoaded) {
+                    $('#content').style.display = 'block';
+                    $('#calendar-container').style.display = 'none';
+                    $('#content').innerHTML = '<div class="empty-state">⏳ 正在載入歷史場次資料庫...</div>';
+                    await ensureHistoryLoaded();
+                }
 
                 if (tab === 'calendar') {
                     $('#content').style.display = 'none'; $('#calendar-container').style.display = 'block';
