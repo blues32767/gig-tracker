@@ -31,13 +31,21 @@
       "short": "團名",
       "color": "#118ab2",
       "category": "樂團",
-      "eventCount": 23
+      "eventCount": 24
     },
     {
       "id": "AmazingShow",
       "name": "美秀集團",
       "short": "美秀集團",
       "color": "#e63946",
+      "category": "樂團",
+      "eventCount": 22
+    },
+    {
+      "id": "band_l0o0l9",
+      "name": "...",
+      "short": "...",
+      "color": "#ffd166",
       "category": "樂團",
       "eventCount": 22
     },
@@ -54,14 +62,6 @@
       "name": "傻子與白痴",
       "short": "傻白",
       "color": "#3a86ff",
-      "category": "樂團",
-      "eventCount": 21
-    },
-    {
-      "id": "band_l0o0l9",
-      "name": "...",
-      "short": "...",
-      "color": "#ffd166",
       "category": "樂團",
       "eventCount": 21
     },
@@ -35317,21 +35317,21 @@
       "id": "upcoming-row-385",
       "date": "20261231",
       "band": "band_drsiw0_145",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-386",
       "date": "20261231",
       "band": "band_drsiw0_25",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-387",
@@ -35547,21 +35547,21 @@
       "id": "upcoming-row-486",
       "date": "20261231",
       "band": "ozone",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-487",
       "date": "20261231",
       "band": "hur",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-500",
@@ -35877,31 +35877,31 @@
       "id": "upcoming-row-600",
       "date": "20261231",
       "band": "band_drsiw0_153",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-601",
       "date": "20261231",
       "band": "band_drsiw0_88",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-602",
       "date": "20261231",
       "band": "band_drsiw0_160",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-603",
@@ -35911,7 +35911,7 @@
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-614",
@@ -37307,31 +37307,31 @@
       "id": "upcoming-row-1094",
       "date": "20261231",
       "band": "trash",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-1095",
       "date": "20261231",
       "band": "band_drsiw0_77",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-1096",
       "date": "20261231",
       "band": "flow",
-      "time": "未公布",
+      "time": "19:00-01:00",
       "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
       "location": "高雄市前鎮區夢時代購物中心",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
-      "note": "［免費］\n卡司包含孫淑媚、許富凱、Ozone、HUR+、彭佳慧、畢書盡、閻奕格、TRASH、宇宙人、FLOW、主持為林葦妮、黃偉晉"
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-1097",
@@ -37542,6 +37542,26 @@
       "location": "台中水湳中央公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E4%B8%AD%E6%B0%B4%E6%B9%B3%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92",
       "note": "［免費］\n跨年活動卡司包含周湯豪、理想混蛋、美秀集團、冰球樂團、公館青少年、粗大Band、陳忻玥、ARKis、蔡亞露、DJ Double K、Breaking Bad Crew、Beacon Studio\n理想混蛋擔任開場演出"
+    },
+    {
+      "id": "upcoming-row-1118",
+      "date": "20261231",
+      "band": "band_6gp8um_61",
+      "time": "未公布",
+      "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
+      "location": "高雄市前鎮區夢時代購物中心",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
+    },
+    {
+      "id": "upcoming-row-1119",
+      "date": "20261231",
+      "band": "band_l0o0l9",
+      "time": "未公布",
+      "name": "高雄 雄嗨趴2027 雄嗨趴高雄跨年晚會 第三波",
+      "location": "高雄市前鎮區夢時代購物中心",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%89%8D%E9%8E%AE%E5%8D%80%E5%A4%A2%E6%99%82%E4%BB%A3%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83",
+      "note": "［免費］\n包含宇宙人、TRASH、FLOW、孫淑媚、許富凱、彭佳慧、畢書盡、閻奕格、Ozone、HUR+及主持人黃偉晉、木木林葦妮。"
     },
     {
       "id": "upcoming-row-395",
@@ -38669,6 +38689,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "c561ccef-ed9d-4d50-bd9e-ae7ae0653436",
-  "updatedAt": "2026-12-05T00:16:08.718Z"
+  "revision": "95876c38-9875-43c3-85a4-c93f1023566c",
+  "updatedAt": "2026-12-05T04:20:56.726Z"
 }
