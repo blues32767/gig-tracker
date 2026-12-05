@@ -31329,7 +31329,7 @@
       "band": "djdindin",
       "time": "15:50-16:50",
       "name": "臺南 自然運動派對戶外音樂祭",
-      "location": "佳里體育公園",
+      "location": "臺南市佳里體育公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
       "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
     },
@@ -31339,7 +31339,7 @@
       "band": "band_drsiw0_75",
       "time": "17:00-18:10",
       "name": "臺南 自然運動派對戶外音樂祭",
-      "location": "佳里體育公園",
+      "location": "臺南市佳里體育公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
       "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
     },
@@ -31349,7 +31349,7 @@
       "band": "band_drsiw0_26",
       "time": "17:00-18:10",
       "name": "臺南 自然運動派對戶外音樂祭",
-      "location": "佳里體育公園",
+      "location": "臺南市佳里體育公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
       "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
     },
@@ -31359,7 +31359,7 @@
       "band": "kire",
       "time": "17:00-18:10",
       "name": "臺南 自然運動派對戶外音樂祭",
-      "location": "佳里體育公園",
+      "location": "臺南市佳里體育公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
       "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
     },
@@ -38189,6 +38189,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "cba7c696-e1a1-49a5-9781-b93c8386f264",
-  "updatedAt": "2026-12-05T04:23:16.322Z"
+  "revision": "d8af2afb-f669-4aef-94af-096b465cf7fe",
+  "updatedAt": "2026-12-05T04:25:04.385Z"
 }
