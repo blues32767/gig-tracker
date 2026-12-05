@@ -2309,7 +2309,7 @@
 
                 <!-- 搜尋框（最右邊附帶 X 快速清空按鈕） -->
                 <div class="am-search-wrap search-input-box">
-                    <input type="search" id="am-search" class="am-search-input" placeholder="🔍 點此輸入藝人名稱、簡稱或英文搜尋...">
+                    <input type="search" id="am-search" class="am-search-input" placeholder="🔍 點此輸入藝人名稱或英文搜尋...">
                     <button type="button" id="am-search-clear-btn" class="input-clear-btn" onclick="clearModalSearch()"
                         aria-label="清空藝人搜尋">✕</button>
                 </div>
@@ -3174,11 +3174,7 @@
         function bandInfo(rawId) {
             const id = resolveCanonicalBandId(rawId);
             if (BANDS_MAP[id]) return BANDS_MAP[id];
-            let shortName = id;
-            if (id.length > 2) {
-                shortName = /^[a-zA-Z0-9_-]+$/.test(id) ? id.charAt(0).toUpperCase() : id.substring(0, 2);
-            }
-            return { name: id, short: shortName, color: 'var(--text-main)', class: 'b-default', category: '樂團', totalCount: 0, sortRank: 9999 };
+            return { name: id, color: 'var(--text-main)', class: 'b-default', category: '樂團', totalCount: 0, sortRank: 9999 };
         }
 
         function safeUrl(u) { try { const x = new URL(u); return x.protocol === 'https:' ? x.href : '' } catch { return '' } }
@@ -3423,7 +3419,6 @@
             enriched.forEach((b, rankIdx) => {
                 BANDS_MAP[b.id] = {
                     name: b.name,
-                    short: b.short,
                     color: b.color,
                     category: b.category,
                     upcomingCount: b.upcomingCount,
@@ -3714,7 +3709,7 @@
             const filtered = rawBands.filter(b => {
                 if (modalCategory !== 'all' && b.category !== modalCategory) return false;
                 if (modalSearchQuery) {
-                    const hay = `${b.name} ${b.short} ${b.id} ${b.category}`.toLowerCase();
+                    const hay = `${b.name} ${b.id} ${b.category}`.toLowerCase();
                     const hayNorm = normBandCompareKey(hay);
                     return hay.includes(modalSearchQuery) || (qNorm && hayNorm.includes(qNorm));
                 }
@@ -3882,14 +3877,14 @@
 
             const bandsHtml = sortedBands.map(b => {
                 const isPicked = isCustomFilter && activeSet.has(b.id);
-                return `<span class="band-tag ${bandInfo(b.id).class} ${isPicked ? 'is-picked' : ''}" title="${esc(bandInfo(b.id).name)} (${esc(bandInfo(b.id).category)})">${isPicked ? '★ ' : ''}${esc(bandInfo(b.id).short)}</span>`;
+                return `<span class="band-tag ${bandInfo(b.id).class} ${isPicked ? 'is-picked' : ''}" title="${esc(bandInfo(b.id).name)} (${esc(bandInfo(b.id).category)})">${isPicked ? '★ ' : ''}${esc(bandInfo(b.id).name)}</span>`;
             }).join('');
 
             let combinedNotes = [];
             sortedBands.forEach(b => {
                 if (b.time && b.time !== '未定' && b.time !== '未公布') {
                     const isPicked = isCustomFilter && activeSet.has(b.id);
-                    combinedNotes.push(`${isPicked ? '★ ' : ''}[${bandInfo(b.id).short}] 時間：${b.time} (${b.durationMins || 30}分)`);
+                    combinedNotes.push(`${isPicked ? '★ ' : ''}[${bandInfo(b.id).name}] 時間：${b.time} (${b.durationMins || 30}分)`);
                 }
             });
             combinedNotes = combinedNotes.concat(g.notes);
@@ -4327,7 +4322,7 @@
                     const bTags = sortedB.slice(0, 8).map(b => {
                         const bi = bandInfo(b.id);
                         const isP = isCustomFilter && activeSet.has(b.id);
-                        return `<span class="band-tag ${bi.class} ${isP ? 'is-picked' : ''}" style="font-size:10px;padding:1px 6px;">${isP ? '★ ' : ''}${esc(bi.short)}</span>`;
+                        return `<span class="band-tag ${bi.class} ${isP ? 'is-picked' : ''}" style="font-size:10px;padding:1px 6px;">${isP ? '★ ' : ''}${esc(bi.name)}</span>`;
                     }).join('') + (sortedB.length > 8 ? `<span style="font-size:10px;font-weight:800;color:var(--text-secondary);">+${sortedB.length - 8}組</span>` : '');
 
                     return `
@@ -4490,7 +4485,7 @@
                         .slice(0, 8);
                     let badgeText = `${g.bands.length}組`;
                     if (isCustomFilter) {
-                        const pickedNames = g.bands.filter(b => activeSet.has(b.id)).map(b => bandInfo(b.id).short);
+                        const pickedNames = g.bands.filter(b => activeSet.has(b.id)).map(b => bandInfo(b.id).name);
                         if (pickedNames.length > 0) {
                             badgeText = '★' + pickedNames.slice(0, 2).join('/') + (pickedNames.length > 2 ? `+${pickedNames.length - 2}` : '');
                         }
@@ -4540,7 +4535,7 @@
                         const locPrefix = (g.location || '').substring(0, 2) || '未定';
                         const statusPrefix = isPostponed ? '⚠️' : (isDayTba ? '🗓️' : '');
                         calEvents.push({
-                            title: `${statusPrefix}${locPrefix}\n[${bi.short}]`,
+                            title: `${statusPrefix}${locPrefix}\n[${bi.name}]`,
                             start: isoDate,
                             backgroundColor: isPostponed ? '#ffb703' : bi.color,
                             borderColor: isPostponed ? '#111111' : bi.color,
