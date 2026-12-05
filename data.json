@@ -7,7 +7,7 @@
       "short": "芒果醬",
       "color": "#ff6600",
       "category": "樂團",
-      "eventCount": 66
+      "eventCount": 67
     },
     {
       "id": "gongguan",
@@ -15,7 +15,7 @@
       "short": "公館青少年",
       "color": "#2a9d8f",
       "category": "樂團",
-      "eventCount": 37
+      "eventCount": 38
     },
     {
       "id": "papunband",
@@ -370,6 +370,14 @@
       "eventCount": 8
     },
     {
+      "id": "psco",
+      "name": "P!SCO",
+      "short": "P!SCO",
+      "color": "#fb5607",
+      "category": "樂團",
+      "eventCount": 8
+    },
+    {
       "id": "sinby",
       "name": "欣菲 Sinby",
       "short": "欣菲",
@@ -455,14 +463,6 @@
       "short": "羅文裕",
       "color": "#118ab2",
       "category": "個人",
-      "eventCount": 7
-    },
-    {
-      "id": "psco",
-      "name": "P!SCO",
-      "short": "P!SCO",
-      "color": "#fb5607",
-      "category": "樂團",
       "eventCount": 7
     },
     {
@@ -1386,6 +1386,14 @@
       "eventCount": 3
     },
     {
+      "id": "arootfeat",
+      "name": "A_Root 同根生 feat. 蔡家蓁",
+      "short": "A_Root 同根生 feat. 蔡家蓁",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 3
+    },
+    {
       "id": "band_6gp8um_29",
       "name": "小魏",
       "short": "小魏",
@@ -1447,6 +1455,46 @@
       "short": "Lane 140.",
       "color": "#118ab2",
       "category": "樂團",
+      "eventCount": 3
+    },
+    {
+      "id": "gary",
+      "name": "洪紹欽 Gary",
+      "short": "洪紹欽 Gary",
+      "color": "#00b4d8",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "aoi",
+      "name": "青虫aoi",
+      "short": "青虫aoi",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 3
+    },
+    {
+      "id": "band_drsiw0_107",
+      "name": "陳以恆",
+      "short": "陳以恆",
+      "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 3
+    },
+    {
+      "id": "band_6u8lrj_29",
+      "name": "海洋家族",
+      "short": "海洋家族",
+      "color": "#118ab2",
+      "category": "團體",
+      "eventCount": 3
+    },
+    {
+      "id": "zoomie",
+      "name": "柔米 Zoomie",
+      "short": "柔米 Zoomie",
+      "color": "#3a86ff",
+      "category": "個人",
       "eventCount": 3
     },
     {
@@ -1986,14 +2034,6 @@
       "eventCount": 2
     },
     {
-      "id": "arootfeat",
-      "name": "A_Root 同根生 feat. 蔡家蓁",
-      "short": "A_Root 同根生 feat. 蔡家蓁",
-      "color": "#ffd166",
-      "category": "樂團",
-      "eventCount": 2
-    },
-    {
       "id": "band_drsiw0_89",
       "name": "楊淨宇",
       "short": "楊淨宇",
@@ -2058,42 +2098,10 @@
       "eventCount": 2
     },
     {
-      "id": "gary",
-      "name": "洪紹欽 Gary",
-      "short": "洪紹欽 Gary",
-      "color": "#00b4d8",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "aoi",
-      "name": "青虫aoi",
-      "short": "青虫aoi",
-      "color": "#ffd166",
-      "category": "樂團",
-      "eventCount": 2
-    },
-    {
-      "id": "band_drsiw0_107",
-      "name": "陳以恆",
-      "short": "陳以恆",
-      "color": "#06d6a0",
-      "category": "個人",
-      "eventCount": 2
-    },
-    {
-      "id": "band_6u8lrj_29",
-      "name": "海洋家族",
-      "short": "海洋家族",
-      "color": "#118ab2",
-      "category": "團體",
-      "eventCount": 2
-    },
-    {
-      "id": "zoomie",
-      "name": "柔米 Zoomie",
-      "short": "柔米 Zoomie",
-      "color": "#3a86ff",
+      "id": "cjmit",
+      "name": "CJ Mit",
+      "short": "CJ Mit",
+      "color": "#8338ec",
       "category": "個人",
       "eventCount": 2
     },
@@ -4178,10 +4186,42 @@
       "eventCount": 1
     },
     {
-      "id": "cjmit",
-      "name": "CJ Mit",
-      "short": "CJ Mit",
-      "color": "#8338ec",
+      "id": "band_6gp8um_33",
+      "name": "雷仔",
+      "short": "雷仔",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6gp8um_34",
+      "name": "倚瑄",
+      "short": "倚瑄",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "arase",
+      "name": "Arase阿拉斯",
+      "short": "Arase阿拉斯",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "achau",
+      "name": "阿超 achau",
+      "short": "阿超 achau",
+      "color": "#fb5607",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_drsiw0_108",
+      "name": "李拾壹",
+      "short": "李拾壹",
+      "color": "#00b4d8",
       "category": "個人",
       "eventCount": 1
     },
@@ -6682,6 +6722,22 @@
       "eventCount": 1
     },
     {
+      "id": "andr",
+      "name": "Andr",
+      "short": "Andr",
+      "color": "#ff006e",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_jdej5c",
+      "name": "楊舒雅(饒舌工作坊)",
+      "short": "楊舒雅(饒舌工作坊)",
+      "color": "#fb5607",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
       "id": "band_iywgsu",
       "name": "DJ 妖嬌",
       "short": "DJ 妖嬌",
@@ -7158,6 +7214,54 @@
       "name": "DJ Jemp",
       "short": "DJ Jemp",
       "color": "#ff006e",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_32tclr_7",
+      "name": "女民活動中心",
+      "short": "女民活動中心",
+      "color": "#fb5607",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "djkenta",
+      "name": "DJ Kenta",
+      "short": "DJ Kenta",
+      "color": "#3a86ff",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_6u8lrj_63",
+      "name": "射後不理",
+      "short": "射後不理",
+      "color": "#2ec4b6",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_lfawlv_2",
+      "name": "DJ 呱呱樂",
+      "short": "DJ 呱呱樂",
+      "color": "#ef476f",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_ule9we",
+      "name": "宮5事3",
+      "short": "宮5事3",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "djtoiletalie",
+      "name": "DJ Toilet Alien",
+      "short": "DJ Toilet Alien",
+      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 1
     },
@@ -8358,6 +8462,46 @@
       "name": "WOODO",
       "short": "WOODO",
       "color": "#3a86ff",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "djsoniacalic",
+      "name": "DJ Sonia Calico",
+      "short": "DJ Sonia Calico",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "djforrest",
+      "name": "DJ Forrest",
+      "short": "DJ Forrest",
+      "color": "#2ec4b6",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "dj2ongya0",
+      "name": "DJ 2ongya0",
+      "short": "DJ 2ongya0",
+      "color": "#ef476f",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "weiwei",
+      "name": "薇薇 Weiwei",
+      "short": "薇薇 Weiwei",
+      "color": "#ffd166",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_qqiyec_38",
+      "name": "爺奶萬萬說",
+      "short": "爺奶萬萬說",
+      "color": "#118ab2",
       "category": "樂團",
       "eventCount": 1
     },
@@ -9674,6 +9818,86 @@
       "eventCount": 1
     },
     {
+      "id": "djneiljpop",
+      "name": "DJ Neil J Pop",
+      "short": "DJ",
+      "color": "#00b4d8",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_x5l0o3",
+      "name": "台大嘻研社 美少女戰士",
+      "short": "台大",
+      "color": "#2ec4b6",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "djneilkpopgo",
+      "name": "DJ Neil K pop Gogoboy Show",
+      "short": "DJ",
+      "color": "#ef476f",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_poaxme",
+      "name": "深夜熱線 台灣同志諮詢熱線協會",
+      "short": "深夜",
+      "color": "#ffd166",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_lfawlv_3",
+      "name": "DJ 高小糕",
+      "short": "DJ",
+      "color": "#06d6a0",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_jc2coh",
+      "name": "晨間瑜伽.高小糕",
+      "short": "晨間",
+      "color": "#118ab2",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "band_qywscn",
+      "name": "頌缽 聲音療癒.翎",
+      "short": "頌缽",
+      "color": "#8338ec",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "kpoplucky",
+      "name": "K-Pop 教學.Lucky",
+      "short": "K-",
+      "color": "#ff006e",
+      "category": "個人",
+      "eventCount": 1
+    },
+    {
+      "id": "band_aqfgty",
+      "name": "不正經桌球大賽.腦內派隊企劃社",
+      "short": "不正",
+      "color": "#fb5607",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
+      "id": "jiejiebooks",
+      "name": "獨立書店講座 街階書店 JieJie Books",
+      "short": "獨立",
+      "color": "#3a86ff",
+      "category": "樂團",
+      "eventCount": 1
+    },
+    {
       "id": "laniyaro",
       "name": "馬太鞍部落青年 Laniyaro’",
       "short": "馬太鞍部落青年 Laniyaro’",
@@ -9711,46 +9935,6 @@
       "short": "鳳鳴齋國樂團&法比",
       "color": "#ef476f",
       "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "band_6gp8um_33",
-      "name": "雷仔",
-      "short": "雷仔",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "band_6gp8um_34",
-      "name": "倚瑄",
-      "short": "倚瑄",
-      "color": "#ef476f",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "arase",
-      "name": "Arase阿拉斯",
-      "short": "Arase阿拉斯",
-      "color": "#ff006e",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "achau",
-      "name": "阿超 achau",
-      "short": "阿超 achau",
-      "color": "#fb5607",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "band_drsiw0_108",
-      "name": "李拾壹",
-      "short": "李拾壹",
-      "color": "#00b4d8",
-      "category": "個人",
       "eventCount": 0
     },
     {
@@ -9842,22 +10026,6 @@
       "eventCount": 0
     },
     {
-      "id": "andr",
-      "name": "Andr",
-      "short": "Andr",
-      "color": "#ff006e",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "band_jdej5c",
-      "name": "楊舒雅(饒舌工作坊)",
-      "short": "楊舒雅(饒舌工作坊)",
-      "color": "#fb5607",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
       "id": "band_beto9z",
       "name": "台大嘻研~美少女戰士",
       "short": "台大嘻研~美少女戰士",
@@ -9874,58 +10042,10 @@
       "eventCount": 0
     },
     {
-      "id": "band_32tclr_7",
-      "name": "女民活動中心",
-      "short": "女民活動中心",
-      "color": "#fb5607",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "djkenta",
-      "name": "DJ Kenta",
-      "short": "DJ Kenta",
-      "color": "#3a86ff",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
       "id": "djlai",
       "name": "DJ Lai",
       "short": "DJ Lai",
       "color": "#00b4d8",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "band_6u8lrj_63",
-      "name": "射後不理",
-      "short": "射後不理",
-      "color": "#2ec4b6",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "band_lfawlv_2",
-      "name": "DJ 呱呱樂",
-      "short": "DJ 呱呱樂",
-      "color": "#ef476f",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "band_ule9we",
-      "name": "宮5事3",
-      "short": "宮5事3",
-      "color": "#ffd166",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
-      "id": "djtoiletalie",
-      "name": "DJ Toilet Alien",
-      "short": "DJ Toilet Alien",
-      "color": "#06d6a0",
       "category": "樂團",
       "eventCount": 0
     },
@@ -10098,50 +10218,10 @@
       "eventCount": 0
     },
     {
-      "id": "djsoniacalic",
-      "name": "DJ Sonia Calico",
-      "short": "DJ Sonia Calico",
-      "color": "#00b4d8",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "djforrest",
-      "name": "DJ Forrest",
-      "short": "DJ Forrest",
-      "color": "#2ec4b6",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "dj2ongya0",
-      "name": "DJ 2ongya0",
-      "short": "DJ 2ongya0",
-      "color": "#ef476f",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "weiwei",
-      "name": "薇薇 Weiwei",
-      "short": "薇薇 Weiwei",
-      "color": "#ffd166",
-      "category": "個人",
-      "eventCount": 0
-    },
-    {
       "id": "band_maaxir_17",
       "name": "你的臣妾好瑋屈",
       "short": "你的臣妾好瑋屈",
       "color": "#06d6a0",
-      "category": "樂團",
-      "eventCount": 0
-    },
-    {
-      "id": "band_qqiyec_38",
-      "name": "爺奶萬萬說",
-      "short": "爺奶萬萬說",
-      "color": "#118ab2",
       "category": "樂團",
       "eventCount": 0
     }
@@ -30594,6 +30674,216 @@
       "note": "［免費］\n靜宜大學70週年校慶演唱會,卡司包含八三夭、高爾宣、席子淇、畢書盡、林芯儀、派偉俊、黃祝賢儒、大芭比 安苡葳、E1and、DJ SAM3PAY。"
     },
     {
+      "id": "upcoming-row-1071",
+      "date": "20261212",
+      "band": "psco",
+      "time": "12:00-12:40",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1072",
+      "date": "20261212",
+      "band": "band_6gp8um_33",
+      "time": "12:40-14:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1073",
+      "date": "20261212",
+      "band": "band_6gp8um_34",
+      "time": "12:50-13:50",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1074",
+      "date": "20261212",
+      "band": "gary",
+      "time": "14:00-14:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1075",
+      "date": "20261212",
+      "band": "achau",
+      "time": "14:30-15:10",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1076",
+      "date": "20261212",
+      "band": "band_qqiyec_38",
+      "time": "14:30-15:10",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1077",
+      "date": "20261212",
+      "band": "arase",
+      "time": "15:20-16:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1078",
+      "date": "20261212",
+      "band": "band_jdej5c",
+      "time": "15:30-16:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1079",
+      "date": "20261212",
+      "band": "djneiljpop",
+      "time": "16:00-17:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1080",
+      "date": "20261212",
+      "band": "band_x5l0o3",
+      "time": "17:00-17:40",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1081",
+      "date": "20261212",
+      "band": "arootfeat",
+      "time": "17:20-18:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1082",
+      "date": "20261212",
+      "band": "band_6u8lrj_29",
+      "time": "18:10-18:30",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1083",
+      "date": "20261212",
+      "band": "band_32tclr_7",
+      "time": "18:20-19:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1084",
+      "date": "20261212",
+      "band": "cjmit",
+      "time": "18:40-19:10",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1085",
+      "date": "20261212",
+      "band": "band_6u8lrj_63",
+      "time": "19:20-20:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1086",
+      "date": "20261212",
+      "band": "djtoiletalie",
+      "time": "19:30-21:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1087",
+      "date": "20261212",
+      "band": "mango",
+      "time": "20:30-21:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1088",
+      "date": "20261212",
+      "band": "weiwei",
+      "time": "21:05-21:25",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1089",
+      "date": "20261212",
+      "band": "band_lfawlv_2",
+      "time": "21:30-23:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1090",
+      "date": "20261212",
+      "band": "band_ule9we",
+      "time": "22:20-23:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1091",
+      "date": "20261212",
+      "band": "djneilkpopgo",
+      "time": "22:40-24:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
       "id": "upcoming-row-39",
       "date": "20261213",
       "band": "band_drsiw0_58",
@@ -31372,6 +31662,176 @@
       "location": "臺南市佳里體育公園",
       "mapLink": "https://www.google.com/maps/search/?api=1&query=%E4%BD%B3%E9%87%8C%E9%AB%94%E8%82%B2%E5%85%AC%E5%9C%92",
       "note": "［免費］\n戶外音樂祭,卡司包含DJ DIN DIN、呂士軒、陳芳語、KIRE,主持人為嘻小瓜。"
+    },
+    {
+      "id": "upcoming-row-1092",
+      "date": "20261213",
+      "band": "band_poaxme",
+      "time": "00:00-00:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1093",
+      "date": "20261213",
+      "band": "djsoniacalic",
+      "time": "00:00-02:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1094",
+      "date": "20261213",
+      "band": "dj2ongya0",
+      "time": "02:00-04:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1095",
+      "date": "20261213",
+      "band": "djkenta",
+      "time": "04:00-06:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1096",
+      "date": "20261213",
+      "band": "djforrest",
+      "time": "05:30-07:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1097",
+      "date": "20261213",
+      "band": "band_lfawlv_3",
+      "time": "07:00-08:30",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1098",
+      "date": "20261213",
+      "band": "band_jc2coh",
+      "time": "08:30-09:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1099",
+      "date": "20261213",
+      "band": "band_qywscn",
+      "time": "09:10-09:50",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1100",
+      "date": "20261213",
+      "band": "kpoplucky",
+      "time": "10:00-10:40",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1101",
+      "date": "20261213",
+      "band": "band_aqfgty",
+      "time": "10:30-11:10",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1102",
+      "date": "20261213",
+      "band": "band_drsiw0_107",
+      "time": "11:20-12:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1103",
+      "date": "20261213",
+      "band": "band_drsiw0_108",
+      "time": "12:10-12:50",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1104",
+      "date": "20261213",
+      "band": "jiejiebooks",
+      "time": "12:10-12:50",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1105",
+      "date": "20261213",
+      "band": "andr",
+      "time": "13:00-13:30",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1106",
+      "date": "20261213",
+      "band": "aoi",
+      "time": "13:40-14:20",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1107",
+      "date": "20261213",
+      "band": "zoomie",
+      "time": "14:30-15:10",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
+    },
+    {
+      "id": "upcoming-row-1108",
+      "date": "20261213",
+      "band": "gongguan",
+      "time": "15:20-16:00",
+      "name": "苗栗 2026 CRAB PLAY 蟹逅小聚場",
+      "location": "苗栗藍鵲渡假莊園",
+      "mapLink": "https://www.google.com/maps/search/?api=1&query=%E8%8B%97%E6%A0%97%E8%97%8D%E9%B5%B2%E6%B8%A1%E5%81%87%E8%8E%8A%E5%9C%92",
+      "note": "［售票］\n包含P!SCO、雷仔、阿超、芒果醬、DJ 呱呱樂等演出。\n包含DJ Sonia Calico、DJ Kenta、公館青少年等演出。\n來源：https://www.instagram.com/p/Dgg3Z7yESu6/?dmpr=NTc4MTIwNjQ2YQ=="
     },
     {
       "id": "upcoming-row-42",
@@ -38199,6 +38659,6 @@
     }
   },
   "schemaVersion": 2,
-  "revision": "53f9844b-d015-4497-87fa-03b1df80f976",
-  "updatedAt": "2026-12-05T04:28:13.761Z"
+  "revision": "308663cc-96ba-4f71-bff5-4071a0114353",
+  "updatedAt": "2026-12-05T04:42:17.221Z"
 }
