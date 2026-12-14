@@ -16,7 +16,7 @@
     <link rel="icon"
         href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111111'/><path d='M7 9 C7 6.5 9 5 16 5 C23 5 25 6.5 25 9 C25 15 19 23 16 27 C13 23 7 15 7 9 Z' fill='%23ffffff'/><polygon points='13,11 20,15 13,19' fill='%23111111'/></svg>">
     <title>聽團網 — 下一場，在現場見。</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&family=STIX+Two+Text:wght@600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.3/main.min.css" rel="stylesheet">
     <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet">
     <style>
@@ -2156,6 +2156,807 @@
             pointer-events: none;
             z-index: 2;
         }
+
+        /* =====================================================================
+           DESIGN_SPEC.md — Editorial Paper (Light) & Livehouse Dark (Dark)
+           ===================================================================== */
+        :root {
+            --bg-main: #F6F5F0;
+            --bg-card: #FFFFFF;
+            --bg-subtle: #F2F1EC;
+            --bg-container: #ECEAE3;
+            --bg-container-high: #E5E2DC;
+            --text-main: #141414;
+            --text-secondary: #5E5F5B;
+            --border: #E2DFD7;
+            --border-strong: #777773;
+            --accent: #EAD8B1;
+            --accent-text: #141414;
+            --amber: #B86B11;
+            --amber-soft: #FAF3E6;
+            --cyan-fest: #2E6F7E;
+            --cyan-soft: #EDF5F7;
+            --coral-resched: #B84A39;
+            --radius-bar: 0px;
+            --radius-sm: 2px;
+            --radius-card: 4px;
+            --t-fast: 150ms ease-out;
+        }
+
+        html.dark {
+            --bg-main: #121214;
+            --bg-card: #18181C;
+            --bg-subtle: #161619;
+            --bg-container: #202026;
+            --bg-container-high: #27272D;
+            --text-main: #F4F4F5;
+            --text-secondary: #A1A1AA;
+            --border: #27272D;
+            --border-strong: #52525B;
+            --accent: #E6CB94;
+            --accent-text: #121214;
+            --amber: #E6CB94;
+            --amber-soft: #2A2316;
+            --cyan-fest: #9AD6D3;
+            --cyan-soft: #172729;
+            --coral-resched: #F4B8B3;
+        }
+
+        * {
+            font-family: 'Commissioner', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+            letter-spacing: 0;
+        }
+
+        body {
+            background: var(--bg-main);
+            color: var(--text-main);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hero-grid {
+            display: none !important;
+        }
+
+        /* Header / Navigation */
+        nav {
+            top: 0;
+            left: 0;
+            right: 0;
+            max-width: 100%;
+            border: none;
+            border-bottom: 1px solid var(--border);
+            box-shadow: none;
+            border-radius: 0;
+            background: var(--bg-main);
+            padding: 0.5rem 1rem;
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                height: 60px;
+                padding: 0 24px;
+            }
+            body {
+                padding-top: 76px;
+            }
+        }
+
+        .nav-brand {
+            font-family: 'Commissioner', 'Noto Sans TC', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            text-transform: none;
+        }
+
+        .nav-links {
+            border-top: 1px solid var(--border);
+            gap: 4px;
+            padding-top: 6px;
+        }
+
+        @media (min-width: 768px) {
+            .nav-links {
+                border-top: none;
+                padding-top: 0;
+                gap: 6px;
+            }
+        }
+
+        .nav-item {
+            border: 1px solid transparent;
+            border-radius: var(--radius-sm);
+            background: transparent;
+            color: var(--text-secondary);
+            font-weight: 500;
+            font-size: 13px;
+            padding: 5px 10px;
+            box-shadow: none !important;
+            transition: color var(--t-fast), background var(--t-fast), border-color var(--t-fast);
+        }
+
+        .nav-item:hover {
+            background: var(--bg-subtle);
+            color: var(--text-main);
+        }
+
+        .nav-item.active {
+            background: var(--text-main);
+            color: var(--bg-main);
+            border-color: var(--text-main);
+            transform: none;
+            box-shadow: none !important;
+            font-weight: 600;
+        }
+
+        .theme-btn,
+        .user-nav-btn {
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm) !important;
+            background: var(--bg-card);
+            color: var(--text-main);
+            box-shadow: none !important;
+            font-size: 12px;
+            font-weight: 500;
+            padding: 4px 10px;
+            transition: border-color var(--t-fast), background var(--t-fast);
+        }
+
+        .theme-btn:hover,
+        .user-nav-btn:hover {
+            border-color: var(--border-strong);
+        }
+
+        .theme-btn:active,
+        .user-nav-btn:active {
+            transform: none;
+        }
+
+        .user-nav-btn.logged-in {
+            background: var(--bg-container);
+            color: var(--text-main);
+            border-color: var(--border-strong);
+        }
+
+        /* Filter bar, search, and followed-only toggle */
+        .filter-section {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            padding: 12px 14px;
+            box-shadow: none;
+        }
+
+        .filter-btn {
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            background: var(--bg-card) !important;
+            color: var(--text-secondary) !important;
+            box-shadow: none !important;
+            font-weight: 500 !important;
+            font-size: 12.5px !important;
+            transition: border-color var(--t-fast), background var(--t-fast), color var(--t-fast) !important;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--border-strong) !important;
+            color: var(--text-main) !important;
+            transform: none !important;
+        }
+
+        .filter-btn.active {
+            background: var(--text-main) !important;
+            color: var(--bg-main) !important;
+            border-color: var(--text-main) !important;
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        .search-toolbar-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .search-toolbar-row .search-input-box {
+            flex: 1 1 220px;
+            min-width: 0;
+        }
+
+        .search-input {
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            background: var(--bg-card) !important;
+            color: var(--text-main) !important;
+            box-shadow: none !important;
+            font-size: 13.5px !important;
+            font-weight: 400 !important;
+        }
+
+        .search-input:focus {
+            border-color: var(--text-main) !important;
+            box-shadow: none !important;
+            outline: none;
+        }
+
+        .followed-only-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 11px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            background: var(--bg-card);
+            color: var(--text-main);
+            font-size: 12.5px;
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: border-color var(--t-fast), background var(--t-fast);
+        }
+
+        .followed-only-toggle:hover {
+            border-color: var(--border-strong);
+        }
+
+        .followed-only-toggle .fot-track {
+            width: 28px;
+            height: 14px;
+            border-radius: var(--radius-bar);
+            background: var(--border);
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+            transition: background var(--t-fast);
+        }
+
+        .followed-only-toggle .fot-knob {
+            width: 10px;
+            height: 10px;
+            border-radius: var(--radius-bar);
+            background: var(--bg-card);
+            transition: transform var(--t-fast);
+        }
+
+        .followed-only-toggle[aria-pressed="true"] {
+            border-color: var(--text-main);
+            background: var(--bg-subtle);
+        }
+
+        .followed-only-toggle[aria-pressed="true"] .fot-track {
+            background: var(--text-main);
+        }
+
+        .followed-only-toggle[aria-pressed="true"] .fot-knob {
+            transform: translateX(14px);
+        }
+
+        .section-title {
+            border-bottom: 1px solid var(--border) !important;
+            padding-bottom: 10px;
+        }
+
+        #tab-title {
+            font-family: 'STIX Two Text', 'Noto Sans TC', serif;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        #result-count {
+            font-family: 'Source Code Pro', monospace !important;
+            font-variant-numeric: tabular-nums;
+            border-radius: var(--radius-sm) !important;
+            background: var(--bg-container) !important;
+            color: var(--text-main) !important;
+            border: 1px solid var(--border) !important;
+            box-shadow: none !important;
+            font-size: 12px !important;
+            font-weight: 500 !important;
+            padding: 3px 9px !important;
+        }
+
+        /* Editorial Event Card */
+        .compact-card {
+            background: var(--bg-card) !important;
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-card) !important;
+            box-shadow: none !important;
+            overflow: hidden;
+            display: flex !important;
+            flex-direction: column !important;
+            padding: 0 !important;
+            gap: 0 !important;
+            transition: border-color var(--t-fast), background var(--t-fast);
+        }
+
+        .compact-card:hover {
+            border-color: var(--border-strong) !important;
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        .compact-card.is-postponed-card {
+            border-style: dashed !important;
+            border-color: var(--amber) !important;
+            background: var(--bg-card) !important;
+        }
+
+        .compact-card.is-day-tba-card {
+            border-color: var(--cyan-fest) !important;
+            background: var(--bg-card) !important;
+        }
+
+        .cc-multi-bar {
+            height: 4px;
+            width: 100%;
+            display: flex;
+            border-radius: var(--radius-bar);
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .cc-multi-bar > span {
+            flex: 1 1 0;
+            height: 100%;
+        }
+
+        .cc-card-body {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 14px 16px;
+            width: 100%;
+        }
+
+        .cc-date {
+            background: var(--bg-subtle) !important;
+            color: var(--text-main) !important;
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+            padding: 7px 4px !important;
+        }
+
+        .cc-date .m,
+        .cc-date .day {
+            color: var(--text-secondary);
+            font-weight: 500;
+            font-size: 11px;
+        }
+
+        .cc-date .d {
+            font-family: 'STIX Two Text', 'Noto Sans TC', serif;
+            font-variant-numeric: tabular-nums;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .cc-date.postponed-badge {
+            background: var(--amber-soft) !important;
+            border-color: var(--amber) !important;
+            color: var(--text-main) !important;
+        }
+
+        .cc-date.day-tba-badge {
+            background: var(--cyan-soft) !important;
+            border: 1px solid var(--cyan-fest) !important;
+            box-shadow: none !important;
+        }
+
+        .cc-date.day-tba-badge .day {
+            background: var(--cyan-fest);
+            color: var(--bg-main);
+            border-radius: var(--radius-sm);
+            padding: 1px 4px;
+            font-size: 9.5px;
+            font-weight: 600;
+        }
+
+        .cc-title {
+            font-family: 'Commissioner', 'Noto Sans TC', sans-serif;
+            font-size: 15.5px !important;
+            font-weight: 600 !important;
+            line-height: 1.4;
+            color: var(--text-main);
+        }
+
+        .cc-meta {
+            font-size: 12.5px !important;
+            color: var(--text-secondary) !important;
+            font-weight: 400 !important;
+        }
+
+        .cc-badges-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 4px;
+        }
+
+        .cc-multi-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 2px 7px;
+            border-radius: var(--radius-sm);
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        .cc-multi-dots {
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .cc-multi-dots > span {
+            width: 6px;
+            height: 6px;
+            border-radius: var(--radius-bar);
+            display: inline-block;
+        }
+
+        .status-inline-pill {
+            border-radius: var(--radius-sm) !important;
+            border-width: 1px !important;
+            box-shadow: none !important;
+            font-size: 11px !important;
+            font-weight: 500 !important;
+            padding: 2px 7px !important;
+            margin-bottom: 0 !important;
+        }
+
+        .status-inline-pill.pill-time-tba {
+            background: var(--bg-subtle) !important;
+            border-color: var(--border) !important;
+            color: var(--text-secondary) !important;
+        }
+
+        .status-inline-pill.pill-day-tba {
+            background: var(--cyan-soft) !important;
+            border-color: var(--cyan-fest) !important;
+            color: var(--text-main) !important;
+        }
+
+        .status-inline-pill.pill-postponed {
+            background: var(--amber-soft) !important;
+            border-color: var(--amber) !important;
+            color: var(--text-main) !important;
+        }
+
+        /* Lineup Chips: Unfollowed neutral outline, Followed soft palette */
+        .cc-bands {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 6px;
+        }
+
+        .band-tag {
+            font-size: 11.5px !important;
+            font-weight: 500 !important;
+            padding: 2px 7px !important;
+            border-radius: var(--radius-sm) !important;
+            border: 1px solid var(--border) !important;
+            background: var(--bg-card) !important;
+            color: var(--text-secondary) !important;
+            box-shadow: none !important;
+            transform: none !important;
+            line-height: 1.45;
+        }
+
+        .band-tag.is-picked {
+            border-color: transparent !important;
+            font-weight: 600 !important;
+            box-shadow: none !important;
+            transform: none !important;
+        }
+
+        .band-tag.is-overflow-band {
+            display: none;
+        }
+
+        .cc-bands.is-expanded .band-tag.is-overflow-band {
+            display: inline-flex;
+        }
+
+        .band-expand-btn {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 11px;
+            font-weight: 500;
+            padding: 2px 7px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border);
+            background: var(--bg-container);
+            color: var(--text-main);
+            cursor: pointer;
+            transition: background var(--t-fast), border-color var(--t-fast);
+        }
+
+        .band-expand-btn:hover {
+            background: var(--bg-container-high);
+            border-color: var(--border-strong);
+        }
+
+        /* 8 Soft Editorial Followed-Band Palettes (Light & Dark) */
+        .band-tag.is-picked.fp-0 { background: #E8C5BA !important; color: #141414 !important; }
+        .band-tag.is-picked.fp-1 { background: #C7D8CD !important; color: #141414 !important; }
+        .band-tag.is-picked.fp-2 { background: #C6D4E1 !important; color: #141414 !important; }
+        .band-tag.is-picked.fp-3 { background: #EAD8B1 !important; color: #141414 !important; }
+        .band-tag.is-picked.fp-4 { background: #D8C8D8 !important; color: #141414 !important; }
+        .band-tag.is-picked.fp-5 { background: #BEE0DC !important; color: #141414 !important; }
+        .band-tag.is-picked.fp-6 { background: #E6C6CF !important; color: #141414 !important; }
+        .band-tag.is-picked.fp-7 { background: #C9CBE0 !important; color: #141414 !important; }
+
+        html.dark .band-tag.is-picked.fp-0 { background: #3B2322 !important; color: #F4B8B3 !important; }
+        html.dark .band-tag.is-picked.fp-1 { background: #1E3129 !important; color: #A8D5BE !important; }
+        html.dark .band-tag.is-picked.fp-2 { background: #1F2B38 !important; color: #ACC9E6 !important; }
+        html.dark .band-tag.is-picked.fp-3 { background: #342B1B !important; color: #E6CB94 !important; }
+        html.dark .band-tag.is-picked.fp-4 { background: #2F2133 !important; color: #D8B4E2 !important; }
+        html.dark .band-tag.is-picked.fp-5 { background: #1B3030 !important; color: #9AD6D3 !important; }
+        html.dark .band-tag.is-picked.fp-6 { background: #362029 !important; color: #EBB3C8 !important; }
+        html.dark .band-tag.is-picked.fp-7 { background: #22243A !important; color: #B8BCEB !important; }
+
+        .fp-bar-0 { background: #E8C5BA; } html.dark .fp-bar-0 { background: #F4B8B3; }
+        .fp-bar-1 { background: #C7D8CD; } html.dark .fp-bar-1 { background: #A8D5BE; }
+        .fp-bar-2 { background: #C6D4E1; } html.dark .fp-bar-2 { background: #ACC9E6; }
+        .fp-bar-3 { background: #EAD8B1; } html.dark .fp-bar-3 { background: #E6CB94; }
+        .fp-bar-4 { background: #D8C8D8; } html.dark .fp-bar-4 { background: #D8B4E2; }
+        .fp-bar-5 { background: #BEE0DC; } html.dark .fp-bar-5 { background: #9AD6D3; }
+        .fp-bar-6 { background: #E6C6CF; } html.dark .fp-bar-6 { background: #EBB3C8; }
+        .fp-bar-7 { background: #C9CBE0; } html.dark .fp-bar-7 { background: #B8BCEB; }
+
+        .cc-btn,
+        .cc-footprint-side-btn {
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+            font-weight: 500 !important;
+        }
+
+        .cc-btn:hover,
+        .cc-footprint-side-btn:hover {
+            border-color: var(--border-strong) !important;
+        }
+
+        .cc-note-wrap {
+            border-top: 1px solid var(--border);
+            margin-top: 10px;
+            padding-top: 8px;
+        }
+
+        .cc-note-toggle {
+            font-size: 12px !important;
+            font-weight: 500 !important;
+            color: var(--text-main) !important;
+        }
+
+        .cc-note-content {
+            font-family: 'Commissioner', 'Noto Sans TC', sans-serif;
+            font-size: 12.5px;
+            color: var(--text-secondary);
+        }
+
+        /* Modals & Calendar sharp editorial refinement */
+        .day-modal-box,
+        .modal-card,
+        .account-modal-box,
+        .fc {
+            border-radius: var(--radius-card) !important;
+            border-width: 1px !important;
+            border-color: var(--border) !important;
+            box-shadow: none !important;
+        }
+
+        .floating-sync-pill {
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+        }
+
+        /* Ensure all accent-filled buttons, Artist Modal & Map controls have crisp contrast & sharp 2px-4px editorial corners */
+        .explore-trigger-btn {
+            background: var(--text-main) !important;
+            color: var(--bg-main) !important;
+            border: 1px solid var(--text-main) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+            font-weight: 600 !important;
+        }
+
+        .cc-btn.active,
+        .cc-footprint-side-btn.active,
+        .group-pill-btn.active,
+        .map-mode-btn.active,
+        .am-close-btn,
+        .am-group-chip.active {
+            background: var(--accent) !important;
+            color: var(--accent-text) !important;
+            border: 1px solid var(--border-strong) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+            font-weight: 600 !important;
+        }
+
+        .am-item {
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+        }
+
+        .am-item.selected {
+            background: var(--accent) !important;
+            color: var(--accent-text) !important;
+            border: 1px solid var(--text-main) !important;
+            box-shadow: none !important;
+        }
+
+        .am-item.selected .am-badge {
+            background: var(--text-main) !important;
+            color: var(--bg-main) !important;
+            border-color: var(--text-main) !important;
+        }
+
+        .map-mode-switch,
+        .map-mode-btn,
+        .am-group-chip,
+        .am-group-add-btn {
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+        }
+
+        .explore-trigger-btn:hover,
+        .cc-btn.active:hover,
+        .cc-footprint-side-btn.active:hover {
+            opacity: 0.9;
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        /* Editorial Paper & Livehouse Dark FullCalendar Refinement */
+        #calendar-container {
+            background: var(--bg-card) !important;
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-card) !important;
+            box-shadow: none !important;
+            padding: 14px !important;
+        }
+
+        .calendar-tip {
+            background: var(--bg-subtle) !important;
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            color: var(--text-secondary) !important;
+            font-size: 12px !important;
+            font-weight: 500 !important;
+            box-shadow: none !important;
+        }
+
+        .fc-theme-standard .fc-scrollgrid,
+        .fc-theme-standard td,
+        .fc-theme-standard th {
+            border-color: var(--border) !important;
+        }
+
+        .fc .fc-col-header-cell-cushion {
+            font-size: 12px !important;
+            font-weight: 600 !important;
+            color: var(--text-secondary) !important;
+            padding: 8px 4px !important;
+        }
+
+        .fc .fc-toolbar-title {
+            font-family: 'STIX Two Text', 'Noto Sans TC', serif !important;
+            font-size: 1.25rem !important;
+            font-weight: 700 !important;
+            color: var(--text-main) !important;
+        }
+
+        .fc .fc-button-primary {
+            background: var(--bg-card) !important;
+            color: var(--text-main) !important;
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+            font-size: 12px !important;
+            font-weight: 500 !important;
+            padding: 4px 10px !important;
+        }
+
+        .fc .fc-button-primary:hover,
+        .fc .fc-button-primary.fc-button-active {
+            background: var(--text-main) !important;
+            color: var(--bg-main) !important;
+            border-color: var(--text-main) !important;
+        }
+
+        .fc .fc-daygrid-day-number {
+            font-family: 'STIX Two Text', 'Noto Sans TC', serif !important;
+            font-variant-numeric: tabular-nums;
+            font-size: 13px !important;
+            font-weight: 600 !important;
+            color: var(--text-main) !important;
+            padding: 4px 6px !important;
+        }
+
+        .fc .fc-day-today {
+            background: var(--bg-subtle) !important;
+        }
+
+        .fc-event,
+        .fc-ed-event {
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+            padding: 2px 5px !important;
+            font-size: 10.5px !important;
+            font-weight: 500 !important;
+            line-height: 1.3 !important;
+        }
+
+        .fc-ed-neutral {
+            background: var(--bg-subtle) !important;
+            border: 1px solid var(--border) !important;
+            color: var(--text-main) !important;
+        }
+
+        .fc-ed-neutral .fc-event-title,
+        .fc-ed-neutral .fc-event-main {
+            color: var(--text-main) !important;
+        }
+
+        .fc-ed-postponed {
+            background: var(--amber-soft) !important;
+            border: 1px dashed var(--amber) !important;
+            color: var(--text-main) !important;
+        }
+
+        .fc-ed-followed {
+            border: 1px solid transparent !important;
+            font-weight: 600 !important;
+        }
+
+        .fc-ed-followed.fp-0 { background: #E8C5BA !important; color: #141414 !important; }
+        .fc-ed-followed.fp-1 { background: #C7D8CD !important; color: #141414 !important; }
+        .fc-ed-followed.fp-2 { background: #C6D4E1 !important; color: #141414 !important; }
+        .fc-ed-followed.fp-3 { background: #EAD8B1 !important; color: #141414 !important; }
+        .fc-ed-followed.fp-4 { background: #D8C8D8 !important; color: #141414 !important; }
+        .fc-ed-followed.fp-5 { background: #BEE0DC !important; color: #141414 !important; }
+        .fc-ed-followed.fp-6 { background: #E6C6CF !important; color: #141414 !important; }
+        .fc-ed-followed.fp-7 { background: #C9CBE0 !important; color: #141414 !important; }
+
+        html.dark .fc-ed-followed.fp-0 { background: #3B2322 !important; color: #F4B8B3 !important; }
+        html.dark .fc-ed-followed.fp-1 { background: #1E3129 !important; color: #A8D5BE !important; }
+        html.dark .fc-ed-followed.fp-2 { background: #1F2B38 !important; color: #ACC9E6 !important; }
+        html.dark .fc-ed-followed.fp-3 { background: #342B1B !important; color: #E6CB94 !important; }
+        html.dark .fc-ed-followed.fp-4 { background: #2F2133 !important; color: #D8B4E2 !important; }
+        html.dark .fc-ed-followed.fp-5 { background: #1B3030 !important; color: #9AD6D3 !important; }
+        html.dark .fc-ed-followed.fp-6 { background: #362029 !important; color: #EBB3C8 !important; }
+        html.dark .fc-ed-followed.fp-7 { background: #22243A !important; color: #B8BCEB !important; }
+
+        .fc-ed-followed .fc-event-main,
+        .fc-ed-followed .fc-event-title,
+        .fc-ed-postponed .fc-event-main,
+        .fc-ed-postponed .fc-event-title {
+            color: inherit !important;
+        }
+
+        .fc .fc-daygrid-more-link {
+            font-family: 'Source Code Pro', monospace !important;
+            font-size: 10.5px !important;
+            font-weight: 500 !important;
+            background: var(--bg-container) !important;
+            color: var(--text-main) !important;
+            border: 1px solid var(--border) !important;
+            border-radius: var(--radius-sm) !important;
+            box-shadow: none !important;
+            padding: 1px 5px !important;
+        }
     </style>
     <style id="dynamic-styles"></style>
 </head>
@@ -2170,7 +2971,7 @@
                     <span class="user-dot"></span>
                     <span id="nav-user-label">登入足跡</span>
                 </button>
-                <button class="theme-btn" onclick="toggleTheme()">◑ 主題</button>
+                <button class="theme-btn" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="切換紙本淺色或夜場深色主題">◑ 紙本淺色</button>
             </div>
         </div>
         <div class="nav-links">
@@ -2194,12 +2995,18 @@
         </div>
 
         <div class="search-container" id="search-bar-wrapper">
-            <div class="search-input-box">
-                <input type="text" id="search" class="search-input" placeholder="搜尋活動、地點或藝人...">
-                <button type="button" id="search-clear-btn" class="input-clear-btn" onclick="clearMainSearch()"
-                    aria-label="清空搜尋">✕</button>
+            <div class="search-toolbar-row">
+                <div class="search-input-box">
+                    <input type="text" id="search" class="search-input" placeholder="搜尋活動、地點或藝人...">
+                    <button type="button" id="search-clear-btn" class="input-clear-btn" onclick="clearMainSearch()"
+                        aria-label="清空搜尋">✕</button>
+                </div>
+                <button type="button" id="followed-only-toggle" class="followed-only-toggle" aria-pressed="false" onclick="toggleFollowedOnlyMode()" title="切換只看已追蹤樂團場次，或瀏覽全部場次並以柔和色標記已追蹤樂團">
+                    <span>★ 只看已追蹤</span>
+                    <span class="fot-track" aria-hidden="true"><span class="fot-knob"></span></span>
+                </button>
             </div>
-            <div id="status" style="font-size:10.5px; font-weight:800; color:var(--text-secondary); text-align:right;">
+            <div id="status" style="font-size:10.5px; font-weight:500; color:var(--text-secondary); text-align:right; font-family:'Source Code Pro', monospace;">
             </div>
         </div>
 
@@ -3475,22 +4282,13 @@
             storage.set('ting-custom-groups', customGroups);
             storage.set('ting-active-group-id', activeGroupFilterId);
 
-            const gradientColors = enriched.slice(0, 6).map(b => b.color);
             let css = `
-                @keyframes gradient-flow { 0% { background-position: 0% 50%; } 100% { background-position: 100% 50%; } }
-                .filter-btn.active.fb-all { 
-                    background: linear-gradient(90deg, ${gradientColors.join(', ')}, ${gradientColors[0] || '#111'}); 
-                    background-size: ${gradientColors.length * 100}% 100%; 
-                    animation: gradient-flow ${Math.max(3, gradientColors.length)}s linear infinite; 
-                    color: #fff; border-color: var(--text-main); 
+                .filter-btn.active.fb-all {
+                    background: var(--text-main) !important;
+                    color: var(--bg-main) !important;
+                    border-color: var(--text-main) !important;
                 }
             `;
-            enriched.forEach(b => {
-                css += `
-                .filter-btn.active.fb-${b.id} { background: ${b.color}; border-color: var(--text-main); color: #fff; transform: translate(1.5px, 1.5px); box-shadow: none; }
-                .b-${b.id} { background: ${b.color}; border-color: transparent; color: #fff; }
-                `;
-            });
             $('#dynamic-styles').innerHTML = css;
             return enriched;
         }
@@ -3573,6 +4371,7 @@
         }
 
         function renderFilters() {
+            updateFollowedOnlyToggleUI();
             const activeGrp = activeGroupFilterId ? customGroups.find(g => g.id === activeGroupFilterId) : null;
             const isAllMode = !activeGrp && (selectedBands.has('all') || selectedBands.size === 0);
             const hintEl = $('#filter-mode-hint');
@@ -3853,11 +4652,86 @@
             }, 200);
         });
 
+        function updateThemeBtnLabel() {
+            const btn = $('#theme-toggle-btn');
+            if (!btn) return;
+            const isDark = document.documentElement.classList.contains('dark');
+            btn.textContent = isDark ? '◐ 夜場深色' : '◑ 紙本淺色';
+        }
         function toggleTheme() {
-            const isDark = document.documentElement.classList.toggle('dark'); storage.set('ting-theme', isDark ? 'dark' : 'light');
+            const isDark = document.documentElement.classList.toggle('dark');
+            storage.set('ting-theme', isDark ? 'dark' : 'light');
+            updateThemeBtnLabel();
             if (tab === 'calendar' && calendar) calendar.render();
         }
         if (storage.get('ting-theme') === 'dark') document.documentElement.classList.add('dark');
+        updateThemeBtnLabel();
+
+        function getFollowedPaletteIdx(bandId) {
+            const s = String(bandId || '');
+            let h = 0;
+            for (let i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0;
+            return Math.abs(h) % 8;
+        }
+
+        function getHighlightedBandSet() {
+            const activeSet = getEffectiveSelectedBandSet();
+            if (!activeSet.has('all') && activeSet.size > 0) {
+                const ids = [...activeSet];
+                storage.set('ting-last-followed-bands', ids);
+                return activeSet;
+            }
+            const remembered = storage.get('ting-last-followed-bands');
+            if (Array.isArray(remembered) && remembered.length > 0) {
+                return new Set(remembered.map(resolveCanonicalBandId).filter(id => BANDS_MAP[id]));
+            }
+            return new Set();
+        }
+
+        function updateFollowedOnlyToggleUI() {
+            const btn = $('#followed-only-toggle');
+            if (!btn) return;
+            const activeSet = getEffectiveSelectedBandSet();
+            const isFiltered = !activeSet.has('all') && activeSet.size > 0;
+            btn.setAttribute('aria-pressed', isFiltered ? 'true' : 'false');
+        }
+
+        function toggleFollowedOnlyMode() {
+            const activeSet = getEffectiveSelectedBandSet();
+            const isFiltered = !activeSet.has('all') && activeSet.size > 0;
+            if (isFiltered) {
+                storage.set('ting-last-followed-bands', [...activeSet]);
+                activeGroupFilterId = '';
+                storage.set('ting-active-group-id', '');
+                selectedBands.clear();
+                selectedBands.add('all');
+                storage.set('ting-selected-bands', ['all']);
+            } else {
+                const remembered = storage.get('ting-last-followed-bands');
+                let targetIds = Array.isArray(remembered)
+                    ? remembered.map(resolveCanonicalBandId).filter(id => BANDS_MAP[id])
+                    : [];
+                if (targetIds.length === 0) {
+                    targetIds = (data.bands || []).slice(0, 5).map(b => b.id);
+                }
+                if (targetIds.length > 0) {
+                    selectedBands = new Set(targetIds);
+                    storage.set('ting-selected-bands', targetIds);
+                    storage.set('ting-last-followed-bands', targetIds);
+                }
+            }
+            updateFollowedOnlyToggleUI();
+            renderFilters();
+            render();
+        }
+
+        function toggleLineupExpand(btn, remaining) {
+            const wrap = btn && btn.closest('.cc-bands');
+            if (!wrap) return;
+            const expanded = wrap.classList.toggle('is-expanded');
+            btn.textContent = expanded ? '收合' : `+${remaining}`;
+            btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        }
 
         function groupEvents(list) {
             const groups = [];
@@ -3929,13 +4803,13 @@
         // ★ 修正 5：將「＋足跡」按鈕放在左側黑色日期方塊正下方，大幅節省卡片垂直空間
         function buildCard(g, historical, idx = 0, customDomId = '') {
             const k = dateKey(g.date), map = safeUrl(g.mapLink), ticket = safeUrl(g.ticketUrl), dayStr = getDayOfWeek(k);
-            const activeSet = getEffectiveSelectedBandSet();
-            const isCustomFilter = !activeSet.has('all') && activeSet.size > 0;
+            const highlightSet = getHighlightedBandSet();
+            const hasHighlights = highlightSet.size > 0;
 
             const sortedBands = [...g.bands].sort((a, b) => {
-                if (isCustomFilter) {
-                    const aPicked = activeSet.has(a.id) ? 1 : 0;
-                    const bPicked = activeSet.has(b.id) ? 1 : 0;
+                if (hasHighlights) {
+                    const aPicked = highlightSet.has(a.id) ? 1 : 0;
+                    const bPicked = highlightSet.has(b.id) ? 1 : 0;
                     if (aPicked !== bPicked) return bPicked - aPicked;
                 }
                 const timeA = parseStartTimeMinutes(a.time);
@@ -3944,15 +4818,29 @@
                 return (bandInfo(a.id).sortRank ?? 9999) - (bandInfo(b.id).sortRank ?? 9999);
             });
 
-            const bandsHtml = sortedBands.map(b => {
-                const isPicked = isCustomFilter && activeSet.has(b.id);
-                return `<span class="band-tag ${bandInfo(b.id).class} ${isPicked ? 'is-picked' : ''}" title="${esc(bandInfo(b.id).name)} (${esc(bandInfo(b.id).category)})">${isPicked ? '★ ' : ''}${esc(bandInfo(b.id).name)}</span>`;
-            }).join('');
+            const followedInEvent = hasHighlights ? sortedBands.filter(b => highlightSet.has(b.id)) : [];
+            const MAX_VISIBLE_BANDS = 5;
+            const remainingBands = Math.max(0, sortedBands.length - MAX_VISIBLE_BANDS);
+
+            const bandsHtml = sortedBands.map((b, bIdx) => {
+                const isPicked = hasHighlights && highlightSet.has(b.id);
+                const pIdx = isPicked ? getFollowedPaletteIdx(b.id) : -1;
+                const overflowCls = bIdx >= MAX_VISIBLE_BANDS ? 'is-overflow-band' : '';
+                return `<span class="band-tag ${bandInfo(b.id).class} ${isPicked ? `is-picked fp-${pIdx}` : ''} ${overflowCls}" title="${esc(bandInfo(b.id).name)} (${esc(bandInfo(b.id).category)})">${isPicked ? '★ ' : ''}${esc(bandInfo(b.id).name)}</span>`;
+            }).join('') + (remainingBands > 0 ? `<button type="button" class="band-expand-btn" aria-expanded="false" onclick="toggleLineupExpand(this, ${remainingBands})">+${remainingBands}</button>` : '');
+
+            const multiBarHtml = followedInEvent.length >= 2
+                ? `<div class="cc-multi-bar" aria-label="多組追蹤樂團同場指示條">${followedInEvent.map(b => `<span class="fp-bar-${getFollowedPaletteIdx(b.id)}" title="${esc(bandInfo(b.id).name)}"></span>`).join('')}</div>`
+                : '';
+
+            const multiBadgeHtml = followedInEvent.length >= 2
+                ? `<span class="cc-multi-badge"><span class="cc-multi-dots" aria-hidden="true">${followedInEvent.map(b => `<span class="fp-bar-${getFollowedPaletteIdx(b.id)}"></span>`).join('')}</span><span>${followedInEvent.length} 組追蹤同場</span></span>`
+                : '';
 
             let combinedNotes = [];
             sortedBands.forEach(b => {
                 if (b.time && b.time !== '未定' && b.time !== '未公布') {
-                    const isPicked = isCustomFilter && activeSet.has(b.id);
+                    const isPicked = hasHighlights && highlightSet.has(b.id);
                     combinedNotes.push(`${isPicked ? '★ ' : ''}[${bandInfo(b.id).name}] 時間：${b.time} (${b.durationMins || 30}分)`);
                 }
             });
@@ -4028,19 +4916,26 @@
 
             const cardExtraClass = isPostponedTba ? 'is-postponed-card' : (isDayTba ? 'is-day-tba-card' : '');
 
+            const badgesRowHtml = (multiBadgeHtml || statusBannerHtml)
+                ? `<div class="cc-badges-row">${multiBadgeHtml}${statusBannerHtml}</div>`
+                : '';
+
             return `
             <div class="compact-card ${cardExtraClass}" ${customDomId ? `id="${esc(customDomId)}"` : ''} style="animation-delay: ${Math.min(idx * 0.03, 0.3)}s">
-                <div class="cc-left-col">
-                    ${dateBadgeHtml}
-                    ${historical ? `<button type="button" class="cc-footprint-side-btn ${isAttended ? 'active' : ''}" onclick="toggleFootprint('${idsJoined}', this)">${isAttended ? '✓ 足跡' : '＋ 足跡'}</button>` : ''}
-                </div>
-                <div class="cc-info">
-                    ${statusBannerHtml}
-                    <div class="cc-title">${esc(cleanDisplayTitle)}</div>
-                    <div class="cc-meta">${finalMapLink ? `<a href="${esc(finalMapLink)}" target="_blank" style="color:inherit; text-decoration:underline;">📍 ${esc(g.location || '待公布')}</a>` : `📍 ${esc(g.location || '待公布')}`}</div>
-                    <div class="cc-bands">${bandsHtml}</div>
-                    ${notesHtml}${setlistsHtml}
-                    ${ticket ? `<div class="cc-actions"><a href="${esc(ticket)}" target="_blank" class="cc-btn">購票</a></div>` : ''}
+                ${multiBarHtml}
+                <div class="cc-card-body">
+                    <div class="cc-left-col">
+                        ${dateBadgeHtml}
+                        ${historical ? `<button type="button" class="cc-footprint-side-btn ${isAttended ? 'active' : ''}" onclick="toggleFootprint('${idsJoined}', this)">${isAttended ? '✓ 足跡' : '＋ 足跡'}</button>` : ''}
+                    </div>
+                    <div class="cc-info">
+                        ${badgesRowHtml}
+                        <div class="cc-title">${esc(cleanDisplayTitle)}</div>
+                        <div class="cc-meta">${finalMapLink ? `<a href="${esc(finalMapLink)}" target="_blank" style="color:inherit; text-decoration:underline;">📍 ${esc(g.location || '待公布')}</a>` : `📍 ${esc(g.location || '待公布')}`}</div>
+                        <div class="cc-bands">${bandsHtml}</div>
+                        ${notesHtml}${setlistsHtml}
+                        ${ticket ? `<div class="cc-actions"><a href="${esc(ticket)}" target="_blank" class="cc-btn">購票</a></div>` : ''}
+                    </div>
                 </div>
             </div>`;
         }
@@ -4376,17 +5271,17 @@
                     </g>`;
                 }
 
-                const nodeColor = isSelected ? '#ff6600' : (hasPicked ? '#ff6600' : 'var(--accent)');
-                const textColor = (isSelected || hasPicked) ? '#fff' : '#111';
+                const nodeColor = isSelected ? '#B84A39' : (hasPicked ? '#B84A39' : 'var(--accent)');
+                const textColor = (isSelected || hasPicked) ? '#FFFFFF' : '#141414';
                 const pillW = c.name.length * 11 + String(cnt).length * 7 + 22;
                 const pillX = c.labelDir === 'left' ? (c.svgX - pillW - 9) : (c.svgX + 9);
 
                 return `
                 <g class="tw-city-node" onclick="previewCityOnSvg('${esc(c.name)}')" onmouseenter="if(window.innerWidth>=768) previewCityOnSvg('${esc(c.name)}')">
                     ${isSelected ? `<circle class="tw-node-pulse" cx="${c.svgX}" cy="${c.svgY}" r="14"/>` : ''}
-                    <circle cx="${c.svgX}" cy="${c.svgY}" r="${isSelected ? 7.5 : 6}" fill="${nodeColor}" stroke="var(--text-main)" stroke-width="2"/>
-                    <rect x="${pillX}" y="${c.svgY - 10}" width="${pillW}" height="20" rx="10" fill="${nodeColor}" stroke="var(--text-main)" stroke-width="${isSelected ? '2.2' : '1.6'}"/>
-                    <text x="${pillX + pillW / 2}" y="${c.svgY + 4}" text-anchor="middle" font-size="10.5" font-weight="900" fill="${textColor}">${esc(c.name)} (${cnt})</text>
+                    <circle cx="${c.svgX}" cy="${c.svgY}" r="${isSelected ? 6.5 : 5}" fill="${nodeColor}" stroke="var(--text-main)" stroke-width="1.5"/>
+                    <rect x="${pillX}" y="${c.svgY - 10}" width="${pillW}" height="20" rx="2" fill="${nodeColor}" stroke="var(--text-main)" stroke-width="${isSelected ? '1.5' : '1'}"/>
+                    <text x="${pillX + pillW / 2}" y="${c.svgY + 4}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${textColor}">${esc(c.name)} (${cnt})</text>
                 </g>`;
             }).join('');
 
@@ -4595,6 +5490,7 @@
             if (calendar) calendar.destroy();
             let calEvents = [];
             const activeSet = getEffectiveSelectedBandSet();
+            const highlightSet = getHighlightedBandSet();
             const isAllMode = !activeGroupFilterId && (activeSet.has('all') || activeSet.size === 0);
 
             filterGrouped(groupEvents([...(data.upcoming || []), ...(data.events || [])])).forEach(g => {
@@ -4605,20 +5501,30 @@
                     const isPostponed = schedStatus.type === 'postponed_tba';
                     const isDayTba = schedStatus.type === 'day_tba';
 
-                    const bandsForCalendar = isAllMode
-                        ? g.bands
-                        : g.bands.filter(b => activeSet.has(b.id));
+                    const bandsForCalendar = (isAllMode
+                        ? [...g.bands]
+                        : g.bands.filter(b => activeSet.has(b.id))
+                    ).sort((a, b) => {
+                        const aH = highlightSet.has(a.id) ? 1 : 0;
+                        const bH = highlightSet.has(b.id) ? 1 : 0;
+                        return bH - aH;
+                    });
 
                     bandsForCalendar.forEach(b => {
                         const bi = bandInfo(b.id);
+                        const isFollowed = highlightSet.has(b.id);
                         const locPrefix = (g.location || '').substring(0, 2) || '未定';
                         const statusPrefix = isPostponed ? '⚠️' : (isDayTba ? '🗓️' : '');
+                        const starPrefix = isFollowed ? '★ ' : '';
+                        const cls = isPostponed
+                            ? ['fc-ed-event', 'fc-ed-postponed']
+                            : (isFollowed
+                                ? ['fc-ed-event', 'fc-ed-followed', `fp-${getFollowedPaletteIdx(b.id)}`]
+                                : ['fc-ed-event', 'fc-ed-neutral']);
                         calEvents.push({
-                            title: `${statusPrefix}${locPrefix}\n[${bi.name}]`,
+                            title: `${starPrefix}${statusPrefix}${locPrefix} [${bi.name}]`,
                             start: isoDate,
-                            backgroundColor: isPostponed ? '#ffb703' : bi.color,
-                            borderColor: isPostponed ? '#111111' : bi.color,
-                            textColor: isPostponed ? '#111111' : '#fff'
+                            classNames: cls
                         });
                     });
                 }
