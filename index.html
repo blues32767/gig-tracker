@@ -4851,7 +4851,7 @@
                 const visibleNoteLines = combinedNotes
                     .flatMap(n => String(n || '').split(/\r?\n/))
                     .map(l => l.trim())
-                    .filter(l => l && !/^來源\s*[：:]\s*https?:\/\/livetws\.github\.io/i.test(l));
+                    .filter(l => l && !/^來源\s*[：:]\s*https?:\/\/(?:livetws\.github\.io|weavewave\.app)/i.test(l));
                 if (visibleNoteLines.length > 0) {
                     const processed = visibleNoteLines.map(line => {
                         const m = line.match(/^(.*?)：(https?:\/\/[^\s]+)(.*)$/);
