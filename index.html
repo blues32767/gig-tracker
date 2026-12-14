@@ -1209,6 +1209,13 @@
             box-shadow: 2px 2px 0px var(--cyan-fest);
         }
 
+        .cc-date.day-tba-badge .d.range-text {
+            font-size: 13.5px;
+            letter-spacing: -0.5px;
+            padding: 2px 0;
+            white-space: nowrap;
+        }
+
         .cc-date.day-tba-badge .day {
             background: var(--cyan-fest);
             color: #111111;
@@ -2625,10 +2632,25 @@
 
             // 排除「結束時間未定」（例如專場已有開演時間 19:30-23:00，僅結束時間未定）
             const cleanedForDayTba = combined.replace(/結束時間未定/g, '');
-            const hasDayTbaKeyword = /(?:演出|表演|單日|各團|所有藝人的演出|售票\s*)日期(?:未定|待公[佈布]|尚未公[佈布])|\*[^\n]*日期未定|以活動第一天.*為預設日期/.test(cleanedForDayTba);
+            const hasDayTbaKeyword = /(?:演出|表演|單日|各團|所有藝人的演出|售票\s*)日期(?:未定|待公[佈布]|尚未公[佈布])|分日(?:表)?(?:未定|待公[佈布]|尚未公[佈布])|演出日未[訂定]|暫列活動首日|\*[^\n]*日期未定|以活動第一天.*為預設日期/.test(cleanedForDayTba);
 
             if (allBandsTimeTba && hasDayTbaKeyword) {
-                return { type: 'day_tba' };
+                const pad2 = n => String(parseInt(n, 10)).padStart(2, '0');
+                let dateRange = null;
+                const rmFull = cleanedForDayTba.match(/(?:活動期間\s*[：:]\s*)?(?:202\d[\/\-年])?(\d{1,2})\s*[\/月]\s*(\d{1,2})日?\s*[-~～至–—]\s*(?:202\d[\/\-年])?(\d{1,2})\s*[\/月]\s*(\d{1,2})日?/);
+                const rmSameMonth = !rmFull && cleanedForDayTba.match(/(?:活動期間\s*[：:]\s*)?(?:202\d[\/\-年])?(\d{1,2})\s*[\/月]\s*(\d{1,2})日?\s*[-~～至–—]\s*(\d{1,2})日?(?!\s*[\/月:：])/);
+                if (rmFull) {
+                    const sm = pad2(rmFull[1]), sd = pad2(rmFull[2]), em = pad2(rmFull[3]), ed = pad2(rmFull[4]);
+                    if (sm !== em || sd !== ed) {
+                        dateRange = { startM: sm, startD: sd, endM: em, endD: ed, label: `${sm}/${sd}-${em}/${ed}` };
+                    }
+                } else if (rmSameMonth) {
+                    const sm = pad2(rmSameMonth[1]), sd = pad2(rmSameMonth[2]), ed = pad2(rmSameMonth[3]);
+                    if (sd !== ed) {
+                        dateRange = { startM: sm, startD: sd, endM: sm, endD: ed, label: `${sm}/${sd}-${sm}/${ed}` };
+                    }
+                }
+                return { type: 'day_tba', dateRange };
             }
 
             if (allBandsTimeTba) {
@@ -3975,7 +3997,16 @@
                     dateBadgeHtml = `<div class="cc-date postponed-badge" title="原定 ${esc(k.slice(0, 4))}/${esc(k.slice(4, 6))}/${esc(k.slice(6, 8))} 舉辦，已宣布因故延期"><div class="m">${esc(k.slice(4, 6))}月</div><div class="d">${esc(k.slice(6, 8))}</div><div class="day">⚠️延期</div></div>`;
                 }
             } else if (isDayTba) {
-                dateBadgeHtml = `<div class="cc-date day-tba-badge" title="多日活動，單日演出日期與時間表尚待主辦公布"><div class="m">${esc(k.slice(4, 6))}月</div><div class="d">${esc(k.slice(6, 8))}</div><div class="day">🗓️待定</div></div>`;
+                const dr = schedStatus.dateRange;
+                if (dr) {
+                    if (dr.startM === dr.endM) {
+                        dateBadgeHtml = `<div class="cc-date day-tba-badge" title="多日活動 (${esc(dr.label)})，各團演出日與時間表尚待主辦公布"><div class="m">${esc(dr.startM)}月</div><div class="d range-text">${esc(dr.startD)}-${esc(dr.endD)}</div><div class="day">分日待定</div></div>`;
+                    } else {
+                        dateBadgeHtml = `<div class="cc-date day-tba-badge" title="多日活動 (${esc(dr.label)})，各團演出日與時間表尚待主辦公布"><div class="m">${esc(dr.startM)}/${esc(dr.startD)}</div><div class="d range-text">~${esc(dr.endM)}/${esc(dr.endD)}</div><div class="day">分日待定</div></div>`;
+                    }
+                } else {
+                    dateBadgeHtml = `<div class="cc-date day-tba-badge" title="多日活動，各團演出日期與時間表尚待主辦公布（目前暫列活動首日）"><div class="m">${esc(k.slice(4, 6))}月</div><div class="d">${esc(k.slice(6, 8))}</div><div class="day">分日待定</div></div>`;
+                }
             }
 
             const cleanDisplayTitle = normText(g.name)
@@ -3989,7 +4020,8 @@
                 const origSuffix = schedStatus.origDateText ? ` (原定 ${esc(schedStatus.origDateText)})` : '';
                 statusBannerHtml = `<div class="status-inline-pill pill-rescheduled">🔄 因故改期舉辦 · 已更新為最新演出日期${origSuffix}</div>`;
             } else if (schedStatus.type === 'day_tba') {
-                statusBannerHtml = `<div class="status-inline-pill pill-day-tba">🎪 多日音樂祭 · 單日演出日與時間表尚待公布</div>`;
+                const rangeSuffix = schedStatus.dateRange ? ` (${esc(schedStatus.dateRange.label)})` : '（暫列首日）';
+                statusBannerHtml = `<div class="status-inline-pill pill-day-tba">🎪 多日活動${rangeSuffix} · 各團演出日與時間表尚待公布</div>`;
             } else if (schedStatus.type === 'time_tba') {
                 statusBannerHtml = `<div class="status-inline-pill pill-time-tba">🕒 時間表尚未公布 · 確切演出時段待釋出</div>`;
             }
