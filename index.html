@@ -4848,12 +4848,18 @@
 
             let notesHtml = '';
             if (combinedNotes.length > 0) {
-                const processed = combinedNotes.map(line => {
-                    const m = line.match(/^(.*?)：(https?:\/\/[^\s]+)(.*)$/);
-                    if (m) return `<a href="${esc(m[2])}" target="_blank" style="color:var(--text-main); font-weight:900; text-decoration:underline;">${esc(m[1])}</a>${esc(m[3])}`;
-                    return esc(line).replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" style="color:var(--text-main); font-weight:900; text-decoration:underline;">$1</a>');
-                }).join('<br>');
-                notesHtml = `<div class="cc-note-wrap"><div class="cc-note-toggle" onclick="toggleContent(this)">▶ 查看活動資訊與時間</div><div class="cc-note-content">${processed}</div></div>`;
+                const visibleNoteLines = combinedNotes
+                    .flatMap(n => String(n || '').split(/\r?\n/))
+                    .map(l => l.trim())
+                    .filter(l => l && !/^來源\s*[：:]\s*https?:\/\/livetws\.github\.io/i.test(l));
+                if (visibleNoteLines.length > 0) {
+                    const processed = visibleNoteLines.map(line => {
+                        const m = line.match(/^(.*?)：(https?:\/\/[^\s]+)(.*)$/);
+                        if (m) return `<a href="${esc(m[2])}" target="_blank" style="color:var(--text-main); font-weight:900; text-decoration:underline;">${esc(m[1])}</a>${esc(m[3])}`;
+                        return esc(line).replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" style="color:var(--text-main); font-weight:900; text-decoration:underline;">$1</a>');
+                    }).join('<br>');
+                    notesHtml = `<div class="cc-note-wrap"><div class="cc-note-toggle" onclick="toggleContent(this)">▶ 查看活動資訊與時間</div><div class="cc-note-content">${processed}</div></div>`;
+                }
             }
 
             let setlistsHtml = '';
