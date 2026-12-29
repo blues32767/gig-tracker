@@ -3670,10 +3670,34 @@
             return /^(?:聖誕|耶誕|耶誕城|聖誕城|跨年|跨年晚會|跨年煙火|跨年煙火晚會|跨年夜|跨年活動|新年城|校慶|迎新|晚會|音樂會|音樂節|音樂祭|演唱會|生活節|歲末|歲末晚會|草地|派對|市集|公益|校園|校園聖誕|校園耶誕)$/.test(core);
         }
 
+        function extractSessionTag(title) {
+            const s = normText(title);
+            if (!s) return '';
+            const m = s.match(/(?:[-－—–\/｜|]\s*[^\s\-－—–\/｜|]*?([A-Za-z0-9\u4e00-\u9fff]{1,12}場)|((?:早|午|晚|日|夜|下午|晚上|跨年|加演|加開|安可|壓軸|限定|第[一二三四1234]|場次[一二三四1234])場))(?:\s*[\)）\]】])?$/i);
+            if (!m) return '';
+            const tag = (m[1] || m[2] || '').toLowerCase().trim();
+            if (/^(?:廣場|停車場|球場|高爾夫球場|草場|農場|牧場|會場|現場|主場|全場|入場|商場|市場|機場|漁場|運動場|體育場|棒球場|溜冰場|展場|賣場)$/.test(tag)) return '';
+            return tag;
+        }
+
         function isSameFrontendEvent(group, item) {
             if (dateKey(group.date) !== dateKey(item.date)) return false;
             if (isPlaceholderTitle(group.name) || isPlaceholderTitle(item.name)) {
                 return isPlaceholderTitle(group.name) && isPlaceholderTitle(item.name) && group.bands.some(b => b.id === item.band);
+            }
+            // ★ 同日多場次防誤併鎖（例如：🐟 黑鮪魚大腹場 vs 🥩 A5和牛場、午場 vs 晚場）
+            const sA = extractSessionTag(group.name);
+            const sB = extractSessionTag(item.name);
+            if (sA && sB && sA !== sB) return false;
+            const sameBandInGroup = group.bands.find(b => b.id === item.band);
+            if (sameBandInGroup) {
+                const mA = normText(sameBandInGroup.time || '').match(/(\d{1,2}):(\d{2})/);
+                const mB = normText(item.time || '').match(/(\d{1,2}):(\d{2})/);
+                if (mA && mB) {
+                    const minA = Number(mA[1]) * 60 + Number(mA[2]);
+                    const minB = Number(mB[1]) * 60 + Number(mB[2]);
+                    if (Math.abs(minA - minB) >= 60) return false;
+                }
             }
             // ★ 跨縣市防誤併鎖：兩場活動若明確屬於不同縣市／離島，嚴禁合併
             const cA = extractCityTag(group.name, group.location);
