@@ -8,6 +8,23 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Source+Code+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+    <div class="cd-toast" id="cd-toast" role="status" aria-live="polite">
+        <div class="cd-toast-icon">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="1.6" fill="currentColor" stroke="none"/><path d="M5.1 5.1a4.1 4.1 0 0 0 0 5.8M10.9 5.1a4.1 4.1 0 0 1 0 5.8"/><path d="M2.9 2.9a7.2 7.2 0 0 0 0 10.2M13.1 2.9a7.2 7.2 0 0 1 0 10.2"/></svg>
+        </div>
+        <div class="cd-toast-body">
+            <div class="cd-toast-title">即將進入 2027 跨年倒數</div>
+            <div class="cd-toast-desc">想感受全台同步倒數與煙火，可點選「全頻道開聲倒數」（自動平衡為 30% 音量，不影響單台收看）。</div>
+            <div class="cd-toast-actions">
+                <button type="button" class="mini-btn sound-on" onclick="toggleUnmuteAllCountdown(); dismissCountdownToast();">開啟全頻道倒數</button>
+                <button type="button" class="mini-btn" onclick="dismissCountdownToast()">維持目前設定</button>
+            </div>
+        </div>
+        <button type="button" class="cd-toast-close" onclick="dismissCountdownToast()" aria-label="關閉通知">
+            <svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 3.5l7 7M10.5 3.5l-7 7"/></svg>
+        </button>
+    </div>
+
     <script>
         (function() {
             try {
@@ -612,6 +629,45 @@
             gap: 8px;
         }
         .site-footer a { text-decoration: underline; }
+
+        /* Non-intrusive 23:55 Countdown Toast */
+        .cd-toast {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 200;
+            max-width: 360px;
+            display: none;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 11px 14px;
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border-strong);
+            border-left: 3px solid var(--accent);
+            border-radius: var(--radius-card);
+            font-size: 12.5px;
+            line-height: 1.45;
+        }
+        .cd-toast.show { display: flex; }
+        .cd-toast-icon { color: var(--accent); margin-top: 2px; flex-shrink: 0; }
+        .cd-toast-icon svg { width: 15px; height: 15px; display: block; }
+        .cd-toast-body { flex: 1; min-width: 0; }
+        .cd-toast-title { font-weight: 800; font-size: 13px; margin-bottom: 2px; }
+        .cd-toast-desc { color: var(--text-secondary); font-size: 12px; }
+        .cd-toast-actions { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+        .cd-toast-close {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 2px;
+            line-height: 1;
+            flex-shrink: 0;
+        }
+        .cd-toast-close:hover { color: var(--text-main); }
+        @media (max-width: 560px) {
+            .cd-toast { left: 12px; right: 12px; bottom: 12px; max-width: none; }
+        }
     </style>
 </head>
 <body>
@@ -664,7 +720,7 @@
                         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="2.8" height="10" fill="currentColor" stroke="none"/><rect x="9.2" y="3" width="2.8" height="10" fill="currentColor" stroke="none"/></svg>
                         全部暫停
                     </button>
-                    <button type="button" class="ctrl-btn danger-accent" id="unmute-all-cd-btn" style="display:none;" onclick="toggleUnmuteAllCountdown()" title="跨年倒數限定：將所有頻道以 30% 音量同時開聲一起倒數">
+                    <button type="button" class="ctrl-btn danger-accent" id="unmute-all-cd-btn" onclick="toggleUnmuteAllCountdown()" title="將所有頻道以 30% 音量同時開聲一起倒數">
                         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6h2.8L9 3v10L5.3 10H2.5zM11.2 5.5a3.5 3.5 0 0 1 0 5M13 3.7a6 6 0 0 1 0 8.6"/></svg>
                         <span id="unmute-all-cd-label">全頻道開聲倒數</span>
                     </button>
@@ -735,6 +791,23 @@
             <a href="https://nye2027-lineup.pages.dev/" target="_blank" rel="noopener noreferrer">2027 跨年卡司</a>
         </div>
     </footer>
+
+    <div class="cd-toast" id="cd-toast" role="status" aria-live="polite">
+        <div class="cd-toast-icon">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="1.6" fill="currentColor" stroke="none"/><path d="M5.1 5.1a4.1 4.1 0 0 0 0 5.8M10.9 5.1a4.1 4.1 0 0 1 0 5.8"/><path d="M2.9 2.9a7.2 7.2 0 0 0 0 10.2M13.1 2.9a7.2 7.2 0 0 1 0 10.2"/></svg>
+        </div>
+        <div class="cd-toast-body">
+            <div class="cd-toast-title">即將進入 2027 跨年倒數</div>
+            <div class="cd-toast-desc">想感受全台同步倒數與煙火，可點選「全頻道開聲倒數」（自動平衡為 30% 音量，不影響單台收看）。</div>
+            <div class="cd-toast-actions">
+                <button type="button" class="mini-btn sound-on" onclick="toggleUnmuteAllCountdown(); dismissCountdownToast();">開啟全頻道倒數</button>
+                <button type="button" class="mini-btn" onclick="dismissCountdownToast()">維持目前設定</button>
+            </div>
+        </div>
+        <button type="button" class="cd-toast-close" onclick="dismissCountdownToast()" aria-label="關閉通知">
+            <svg viewBox="0 0 14 14" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3.5 3.5l7 7M10.5 3.5l-7 7"/></svg>
+        </button>
+    </div>
 
     <script>
         const HOURS = ['18:00', '19:00', '20:00', '21:00', '22:00', '23:00', '00:00'];
@@ -813,17 +886,28 @@
             return { badge: '陣容', isLive: false, text: ch.summary || '跨年晚會直播', time: ch.start || '19:00' };
         }
 
+        let cdToastShown = false;
+        function dismissCountdownToast() {
+            const el = document.getElementById('cd-toast');
+            if (el) el.classList.remove('show');
+            try { sessionStorage.setItem('nye2027-cd-toast-dismissed', '1'); } catch (e) {}
+        }
+
         function updateCountdown() {
             const target = Date.UTC(2026, 11, 31, 16, 0, 0); // 2027-01-01 00:00:00 +08:00
             const diff = target - Date.now();
             const elVal = document.getElementById('cd-val');
             const elLbl = document.getElementById('cd-label');
-            const cdBtn = document.getElementById('unmute-all-cd-btn');
             const previewCd = new URLSearchParams(location.search).get('previewCountdown') === '1';
-            // 倒數前 2 分鐘 (23:58:00) 至跨年後 3 分鐘 (00:03:00) 浮現「全頻道開聲倒數」選配按鈕，預設不自動開聲
-            if (cdBtn) {
-                const inWindow = (diff <= 120000 && diff >= -180000) || previewCd;
-                cdBtn.style.display = inWindow ? 'inline-flex' : 'none';
+            // 23:55:00 起（倒數 5 分鐘內）顯示一次不顯眼浮動提醒，絕不自動開聲
+            if (!cdToastShown && ((diff <= 300000 && diff > -60000) || previewCd)) {
+                let dismissed = false;
+                try { dismissed = !previewCd && sessionStorage.getItem('nye2027-cd-toast-dismissed') === '1'; } catch (e) {}
+                if (!dismissed) {
+                    const toast = document.getElementById('cd-toast');
+                    if (toast) toast.classList.add('show');
+                }
+                cdToastShown = true;
             }
             if (diff <= 0) {
                 elLbl.textContent = '2027';
