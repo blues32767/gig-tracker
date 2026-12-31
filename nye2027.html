@@ -664,6 +664,10 @@
                         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="2.8" height="10" fill="currentColor" stroke="none"/><rect x="9.2" y="3" width="2.8" height="10" fill="currentColor" stroke="none"/></svg>
                         全部暫停
                     </button>
+                    <button type="button" class="ctrl-btn danger-accent" id="unmute-all-cd-btn" style="display:none;" onclick="toggleUnmuteAllCountdown()" title="跨年倒數限定：將所有頻道以 30% 音量同時開聲一起倒數">
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6h2.8L9 3v10L5.3 10H2.5zM11.2 5.5a3.5 3.5 0 0 1 0 5M13 3.7a6 6 0 0 1 0 8.6"/></svg>
+                        <span id="unmute-all-cd-label">全頻道開聲倒數</span>
+                    </button>
                     <button type="button" class="ctrl-btn danger-accent" onclick="muteAllFrames()">
                         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6h2.8L9 3v10L5.3 10H2.5zM11.5 6l3 4M14.5 6l-3 4"/></svg>
                         全部靜音
@@ -737,7 +741,7 @@
         let nyeData = { regions: {}, channels: [], timetableExtras: [], allEvents: [] };
         let customChannels = [];
         let streamIdxMap = {};   // channelId -> active stream index
-        let unmutedId = '';      // currently unmuted channelId
+        let unmutedId = '';      // currently unmuted channelId (or '__ALL__' for countdown multi-audio)
         let spotlightId = '';    // expanded channelId
         let selectedSlotIdx = -1; // -1 = auto current hour
         let selectedRegion = '全部';
@@ -814,6 +818,13 @@
             const diff = target - Date.now();
             const elVal = document.getElementById('cd-val');
             const elLbl = document.getElementById('cd-label');
+            const cdBtn = document.getElementById('unmute-all-cd-btn');
+            const previewCd = new URLSearchParams(location.search).get('previewCountdown') === '1';
+            // 倒數前 2 分鐘 (23:58:00) 至跨年後 3 分鐘 (00:03:00) 浮現「全頻道開聲倒數」選配按鈕，預設不自動開聲
+            if (cdBtn) {
+                const inWindow = (diff <= 120000 && diff >= -180000) || previewCd;
+                cdBtn.style.display = inWindow ? 'inline-flex' : 'none';
+            }
             if (diff <= 0) {
                 elLbl.textContent = '2027';
                 elVal.textContent = 'HAPPY NEW YEAR';
@@ -834,10 +845,10 @@
             return `https://www.youtube.com/embed/${encodeURIComponent(ytId)}?enablejsapi=1&autoplay=0&mute=${muted ? 1 : 0}&playsinline=1&rel=0`;
         }
 
-        function sendYtCmd(iframe, func) {
+        function sendYtCmd(iframe, func, args = []) {
             if (!iframe || !iframe.contentWindow) return;
             try {
-                iframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func, args: [] }), '*');
+                iframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func, args }), '*');
             } catch (e) {}
         }
 
@@ -847,10 +858,30 @@
             syncSoundButtons();
         }
 
+        function toggleUnmuteAllCountdown() {
+            if (unmutedId === '__ALL__') {
+                muteAllFrames();
+                return;
+            }
+            unmutedId = '__ALL__';
+            document.querySelectorAll('iframe.yt-wall-frame').forEach(f => {
+                if (f.getAttribute('loading') === 'lazy') f.setAttribute('loading', 'eager');
+                sendYtCmd(f, 'setVolume', [30]);
+                sendYtCmd(f, 'unMute');
+                sendYtCmd(f, 'playVideo');
+            });
+            syncSoundButtons();
+        }
+
         function playAllFrames() {
             document.querySelectorAll('iframe.yt-wall-frame').forEach(f => {
                 if (f.getAttribute('loading') === 'lazy') f.setAttribute('loading', 'eager');
-                if (f.dataset.ch !== unmutedId) sendYtCmd(f, 'mute');
+                if (unmutedId === '__ALL__') {
+                    sendYtCmd(f, 'setVolume', [30]);
+                    sendYtCmd(f, 'unMute');
+                } else if (f.dataset.ch !== unmutedId) {
+                    sendYtCmd(f, 'mute');
+                }
                 sendYtCmd(f, 'playVideo');
             });
         }
@@ -867,6 +898,7 @@
             } else {
                 document.querySelectorAll('iframe.yt-wall-frame').forEach(f => {
                     if (f.dataset.ch === chId) {
+                        sendYtCmd(f, 'setVolume', [100]);
                         sendYtCmd(f, 'unMute');
                         sendYtCmd(f, 'playVideo');
                     } else {
@@ -879,15 +911,22 @@
         }
 
         function syncSoundButtons() {
+            const isAllOn = unmutedId === '__ALL__';
             document.querySelectorAll('.tv-tile').forEach(tile => {
-                const isOn = tile.dataset.ch === unmutedId;
+                const isOn = isAllOn || tile.dataset.ch === unmutedId;
                 tile.classList.toggle('is-unmuted', isOn);
                 const btn = tile.querySelector('.js-sound-btn');
                 if (btn) {
                     btn.classList.toggle('sound-on', isOn);
-                    btn.innerHTML = isOn ? `${SVG.soundOn}開聲中` : `${SVG.soundOff}開聲`;
+                    btn.innerHTML = isOn ? `${SVG.soundOn}${isAllOn ? '全開中' : '開聲中'}` : `${SVG.soundOff}開聲`;
                 }
             });
+            const cdBtn = document.getElementById('unmute-all-cd-btn');
+            const cdLbl = document.getElementById('unmute-all-cd-label');
+            if (cdBtn && cdLbl) {
+                cdBtn.classList.toggle('active', isAllOn);
+                cdLbl.textContent = isAllOn ? '全頻道開聲中（30%）' : '全頻道開聲倒數';
+            }
         }
 
         function switchChannelSource(chId) {
