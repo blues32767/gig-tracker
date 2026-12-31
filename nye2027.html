@@ -656,6 +656,14 @@
                         <span class="countdown-label" id="cd-label">2027 跨年倒數</span>
                         <span class="countdown-val" id="cd-val">--:--:--</span>
                     </div>
+                    <button type="button" class="ctrl-btn" onclick="playAllFrames()">
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="4.5,3 13,8 4.5,13" fill="currentColor" stroke="none"/></svg>
+                        全部播放
+                    </button>
+                    <button type="button" class="ctrl-btn" onclick="pauseAllFrames()">
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="2.8" height="10" fill="currentColor" stroke="none"/><rect x="9.2" y="3" width="2.8" height="10" fill="currentColor" stroke="none"/></svg>
+                        全部暫停
+                    </button>
                     <button type="button" class="ctrl-btn danger-accent" onclick="muteAllFrames()">
                         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6h2.8L9 3v10L5.3 10H2.5zM11.5 6l3 4M14.5 6l-3 4"/></svg>
                         全部靜音
@@ -837,6 +845,18 @@
             unmutedId = '';
             document.querySelectorAll('iframe.yt-wall-frame').forEach(f => sendYtCmd(f, 'mute'));
             syncSoundButtons();
+        }
+
+        function playAllFrames() {
+            document.querySelectorAll('iframe.yt-wall-frame').forEach(f => {
+                if (f.getAttribute('loading') === 'lazy') f.setAttribute('loading', 'eager');
+                if (f.dataset.ch !== unmutedId) sendYtCmd(f, 'mute');
+                sendYtCmd(f, 'playVideo');
+            });
+        }
+
+        function pauseAllFrames() {
+            document.querySelectorAll('iframe.yt-wall-frame').forEach(f => sendYtCmd(f, 'pauseVideo'));
         }
 
         function toggleSound(chId) {
