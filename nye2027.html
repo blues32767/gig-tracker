@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2027 跨年專區與 YT 電視牆｜聽團網 TING TUAN</title>
+    <meta name="description" content="2027 全台跨年晚會 YT 多視窗電視牆、即時時段轉台表與全台 55 場跨年活動總覽。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Source+Code+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function() {
+            try {
+                var raw = localStorage.getItem('ting-theme');
+                if (raw === 'dark' || raw === '"dark"') document.documentElement.classList.add('dark');
+            } catch (e) {}
+        })();
+    </script>
+    <style>
+        :root {
+            --bg-main: #F6F5F0;
+            --bg-card: #FFFFFF;
+            --bg-subtle: #EFECE6;
+            --bg-elevated: #FAFAF7;
+            --text-main: #1A1A1A;
+            --text-secondary: #5A5852;
+            --text-muted: #84817A;
+            --border: #E2DFD7;
+            --border-strong: #1A1A1A;
+            --accent: #B91C1C;
+            --accent-soft: rgba(185, 28, 28, 0.08);
+            --accent-border: rgba(185, 28, 28, 0.35);
+            --radius-sm: 2px;
+            --radius-card: 2px;
+            --wall-cols: 3;
+        }
+
+        html.dark {
+            --bg-main: #121214;
+            --bg-card: #18181C;
+            --bg-subtle: #202026;
+            --bg-elevated: #1D1D22;
+            --text-main: #F2F1EC;
+            --text-secondary: #A6A49E;
+            --text-muted: #76746E;
+            --border: #2B2B33;
+            --border-strong: #E4E2DC;
+            --accent: #F87171;
+            --accent-soft: rgba(248, 113, 113, 0.12);
+            --accent-border: rgba(248, 113, 113, 0.4);
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--bg-main);
+            color: var(--text-main);
+            font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a { color: inherit; }
+        button { font-family: inherit; cursor: pointer; }
+
+        /* Top Navigation */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--bg-main);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1680px;
+            margin: 0 auto;
+            padding: 12px 20px 0;
+        }
+        .nav-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding-bottom: 10px;
+        }
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .brand-link {
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 18px;
+            letter-spacing: 0.04em;
+        }
+        .brand-badge {
+            font-family: 'Source Code Pro', 'Noto Sans TC', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            padding: 2px 8px;
+            border: 1px solid var(--accent-border);
+            color: var(--accent);
+            background: var(--accent-soft);
+            border-radius: var(--radius-sm);
+        }
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .nav-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 11px;
+            font-size: 12.5px;
+            font-weight: 600;
+            color: var(--text-main);
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            transition: border-color 0.15s, background-color 0.15s;
+        }
+        .nav-btn:hover { border-color: var(--border-strong); }
+        .nav-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+        .nav-tabs {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+        .nav-tabs::-webkit-scrollbar { display: none; }
+        .nav-tab {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 9px 14px;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: transparent;
+            border: none;
+            border-bottom: 2px solid transparent;
+            white-space: nowrap;
+            transition: color 0.15s, border-color 0.15s;
+        }
+        .nav-tab:hover { color: var(--text-main); }
+        .nav-tab.active {
+            color: var(--text-main);
+            border-bottom-color: var(--text-main);
+            font-weight: 800;
+        }
+        .nav-tab svg { width: 14px; height: 14px; }
+
+        /* Main Shell */
+        .page-wrap {
+            max-width: 1680px;
+            margin: 0 auto;
+            padding: 16px 20px 56px;
+        }
+
+        /* Editorial Toolbar */
+        .toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding: 12px 14px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            margin-bottom: 14px;
+        }
+        .toolbar-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .countdown-box {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 4px 12px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+        }
+        .countdown-label {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            letter-spacing: 0.04em;
+        }
+        .countdown-val {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--accent);
+            font-variant-numeric: tabular-nums;
+            letter-spacing: 0.04em;
+        }
+
+        .ctrl-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 5px 10px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-main);
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            transition: all 0.15s;
+        }
+        .ctrl-btn:hover { border-color: var(--border-strong); }
+        .ctrl-btn.active {
+            background: var(--text-main);
+            color: var(--bg-card);
+            border-color: var(--text-main);
+        }
+        .ctrl-btn.danger-accent {
+            color: var(--accent);
+            border-color: var(--accent-border);
+            background: var(--accent-soft);
+        }
+        .ctrl-btn.danger-accent:hover {
+            background: var(--accent);
+            color: #FFFFFF;
+            border-color: var(--accent);
+        }
+        .ctrl-btn svg { width: 13px; height: 13px; flex-shrink: 0; }
+
+        .text-input {
+            padding: 5px 10px;
+            font-size: 12.5px;
+            font-family: inherit;
+            color: var(--text-main);
+            background: var(--bg-main);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            outline: none;
+            min-width: 200px;
+        }
+        .text-input:focus { border-color: var(--border-strong); }
+
+        /* Spotlight (Expanded Screen) */
+        .spotlight-wrap {
+            display: none;
+            margin-bottom: 16px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+        }
+        .spotlight-wrap.active { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(280px, 1fr); }
+        .spotlight-video {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #0B0B0D;
+        }
+        .spotlight-video iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .spotlight-side {
+            display: flex;
+            flex-direction: column;
+            border-left: 1px solid var(--border);
+            max-height: 540px;
+        }
+        .spotlight-head {
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .spotlight-body {
+            padding: 12px 14px;
+            overflow-y: auto;
+            flex: 1;
+            font-size: 12.5px;
+        }
+        .spot-slot {
+            display: grid;
+            grid-template-columns: 52px minmax(0, 1fr);
+            gap: 8px;
+            padding: 6px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .spot-slot.is-now {
+            background: var(--accent-soft);
+            margin: 0 -14px;
+            padding: 6px 14px;
+        }
+        .spot-time {
+            font-family: 'Source Code Pro', monospace;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-secondary);
+        }
+        .spot-slot.is-now .spot-time { color: var(--accent); }
+
+        /* TV Wall Grid */
+        .wall-grid {
+            display: grid;
+            grid-template-columns: repeat(var(--wall-cols), minmax(0, 1fr));
+            gap: 12px;
+        }
+        @media (max-width: 1200px) {
+            .wall-grid { grid-template-columns: repeat(min(var(--wall-cols), 3), minmax(0, 1fr)); }
+        }
+        @media (max-width: 860px) {
+            .wall-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .spotlight-wrap.active { grid-template-columns: 1fr; }
+            .spotlight-side { border-left: none; border-top: 1px solid var(--border); max-height: 280px; }
+        }
+        @media (max-width: 560px) {
+            .wall-grid { grid-template-columns: 1fr; }
+            .nav-inner, .page-wrap { padding-left: 12px; padding-right: 12px; }
+        }
+
+        .tv-tile {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: border-color 0.15s;
+        }
+        .tv-tile.is-unmuted {
+            border-color: var(--accent);
+        }
+        .tv-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #0D0D10;
+        }
+        .tv-frame iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .tv-meta {
+            padding: 9px 11px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .tv-row-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+        }
+        .tv-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-width: 0;
+            flex: 1;
+        }
+        .city-tag {
+            flex-shrink: 0;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 1px 6px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            color: var(--text-main);
+        }
+        .tv-tile.is-unmuted .city-tag {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+        .tv-title {
+            font-size: 13px;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .tv-actions {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+        .mini-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            padding: 2px 7px;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-main);
+            background: transparent;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            text-decoration: none;
+            transition: all 0.15s;
+        }
+        .mini-btn:hover { border-color: var(--border-strong); background: var(--bg-subtle); }
+        .mini-btn.sound-on {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #FFFFFF;
+        }
+        .mini-btn svg { width: 11px; height: 11px; }
+
+        .tv-ticker {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+            font-size: 11.5px;
+            color: var(--text-secondary);
+            padding-top: 5px;
+            border-top: 1px solid var(--border);
+        }
+        .ticker-badge {
+            flex-shrink: 0;
+            font-family: 'Source Code Pro', 'Noto Sans TC', monospace;
+            font-size: 10.5px;
+            font-weight: 700;
+            padding: 0 5px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+        }
+        .ticker-badge.live {
+            color: var(--accent);
+            border-color: var(--accent-border);
+            background: var(--accent-soft);
+        }
+        .ticker-text {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            flex: 1;
+        }
+        .ticker-time {
+            flex-shrink: 0;
+            font-family: 'Source Code Pro', monospace;
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* Timetable View */
+        .slot-bar {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .tt-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 12px;
+        }
+        .tt-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .tt-head {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 8px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+        .tt-title { font-size: 15px; font-weight: 800; line-height: 1.3; }
+        .tt-sub { font-size: 11.5px; color: var(--text-secondary); margin-top: 2px; }
+        .tt-now-box {
+            padding: 8px 10px;
+            background: var(--bg-subtle);
+            border-left: 2px solid var(--accent);
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .tt-now-label {
+            font-family: 'Source Code Pro', 'Noto Sans TC', monospace;
+            font-size: 11px;
+            color: var(--accent);
+            margin-bottom: 2px;
+        }
+        .tt-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-size: 12px;
+        }
+        .tt-list li {
+            display: grid;
+            grid-template-columns: 46px minmax(0, 1fr);
+            gap: 8px;
+            padding: 4px 0;
+            border-bottom: 1px dashed var(--border);
+        }
+        .tt-list li:last-child { border-bottom: none; }
+        .tt-list li.highlight { background: var(--accent-soft); padding-left: 4px; padding-right: 4px; }
+        .tt-list .t-col {
+            font-family: 'Source Code Pro', monospace;
+            font-weight: 600;
+            color: var(--text-muted);
+        }
+        .tt-list li.highlight .t-col { color: var(--accent); }
+        mark {
+            background: var(--accent-soft);
+            color: var(--accent);
+            padding: 0 2px;
+            font-weight: 700;
+        }
+
+        /* Directory View (All 55 Events) */
+        .dir-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 12px;
+        }
+        .dir-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-card);
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+        .dir-meta {
+            font-size: 12px;
+            color: var(--text-secondary);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 12px;
+        }
+        .dir-kv {
+            font-size: 12.5px;
+            color: var(--text-main);
+        }
+        .dir-kv strong {
+            color: var(--text-secondary);
+            font-weight: 700;
+            margin-right: 4px;
+        }
+        .dir-details summary {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-main);
+            cursor: pointer;
+            padding-top: 6px;
+            border-top: 1px solid var(--border);
+            user-select: none;
+        }
+        .dir-sched {
+            margin: 6px 0 0;
+            padding-left: 16px;
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+        .dir-sched li { margin: 2px 0; }
+        .dir-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: auto;
+            padding-top: 8px;
+            border-top: 1px solid var(--border);
+        }
+
+        .view-panel { display: none; }
+        .view-panel.active { display: block; }
+
+        .site-footer {
+            max-width: 1680px;
+            margin: 0 auto;
+            padding: 18px 20px 36px;
+            border-top: 1px solid var(--border);
+            font-size: 12px;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .site-footer a { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-top">
+                <div class="brand-wrap">
+                    <a href="./index.html" class="brand-link">聽團網 TING TUAN</a>
+                    <span class="brand-badge">2027 NYE LIVE</span>
+                </div>
+                <div class="nav-right">
+                    <a href="./index.html" class="nav-btn">
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg>
+                        返回預告列表
+                    </a>
+                    <button type="button" class="nav-btn" id="theme-btn" onclick="toggleTheme()"></button>
+                </div>
+            </div>
+            <nav class="nav-tabs" role="tablist">
+                <button type="button" class="nav-tab active" data-view="wall" onclick="switchView('wall')">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="9" rx="1"/><path d="M5.5 14h5M8 11.5V14"/></svg>
+                    YT 電視牆 <span id="tab-wall-count"></span>
+                </button>
+                <button type="button" class="nav-tab" data-view="timetable" onclick="switchView('timetable')">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/></svg>
+                    跨年轉台表
+                </button>
+                <button type="button" class="nav-tab" data-view="directory" onclick="switchView('directory')">
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4h11M2.5 8h11M2.5 12h7"/></svg>
+                    全台 55 場總覽
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <!-- VIEW 1: YT 電視牆 -->
+        <section class="view-panel active" id="view-wall">
+            <div class="toolbar">
+                <div class="toolbar-group">
+                    <div class="countdown-box">
+                        <span class="countdown-label" id="cd-label">2027 跨年倒數</span>
+                        <span class="countdown-val" id="cd-val">--:--:--</span>
+                    </div>
+                    <button type="button" class="ctrl-btn danger-accent" onclick="muteAllFrames()">
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6h2.8L9 3v10L5.3 10H2.5zM11.5 6l3 4M14.5 6l-3 4"/></svg>
+                        全部靜音
+                    </button>
+                </div>
+                <div class="toolbar-group">
+                    <span style="font-size:11.5px; color:var(--text-muted); font-weight:600;">版面</span>
+                    <button type="button" class="ctrl-btn col-btn" data-cols="2" onclick="setWallCols(2)">2欄</button>
+                    <button type="button" class="ctrl-btn col-btn active" data-cols="3" onclick="setWallCols(3)">3欄</button>
+                    <button type="button" class="ctrl-btn col-btn" data-cols="4" onclick="setWallCols(4)">4欄</button>
+                    <button type="button" class="ctrl-btn col-btn" data-cols="5" onclick="setWallCols(5)">5欄</button>
+                </div>
+                <div class="toolbar-group">
+                    <input type="text" id="custom-yt-input" class="text-input" placeholder="貼上自訂 YouTube 直播網址...">
+                    <button type="button" class="ctrl-btn" onclick="addCustomStream()">加入電視牆</button>
+                </div>
+            </div>
+
+            <div class="spotlight-wrap" id="spotlight-wrap">
+                <div class="spotlight-video" id="spotlight-video"></div>
+                <div class="spotlight-side">
+                    <div class="spotlight-head">
+                        <div>
+                            <div id="spot-title" style="font-size:15px; font-weight:800;"></div>
+                            <div id="spot-sub" style="font-size:11.5px; color:var(--text-secondary); margin-top:2px;"></div>
+                        </div>
+                        <button type="button" class="ctrl-btn" onclick="closeSpotlight()">還原</button>
+                    </div>
+                    <div class="spotlight-body" id="spot-body"></div>
+                </div>
+            </div>
+
+            <div class="wall-grid" id="wall-grid"></div>
+        </section>
+
+        <!-- VIEW 2: 跨年轉台表 -->
+        <section class="view-panel" id="view-timetable">
+            <div class="toolbar">
+                <div class="slot-bar" id="slot-bar"></div>
+                <div class="toolbar-group">
+                    <input type="text" id="tt-search" class="text-input" placeholder="搜尋藝人或縣市（如：怕胖團、告五人）..." oninput="renderTimetable()">
+                </div>
+            </div>
+            <div class="tt-grid" id="tt-grid"></div>
+        </section>
+
+        <!-- VIEW 3: 全台 55 場總覽 -->
+        <section class="view-panel" id="view-directory">
+            <div class="toolbar">
+                <div class="toolbar-group" id="region-bar"></div>
+                <div class="toolbar-group">
+                    <input type="text" id="dir-search" class="text-input" placeholder="搜尋活動、地點或卡司..." oninput="renderDirectory()">
+                </div>
+            </div>
+            <div class="dir-grid" id="dir-grid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>聽團網 TING TUAN · 2027 跨年專區（實際演出時間與轉播以各主辦單位現場公告為準）</div>
+        <div>
+            資料整理參考：
+            <a href="https://taiwan-new-year-eve-2027.strolltimes.com/" target="_blank" rel="noopener noreferrer">漫步時光</a> ·
+            <a href="https://nye2027-party.pages.dev/" target="_blank" rel="noopener noreferrer">2027 跨年晚會轉台表</a> ·
+            <a href="https://nye2027-lineup.pages.dev/" target="_blank" rel="noopener noreferrer">2027 跨年卡司</a>
+        </div>
+    </footer>
+
+    <script>
+        const HOURS = ['18:00', '19:00', '20:00', '21:00', '22:00', '23:00', '00:00'];
+        let nyeData = { regions: {}, channels: [], timetableExtras: [], allEvents: [] };
+        let customChannels = [];
+        let streamIdxMap = {};   // channelId -> active stream index
+        let unmutedId = '';      // currently unmuted channelId
+        let spotlightId = '';    // expanded channelId
+        let selectedSlotIdx = -1; // -1 = auto current hour
+        let selectedRegion = '全部';
+
+        const SVG = {
+            sun: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1"/></svg>',
+            moon: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 9.8A5.5 5.5 0 0 1 6.2 3a5.5 5.5 0 1 0 6.8 6.8z"/></svg>',
+            soundOn: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6h2.8L9 3v10L5.3 10H2.5zM11.2 5.5a3.5 3.5 0 0 1 0 5M13 3.7a6 6 0 0 1 0 8.6"/></svg>',
+            soundOff: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6h2.8L9 3v10L5.3 10H2.5zM11.5 6l3 4M14.5 6l-3 4"/></svg>',
+            expand: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5L9 7M2.5 13.5L7 9"/></svg>',
+            ext: '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5L8.5 3.5M4.5 3.5h4v4"/></svg>',
+            switchSrc: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 5.5h11l-2.5-2.5M13.5 10.5h-11l2.5 2.5"/></svg>',
+            live: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="1.6" fill="currentColor" stroke="none"/><path d="M5.1 5.1a4.1 4.1 0 0 0 0 5.8M10.9 5.1a4.1 4.1 0 0 1 0 5.8"/></svg>'
+        };
+
+        function esc(s) {
+            return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+        }
+
+        function updateThemeBtn() {
+            const isDark = document.documentElement.classList.contains('dark');
+            document.getElementById('theme-btn').innerHTML = (isDark ? SVG.moon + ' 夜場深色' : SVG.sun + ' 紙本淺色');
+        }
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('ting-theme', JSON.stringify(isDark ? 'dark' : 'light')); } catch (e) {}
+            updateThemeBtn();
+        }
+        updateThemeBtn();
+
+        function getTaipeiNow() {
+            const now = new Date();
+            const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+            return new Date(utcMs + 8 * 3600000);
+        }
+
+        function getCurrentHourSlotIdx() {
+            const d = getTaipeiNow();
+            const y = d.getFullYear(), m = d.getMonth() + 1, day = d.getDate(), h = d.getHours();
+            if (y === 2026 && m === 12 && day === 31) {
+                if (h < 18) return 0;
+                if (h >= 18 && h <= 23) return h - 18;
+            }
+            if (y === 2027 && m === 1 && day === 1 && h < 3) return 6;
+            return 1; // fallback 19:00
+        }
+
+        function formatSlotText(raw, hourIdx) {
+            if (!raw) return '';
+            const hh = HOURS[hourIdx].slice(0, 2);
+            return raw.replace(/([^、]+)@(\d+)/g, (_, name, mm) => `${hh}:${String(mm).padStart(2, '0')} ${name}`);
+        }
+
+        function getLiveTicker(ch) {
+            const nowIdx = getCurrentHourSlotIdx();
+            const d = getTaipeiNow();
+            const isLiveNight = (d.getFullYear() === 2026 && d.getMonth() === 11 && d.getDate() === 31 && d.getHours() >= 18) ||
+                                (d.getFullYear() === 2027 && d.getMonth() === 0 && d.getDate() === 1 && d.getHours() < 2);
+            const slots = ch.slots || [];
+            if (isLiveNight && slots[nowIdx]) {
+                return { badge: '現正', isLive: true, text: formatSlotText(slots[nowIdx], nowIdx), time: HOURS[nowIdx] };
+            }
+            for (let i = 0; i < slots.length; i++) {
+                if (slots[i]) return { badge: '首場', isLive: false, text: formatSlotText(slots[i], i), time: HOURS[i] };
+            }
+            if (ch.schedule && ch.schedule.length > 0) {
+                return { badge: '首場', isLive: false, text: ch.schedule[0], time: ch.start || '19:00' };
+            }
+            return { badge: '陣容', isLive: false, text: ch.summary || '跨年晚會直播', time: ch.start || '19:00' };
+        }
+
+        function updateCountdown() {
+            const target = Date.UTC(2026, 11, 31, 16, 0, 0); // 2027-01-01 00:00:00 +08:00
+            const diff = target - Date.now();
+            const elVal = document.getElementById('cd-val');
+            const elLbl = document.getElementById('cd-label');
+            if (diff <= 0) {
+                elLbl.textContent = '2027';
+                elVal.textContent = 'HAPPY NEW YEAR';
+                return;
+            }
+            const totalSec = Math.floor(diff / 1000);
+            const hh = String(Math.floor(totalSec / 3600)).padStart(2, '0');
+            const mm = String(Math.floor((totalSec % 3600) / 60)).padStart(2, '0');
+            const ss = String(totalSec % 60).padStart(2, '0');
+            elVal.textContent = `${hh}:${mm}:${ss}`;
+        }
+
+        function getAllChannels() {
+            return [...(nyeData.channels || []), ...customChannels];
+        }
+
+        function ytEmbedUrl(ytId, muted) {
+            return `https://www.youtube.com/embed/${encodeURIComponent(ytId)}?enablejsapi=1&autoplay=0&mute=${muted ? 1 : 0}&playsinline=1&rel=0`;
+        }
+
+        function sendYtCmd(iframe, func) {
+            if (!iframe || !iframe.contentWindow) return;
+            try {
+                iframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func, args: [] }), '*');
+            } catch (e) {}
+        }
+
+        function muteAllFrames() {
+            unmutedId = '';
+            document.querySelectorAll('iframe.yt-wall-frame').forEach(f => sendYtCmd(f, 'mute'));
+            syncSoundButtons();
+        }
+
+        function toggleSound(chId) {
+            const targetFrame = document.querySelector(`iframe.yt-wall-frame[data-ch="${chId}"]`);
+            if (unmutedId === chId) {
+                sendYtCmd(targetFrame, 'mute');
+                unmutedId = '';
+            } else {
+                document.querySelectorAll('iframe.yt-wall-frame').forEach(f => {
+                    if (f.dataset.ch === chId) {
+                        sendYtCmd(f, 'unMute');
+                        sendYtCmd(f, 'playVideo');
+                    } else {
+                        sendYtCmd(f, 'mute');
+                    }
+                });
+                unmutedId = chId;
+            }
+            syncSoundButtons();
+        }
+
+        function syncSoundButtons() {
+            document.querySelectorAll('.tv-tile').forEach(tile => {
+                const isOn = tile.dataset.ch === unmutedId;
+                tile.classList.toggle('is-unmuted', isOn);
+                const btn = tile.querySelector('.js-sound-btn');
+                if (btn) {
+                    btn.classList.toggle('sound-on', isOn);
+                    btn.innerHTML = isOn ? `${SVG.soundOn}開聲中` : `${SVG.soundOff}開聲`;
+                }
+            });
+        }
+
+        function switchChannelSource(chId) {
+            const ch = getAllChannels().find(c => c.id === chId);
+            if (!ch || !ch.streams || ch.streams.length < 2) return;
+            const nextIdx = ((streamIdxMap[chId] || 0) + 1) % ch.streams.length;
+            streamIdxMap[chId] = nextIdx;
+            const st = ch.streams[nextIdx];
+            const frame = document.querySelector(`iframe.yt-wall-frame[data-ch="${chId}"]`);
+            if (frame) frame.src = ytEmbedUrl(st.ytId, unmutedId !== chId);
+            const lbl = document.querySelector(`.js-src-btn[data-ch="${chId}"]`);
+            if (lbl) lbl.innerHTML = `${SVG.switchSrc}${esc(st.label)}`;
+            const ext = document.querySelector(`.js-ext-link[data-ch="${chId}"]`);
+            if (ext) ext.href = `https://www.youtube.com/watch?v=${st.ytId}`;
+        }
+
+        function openSpotlight(chId) {
+            const ch = getAllChannels().find(c => c.id === chId);
+            if (!ch) return;
+            spotlightId = chId;
+            muteAllFrames();
+            const st = ch.streams[streamIdxMap[chId] || 0];
+            const wrap = document.getElementById('spotlight-wrap');
+            document.getElementById('spotlight-video').innerHTML =
+                `<iframe class="yt-wall-frame" data-ch="spot-${esc(ch.id)}" src="${ytEmbedUrl(st.ytId, false)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+            document.getElementById('spot-title').textContent = `${ch.city} · ${ch.title}`;
+            document.getElementById('spot-sub').textContent = [ch.location, ch.tv].filter(Boolean).join(' ｜ ');
+
+            const nowIdx = getCurrentHourSlotIdx();
+            let bodyHtml = '';
+            const hasSlots = (ch.slots || []).some(Boolean);
+            if (hasSlots) {
+                bodyHtml = ch.slots.map((txt, idx) => {
+                    if (!txt) return '';
+                    return `<div class="spot-slot ${idx === nowIdx ? 'is-now' : ''}"><div class="spot-time">${HOURS[idx]}</div><div>${esc(formatSlotText(txt, idx))}</div></div>`;
+                }).join('');
+            } else if (ch.schedule && ch.schedule.length > 0) {
+                bodyHtml = ch.schedule.map(line => `<div style="padding:5px 0; border-bottom:1px solid var(--border);">${esc(line)}</div>`).join('');
+            } else {
+                bodyHtml = `<div style="color:var(--text-secondary);">${esc(ch.summary || '詳見現場轉播')}</div>`;
+            }
+            document.getElementById('spot-body').innerHTML = bodyHtml;
+            wrap.classList.add('active');
+            wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function closeSpotlight() {
+            spotlightId = '';
+            document.getElementById('spotlight-video').innerHTML = '';
+            document.getElementById('spotlight-wrap').classList.remove('active');
+        }
+
+        function setWallCols(n) {
+            document.documentElement.style.setProperty('--wall-cols', n);
+            document.querySelectorAll('.col-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.cols) === n));
+        }
+
+        function addCustomStream() {
+            const input = document.getElementById('custom-yt-input');
+            const raw = (input.value || '').trim();
+            const m = raw.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/) || raw.match(/^([A-Za-z0-9_-]{11})$/);
+            if (!m) { alert('請貼上有效的 YouTube 影片或直播網址'); return; }
+            const ytId = m[1];
+            const id = 'custom-' + Date.now();
+            customChannels.push({
+                id, city: '自訂', title: `自訂直播 (${ytId})`, location: '', start: '', end: '', tv: '',
+                streams: [{ label: '自訂來源', ytId }], slots: [], schedule: [], summary: '使用者自訂加入之 YouTube 頻道'
+            });
+            input.value = '';
+            renderWall();
+        }
+
+        function renderWall() {
+            const list = getAllChannels();
+            document.getElementById('tab-wall-count').textContent = `(${list.length})`;
+            document.getElementById('wall-grid').innerHTML = list.map(ch => {
+                const stIdx = streamIdxMap[ch.id] || 0;
+                const st = ch.streams[stIdx] || ch.streams[0];
+                const tk = getLiveTicker(ch);
+                const multiSrcBtn = ch.streams.length > 1
+                    ? `<button type="button" class="mini-btn js-src-btn" data-ch="${esc(ch.id)}" onclick="switchChannelSource('${esc(ch.id)}')" title="切換備用直播來源">${SVG.switchSrc}${esc(st.label)}</button>`
+                    : '';
+                return `
+                <article class="tv-tile" data-ch="${esc(ch.id)}">
+                    <div class="tv-frame">
+                        <iframe class="yt-wall-frame" data-ch="${esc(ch.id)}" src="${ytEmbedUrl(st.ytId, true)}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(ch.title)}"></iframe>
+                    </div>
+                    <div class="tv-meta">
+                        <div class="tv-row-top">
+                            <div class="tv-title-wrap">
+                                <span class="city-tag">${esc(ch.city)}</span>
+                                <span class="tv-title" title="${esc(ch.title)}">${esc(ch.title)}</span>
+                            </div>
+                            <div class="tv-actions">
+                                ${multiSrcBtn}
+                                <button type="button" class="mini-btn js-sound-btn" onclick="toggleSound('${esc(ch.id)}')">${SVG.soundOff}開聲</button>
+                                <button type="button" class="mini-btn" onclick="openSpotlight('${esc(ch.id)}')">${SVG.expand}放大</button>
+                                <a class="mini-btn js-ext-link" data-ch="${esc(ch.id)}" href="https://www.youtube.com/watch?v=${esc(st.ytId)}" target="_blank" rel="noopener noreferrer" title="於 YouTube 開啟">${SVG.ext}</a>
+                            </div>
+                        </div>
+                        <div class="tv-ticker">
+                            <span class="ticker-badge ${tk.isLive ? 'live' : ''}">${esc(tk.badge)}</span>
+                            <span class="ticker-text" title="${esc(tk.text)}">${esc(tk.text)}</span>
+                            <span class="ticker-time">${esc(tk.time)}</span>
+                        </div>
+                    </div>
+                </article>`;
+            }).join('');
+            syncSoundButtons();
+        }
+
+        function highlightQuery(text, q) {
+            const safe = esc(text);
+            if (!q) return safe;
+            const re = new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+            return safe.replace(re, '<mark>$1</mark>');
+        }
+
+        function renderSlotBar() {
+            const autoIdx = getCurrentHourSlotIdx();
+            const cur = selectedSlotIdx === -1 ? autoIdx : selectedSlotIdx;
+            const btns = [`<button type="button" class="ctrl-btn ${selectedSlotIdx === -1 ? 'danger-accent' : ''}" onclick="selectSlot(-1)">現在時段 (${HOURS[autoIdx]})</button>`]
+                .concat(HOURS.map((h, i) => `<button type="button" class="ctrl-btn ${selectedSlotIdx === i ? 'active' : ''}" onclick="selectSlot(${i})">${h}</button>`));
+            document.getElementById('slot-bar').innerHTML = btns.join('');
+            return cur;
+        }
+
+        function selectSlot(idx) {
+            selectedSlotIdx = idx;
+            renderTimetable();
+        }
+
+        function jumpToChannel(chId) {
+            switchView('wall');
+            setTimeout(() => openSpotlight(chId), 60);
+        }
+
+        function renderTimetable() {
+            const activeSlot = renderSlotBar();
+            const q = (document.getElementById('tt-search').value || '').trim();
+            const qLow = q.toLowerCase();
+            const all = [...(nyeData.channels || []), ...(nyeData.timetableExtras || [])];
+            const filtered = all.filter(ch => {
+                if (!qLow) return true;
+                const hay = [ch.city, ch.title, ch.location, ch.summary, ...(ch.slots || []), ...(ch.schedule || [])].join(' ').toLowerCase();
+                return hay.includes(qLow);
+            });
+
+            document.getElementById('tt-grid').innerHTML = filtered.map(ch => {
+                const slots = ch.slots || [];
+                const activeText = slots[activeSlot] ? formatSlotText(slots[activeSlot], activeSlot) : '此時段尚未公布或未開播';
+                const hasAnySlot = slots.some(Boolean);
+                const listHtml = hasAnySlot
+                    ? slots.map((raw, i) => raw ? `<li class="${i === activeSlot ? 'highlight' : ''}"><span class="t-col">${HOURS[i]}</span><span>${highlightQuery(formatSlotText(raw, i), q)}</span></li>` : '').join('')
+                    : (ch.schedule || []).slice(0, 10).map((s, i) => `<li><span class="t-col">#${i + 1}</span><span>${highlightQuery(s, q)}</span></li>`).join('');
+
+                const watchBtn = ch.streams && ch.streams.length > 0
+                    ? `<button type="button" class="mini-btn" onclick="jumpToChannel('${esc(ch.id)}')">${SVG.live}看直播</button>`
+                    : (ch.externalStreamUrl ? `<a class="mini-btn" href="${esc(ch.externalStreamUrl)}" target="_blank" rel="noopener noreferrer">${SVG.ext}官方頻道</a>` : '');
+
+                return `
+                <article class="tt-card">
+                    <div class="tt-head">
+                        <div>
+                            <div class="tt-title"><span class="city-tag" style="margin-right:6px;">${esc(ch.city)}</span>${highlightQuery(ch.title, q)}</div>
+                            <div class="tt-sub">${esc([ch.location, ch.tv].filter(Boolean).join(' ｜ '))}</div>
+                        </div>
+                        ${watchBtn}
+                    </div>
+                    <div class="tt-now-box">
+                        <div class="tt-now-label">${HOURS[activeSlot]} 時段焦點</div>
+                        <div>${highlightQuery(activeText, q)}</div>
+                    </div>
+                    <ul class="tt-list">${listHtml}</ul>
+                </article>`;
+            }).join('') || '<div style="color:var(--text-muted); padding:24px;">查無符合條件的跨年卡司或場次</div>';
+        }
+
+        function renderRegionBar() {
+            const names = ['全部', ...Object.keys(nyeData.regions || {})];
+            document.getElementById('region-bar').innerHTML = names.map(r => {
+                const count = r === '全部'
+                    ? (nyeData.allEvents || []).length
+                    : (nyeData.allEvents || []).filter(e => (nyeData.regions[r] || []).includes(e.city)).length;
+                return `<button type="button" class="ctrl-btn ${selectedRegion === r ? 'active' : ''}" onclick="selectRegion('${esc(r)}')">${esc(r)} (${count})</button>`;
+            }).join('');
+        }
+
+        function selectRegion(r) {
+            selectedRegion = r;
+            renderDirectory();
+        }
+
+        function renderDirectory() {
+            renderRegionBar();
+            const q = (document.getElementById('dir-search').value || '').trim();
+            const qLow = q.toLowerCase();
+            const regionCities = selectedRegion === '全部' ? null : (nyeData.regions[selectedRegion] || []);
+            const list = (nyeData.allEvents || []).filter(e => {
+                if (regionCities && !regionCities.includes(e.city)) return false;
+                if (!qLow) return true;
+                const hay = [e.city, e.title, e.location, e.summary, e.lineup, e.host, ...(e.schedule || [])].join(' ').toLowerCase();
+                return hay.includes(qLow);
+            });
+
+            document.getElementById('dir-grid').innerHTML = list.map(e => {
+                const schedHtml = e.schedule && e.schedule.length > 0
+                    ? `<details class="dir-details"><summary>展開詳細流程與演出順序 (${e.schedule.length} 項)</summary><ul class="dir-sched">${e.schedule.map(s => `<li>${highlightQuery(s, q)}</li>`).join('')}</ul></details>`
+                    : '';
+                const srcLinks = (e.sources || []).map(s => `<a class="mini-btn" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label || '官方來源')}${SVG.ext}</a>`).join('');
+                const liveBtn = e.channelId
+                    ? `<button type="button" class="mini-btn sound-on" onclick="jumpToChannel('${esc(e.channelId)}')">${SVG.live}前往電視牆直播</button>`
+                    : '';
+
+                return `
+                <article class="dir-card">
+                    <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                        <span class="city-tag">${esc(e.city)}</span>
+                        <span style="font-family:'Source Code Pro',monospace; font-size:11.5px; color:var(--text-secondary);">${esc(e.time)}</span>
+                    </div>
+                    <div style="font-size:15px; font-weight:800; line-height:1.35;">${highlightQuery(e.title, q)}</div>
+                    <div class="dir-meta"><span>地點：${highlightQuery(e.location, q)}</span></div>
+                    ${e.lineup ? `<div class="dir-kv"><strong>卡司</strong>${highlightQuery(e.lineup, q)}</div>` : (e.summary ? `<div class="dir-kv"><strong>重點</strong>${highlightQuery(e.summary, q)}</div>` : '')}
+                    ${e.host ? `<div class="dir-kv"><strong>主持</strong>${highlightQuery(e.host, q)}</div>` : ''}
+                    ${e.fireworks ? `<div class="dir-kv"><strong>煙火</strong>${highlightQuery(e.fireworks, q)}</div>` : ''}
+                    ${e.tv ? `<div class="dir-kv"><strong>轉播</strong>${esc(e.tv)}</div>` : ''}
+                    ${schedHtml}
+                    <div class="dir-footer">
+                        <div style="display:flex; gap:6px; flex-wrap:wrap;">${srcLinks}</div>
+                        ${liveBtn}
+                    </div>
+                </article>`;
+            }).join('') || '<div style="color:var(--text-muted); padding:24px;">查無符合條件的跨年活動</div>';
+        }
+
+        function switchView(v) {
+            document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t.dataset.view === v));
+            document.querySelectorAll('.view-panel').forEach(p => p.classList.toggle('active', p.id === 'view-' + v));
+            if (v === 'timetable') renderTimetable();
+            if (v === 'directory') renderDirectory();
+        }
+
+        async function init() {
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            try {
+                const res = await fetch('./nye2027_data.json?v=' + Date.now(), { cache: 'no-store' });
+                nyeData = await res.json();
+            } catch (e) {
+                document.getElementById('wall-grid').innerHTML = '<div style="padding:24px; color:var(--accent);">無法載入跨年資料（nye2027_data.json），請重新整理。</div>';
+                return;
+            }
+            renderWall();
+            // Refresh live tickers every 60s
+            setInterval(() => {
+                if (document.getElementById('view-wall').classList.contains('active')) {
+                    document.querySelectorAll('.tv-tile').forEach(tile => {
+                        const ch = getAllChannels().find(c => c.id === tile.dataset.ch);
+                        if (!ch) return;
+                        const tk = getLiveTicker(ch);
+                        const b = tile.querySelector('.ticker-badge');
+                        const t = tile.querySelector('.ticker-text');
+                        const tm = tile.querySelector('.ticker-time');
+                        if (b) { b.textContent = tk.badge; b.classList.toggle('live', tk.isLive); }
+                        if (t) { t.textContent = tk.text; t.title = tk.text; }
+                        if (tm) tm.textContent = tk.time;
+                    });
+                }
+            }, 60000);
+        }
+
+        init();
+    </script>
+</body>
+</html>
